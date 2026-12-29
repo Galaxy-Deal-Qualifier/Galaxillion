@@ -17,7 +17,7 @@ const cache = {};
 function build(p) {
   if (cache[p.id]) return cache[p.id];
   const list = [], keys = new Map(), clash = [];
-  p.t.forEach((str, tier) => str.split(/,\s+/).forEach(e => { const names = e.trim().split('=').map(x => x.trim()); list.push({ name: names[0], names, tier }); }));
+  p.t.forEach((l, tier) => (Array.isArray(l) ? l : l.split(/,\s+/).filter(Boolean).map(e => e.trim().split('=').map(x => x.trim()))).forEach(names => list.push({ name: names[0], names, tier })));
   // full spellings claim their key before shortened ones do
   const all = list.map(a => a.names.map(n => spellings(p, n)));
   for (let level = 0; level < 5; level++) list.forEach((a, i) => all[i].forEach((sp, j) => {

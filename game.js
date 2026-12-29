@@ -13,7 +13,11 @@ const dayNo = () => Math.round((Date.UTC(...[midnight()].flatMap(d => [d.getFull
 const seeded = s => () => { s = s + 0x6D2B79F5 | 0; let x = Math.imul(s ^ s >>> 15, 1 | s); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; };
 function shuffle(a, r = Math.random) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 // one long shuffled run of every question, seven a day, so a question only comes back after six days
-function daily(n) { const all = PROMPTS.map(p => p.id).sort(), per = Math.floor(all.length / LEN), k = n - 1 + 7000 * per, round = Math.floor(k / per); return shuffle(all, seeded(round * 7919 + 13)).slice((k % per) * LEN, (k % per) * LEN + LEN); }
+const LIVE = typeof SHEET === 'undefined' ? null : SHEET; // the public copy reads its questions from a sheet
+function daily(n) {
+  const all = LIVE ? LIVE.pool(n) : PROMPTS.map(p => p.id).sort(), per = Math.floor(all.length / LEN), k = n - 1 + 7000 * per, round = Math.floor(k / per), mix = shuffle(all, seeded(round * 7919 + 13)), out = mix.slice((k % per) * LEN, (k % per) * LEN + LEN);
+  return LIVE ? LIVE.fit(out, mix, n) : out;
+}
 function endless(pack) { const pool = PROMPTS.filter(p => !pack || p.pack === pack).map(p => p.id), k = pack || 'all'; let q = (mem.queue[k] || []).filter(id => pool.includes(id)); const out = q.splice(0, LEN); if (out.length < LEN) { q = shuffle(pool.filter(id => !out.includes(id))); out.push(...q.splice(0, LEN - out.length)); } mem.queue[k] = q; return out; }
 
 let S = { phase: 'home', mode: 'daily' }, ends = 0, tick = 0, timer = 0, settled = 0, pend = null;
@@ -38,7 +42,7 @@ function answer(text) {
   text = text.trim(); if (!text || S.phase !== 'ask') return;
   if (pend && pend.text === text) return settle(pend.a);
   const r = find(P(S.ids[S.log.length]), text), box = $('msg'); pend = null;
-  if (!r) { box.className = 'no'; box.textContent = `“${text.slice(0, 32)}”: no echo. Try again`; $('say').select(); const f = $('dock'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); return tone('square', [150, 0, .14]); }
+  if (!r) { box.className = 'no'; box.textContent = `“${text.slice(0, 32)}”: no echo. Try again`; $('say').select(); const f = $('dock'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); scene.no(); return tone('square', [150, 0, .14]); }
   if (r.sure) return settle(r.a);
   pend = { text, a: r.a }; box.className = ''; box.innerHTML = `<span>“${esc(text.slice(0, 32))}” → “${esc(r.a.name)}”</span><small>Submit again to confirm, or edit it</small>`; tone('square', [520, 0, .08]);
 }
@@ -46,18 +50,22 @@ function settle(a) {
   const id = S.ids[S.log.length], t = a ? a.tier : -1; pend = null;
   S.log.push({ id, a: a ? a.name : null, t }); if (S.mode === 'daily') mem.live = { n: S.n, ids: S.ids, log: S.log }; save();
   S.phase = 'sink'; draw(); const to = score(S.log) * 10;
-  const land = () => { if (S.phase !== 'sink') return; S.phase = 'show'; settled = performance.now(); draw();
+  const land = () => { if (S.phase !== 'sink') return; S.phase = 'show'; settled = performance.now(); draw(); if (t >= 0) { count(app.querySelector('.gauge:last-child b'), score(S.log) - TIERS[t].pts, score(S.log)); count($('won'), 0, TIERS[t].pts); }
     if (t === 5) tone('triangle', [523, 0, .16], [659, .1, .16], [784, .2, .16], [1047, .3, .5]); else if (t >= 0) tone('triangle', [330 + t * 60, 0, .14], [440 + t * 90, .1, .24]); else tone('triangle', [220, 0, .2], [150, .16, .4]); };
-  if (a) { tone('sine', [420, 0, 1, 90]); scene.sink(to, t, land); } else land();
+  if (a) { tone('sine', [420, 0, 1, 90]); scene.sink(to, t, land, i => tone('sine', [300 + i * 80, 0, .07])); } else land();
 }
 function finish() {
   const s = score(S.log); S.phase = 'end';
   if (S.mode === 'daily') { mem.days[S.n] = S.log; delete mem.me[S.n]; mem.live = null; } else { mem.dives++; mem.total += s; mem.best = Math.max(mem.best, s); }
-  save(); draw();
+  save(); draw(); count($('tot'), 0, s, 900);
 }
+// numbers that run up to their value. The real one is already on the page, so nothing depends on this
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+function count(e, a, b, ms = 520) { if (!e || calm || document.hidden) return; const t0 = performance.now(), f = now => { if (!e.isConnected) return; const k = Math.min(1, (now - t0) / ms); e.textContent = Math.round(a + (b - a) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; e.textContent = a; requestAnimationFrame(f); }
 
 // ---- screens
 const label = () => S.mode === 'daily' ? `Dive #${S.n}` : S.pack ? `${PACKS[S.pack]}, dive #${S.n}` : `Endless dive #${S.n}`;
+const pop = s => { let i = 0; return s.split(' ').map(w => `<span>${[...w].map(c => `<i style="--i:${i++}">${c}</i>`).join('')}</span>`).join(' '); };
 const spr = t => `<img class="spr" src="${ART[t]}" alt="">`;
 const hud = () => { const k = S.log.length, now = Math.min(k + (S.phase === 'show' && k < LEN ? 0 : 0), LEN - 1), live = S.phase === 'ready' || S.phase === 'ask';
   return `<div id="hud"><div class="gauge"><span class="lab">DEPTH</span><b id="deep">${m(Math.round(scene.depth()))}</b></div><div id="pips"><div>${S.ids.map((_, i) => `<i style="background:${S.log[i] ? (S.log[i].t < 0 ? '#3a4868' : TIERS[S.log[i].t].col) : i === now && live ? '#ff5588' : ''}"></i>`).join('')}</div><span class="lab" style="font-size:17px;color:#d5e4fb;text-shadow:0 0 5px #0b2148,0 0 3px #0b2148">${live ? k + 1 : k} OF ${LEN}</span></div><div class="gauge"><span class="lab">SCORE</span><b>${score(S.phase === 'sink' ? S.log.slice(0, -1) : S.log)}</b></div></div>`; };
@@ -70,20 +78,21 @@ const VIEW = {
 <div class="row"><span class="lab">${e ? `DIVE #${mem.dives + 1}` : `DIVE #${n}`}</span><div class="row"><button class="sm" id="how1" aria-expanded="${!!S.how}">How to play</button>${e ? `<button class="sm" id="packs" aria-expanded="${!!S.packs}">Themed packs</button><button class="sm" id="today">Today’s dive</button>` : '<button class="sm" id="unl">Unlimited ∞</button>'}</div></div>
 <p class="fine" style="padding-right:50px">A fan game for the team, inspired by Krillion. Not made by Samsung or Krillion.</p></div></div>`;
   },
-  ready: () => card(`<div id="dock"><p id="msg" role="status">the clock starts in ${LEAD}</p><div style="height:73px"></div></div>`),
+  ready: () => card(`<div id="dock"><p id="msg" role="status">${from()}clock starts in ${LEAD}</p><div style="height:73px"></div></div>`),
   ask: () => card(`<div id="dock"><p id="msg" role="status"></p><form id="f"><div id="sonar" role="timer">${TIME}</div><input id="say" type="text" aria-label="Your answer" placeholder="type one answer…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="60"><button id="go">DIVE</button></form><div id="bar"><i></i></div></div>`),
-  sink: () => { const x = S.log.at(-1); return `<div id="dive">${hud()}<div id="mid">${x.a ? `<div class="chip" style="color:${TIERS[x.t].col}">“${esc(x.a)}” ▼</div>` : ''}</div></div>`; },
+  sink: () => { const x = S.log.at(-1); return `<div id="dive">${hud()}<div id="mid" class="ask">${x.a ? ask1(S.log.length, P(x.id), ' id="left"') : ''}</div>${x.a ? `<div class="chip" id="chip" style="color:${TIERS[x.t].col}">“${esc(x.a)}” ▼</div>` : ''}</div>`; },
   show() {
     const x = S.log.at(-1), T = TIERS[x.t], a = T && build(P(x.id)).list.find(z => z.name === x.a);
-    return `<div id="dive">${hud()}<div id="mid">${T ? `${spr(x.t)}<p class="tier" style="color:${T.col}">${T.name.toUpperCase()}</p><p class="ans">“${esc(x.a)}”</p><p class="pts"><span style="color:${T.col}">+${T.pts} PTS</span> · sink ${m(T.pts * 10)}</p><p class="say">${esc(a?.fact || T.says)}</p>` : `<p class="tier" style="color:#b8cbed">NOTHING LANDED</p><p class="pts">+0 PTS</p><p class="say">The clock beat you to it.</p>`}</div><div id="dock" class="next"><button class="big" id="next">${S.log.length < LEN ? 'DESCEND ▼' : 'SURFACE ▲'}</button></div></div>`;
+    return `<div id="dive">${hud()}<div id="mid" class="show t${x.t}">${T ? `${spr(x.t)}<p class="tier" style="color:${T.col}" aria-label="${T.name}">${pop(T.name.toUpperCase())}</p><p class="ans">“${esc(x.a)}”</p><p class="pts"><span style="color:${T.col}">+<span id="won">${T.pts}</span> PTS</span> · sink ${m(T.pts * 10)}</p><p class="say">${esc(a?.fact || T.says)}</p>` : `<p class="tier" style="color:#b8cbed">NOTHING LANDED</p><p class="pts">+0 PTS</p><p class="say">The clock beat you to it.</p>`}</div><div id="dock" class="next"><button class="big" id="next">${S.log.length < LEN ? 'DESCEND ▼' : 'SURFACE ▲'}</button></div></div>`;
   },
   end() {
     const s = score(S.log), B = [[150, 0, 'Plankton. Plenty of ocean left down there.'], [250, 2, 'Schooler. Swimming with the school.'], [350, 3, 'Rare. Well below the shop floor.'], [449, 4, 'Deep cut. Give this person a raise.'], [700, 5, `One in a ${NAME}. Trench dweller.`]], me = B.findIndex(b => s <= b[0]), lo = ['0–150', '151–250', '251–350', '351–449', '450+'];
     const scores = Object.values(mem.days).map(score); let streak = 0; for (let n = dayNo(); mem.days[n]; n--) streak++;
-    return `<div id="end"><div>
-<section><div class="top"><h2>${NAME}</h2><span class="lab">${esc(label()).toUpperCase()}</span></div><div class="score"><b>${s}</b><span>-${m(s * 10)}</span>${spr(B[me][1])}</div></section>
+    const fresh = !S.seen; S.seen = true;
+    return `<div id="end"${fresh ? ' class="fresh"' : ''}><div>
+<section><div class="top"><h2>${NAME}</h2><span class="lab">${esc(label()).toUpperCase()}</span></div><div class="score"><b id="tot">${s}</b><span>-${m(s * 10)}</span>${spr(B[me][1])}</div></section>
 ${S.mode === 'daily' ? `<section><h3>TODAY’S BOARD</h3>${mem.me[S.n] ? '' : `<form id="sign"><label for="who">Put your name on the board</label><div><input id="who" type="text" maxlength="16" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="your name"><button class="sm">Add me</button></div><p id="oops" role="alert"></p>${BOARD.hint ? `<p class="fine" style="margin-top:8px">${BOARD.hint}</p>` : ''}</form>`}<ol id="board"></ol><p class="fine" id="bnote"></p>${mem.me[S.n] && S.n === dayNo() ? '<div class="row" style="margin-top:14px;align-items:center"><button class="sm" id="turn">Next diver</button><span class="fine" style="flex:1 1 200px">Someone else on this device? Same 7 prompts, their own name.</span></div>' : ''}</section>` : ''}
-<section><h3>DIVE LOG</h3><div id="chart" style="margin-bottom:26px">${[0, 25, 50, 75, 100].map(v => `<u style="top:${v * .88 + 2}%"></u><s style="top:${v * .88 + 2}%">${v ? -v : '0m'}</s>`).join('')}${S.log.map((x, i) => { const v = x.t < 0 ? 0 : TIERS[x.t].pts, y = v * .88 + 2; return `<div style="grid-column:${i + 2}">${v ? `<i style="height:${y}%;background:${TIERS[x.t].col}66"></i><img src="${ART[x.t]}" alt="${TIERS[x.t].name}" style="top:calc(${y}% - 16px)">` : ''}<em>${i + 1}</em></div>`; }).join('')}</div></section>
+<section><h3>DIVE LOG</h3><div id="chart" style="margin-bottom:26px">${[0, 25, 50, 75, 100].map(v => `<u style="top:${v * .88 + 2}%"></u><s style="top:${v * .88 + 2}%">${v ? -v : '0m'}</s>`).join('')}${S.log.map((x, i) => { const v = x.t < 0 ? 0 : TIERS[x.t].pts, y = v * .88 + 2; return `<div style="grid-column:${i + 2};--i:${i};--y:${y}%">${v ? `<i style="height:${y}%;background:${TIERS[x.t].col}66"></i><img src="${ART[x.t]}" alt="${TIERS[x.t].name}" style="top:calc(${y}% - 16px)">` : ''}<em>${i + 1}</em></div>`; }).join('')}</div></section>
 <div class="row">${S.mode === 'daily' ? '' : '<button class="big" id="again" style="flex-basis:100%">KEEP DIVING ∞</button>'}<button class="sm" id="copy">Copy result</button>${S.mode === 'daily' ? '<button class="sm" id="unl">Keep diving ∞</button>' : '<button class="sm" id="today">Today’s dive</button>'}<button class="sm" id="surface">Back to the shop</button></div>
 <section><h3>THE BEARING</h3><div class="bear">${B.map((b, i) => `<p class="${i === me ? 'me' : ''}"><span>${lo[i]}</span>${b[2]}</p>`).join('')}</div></section>
 <section><h3>THE CATCH</h3><p class="fine" style="margin:-4px 0 10px;font-size:18px">Tap a round for every answer. What counts as rare is our own judgement.</p>${S.log.map((x, i) => `<details data-i="${i}"><summary><span class="lab">${i + 1}</span><span><small>${esc(P(x.id)?.q || '')}</small>${x.a ? esc(x.a) : '—'}</span><b style="color:${x.t < 0 ? '#8fa6cc' : TIERS[x.t].col}">${x.t < 0 ? 0 : TIERS[x.t].pts}</b></summary><div class="all"></div></details>`).join('')}</section>
@@ -91,7 +100,8 @@ ${S.mode === 'daily' ? `<section><h3>TODAY’S BOARD</h3>${mem.me[S.n] ? '' : `<
 </div></div>`;
   },
 };
-const card = dock => { const p = P(S.ids[S.log.length]); return `<div id="dive">${hud()}<div id="mid" class="ask"><div class="card"><span class="lab">PROMPT ${S.log.length + 1} OF ${LEN}</span><h2>${esc(p.q)}</h2><p>${esc(p.hint || '▼ rarer answers sink deeper ▼')}</p></div></div>${dock}</div>`; };
+const ask1 = (n, p, x = '') => `<div class="card"${x}><span class="lab">PROMPT ${n} OF ${LEN}</span><h2>${esc(p.q)}</h2><p>${esc(p.hint || '▼ rarer answers sink deeper ▼')}</p></div>`;
+const card = dock => { const p = P(S.ids[S.log.length]); return `<div id="dive">${hud()}<div id="mid" class="ask">${ask1(S.log.length + 1, p, S.phase === 'ready' ? ' data-in' : '')}</div>${dock}</div>`; };
 function every(i) { const x = S.log[i]; if (!P(x.id)) return ''; const l = [...build(P(x.id)).list].sort((a, b) => b.tier - a.tier || a.name.localeCompare(b.name)), c = [0, 0, 0, 0, 0, 0]; l.forEach(a => c[a.tier]++);
   return `<div class="row"><span>All ${l.length}</span>${[5, 4, 3, 2, 1, 0].map(t => `<span style="color:${TIERS[t].col}">${t === 5 ? NAME : TIERS[t].name} ${c[t]}</span>`).join('')}</div><ul tabindex="0" aria-label="Every answer">${l.map(a => `<li><span>${a.name === x.a ? '► ' : ''}${esc(a.name)}${a.fact ? `<small>${esc(a.fact)}</small>` : ''}</span><span style="color:${TIERS[a.tier].col}">+${TIERS[a.tier].pts}</span></li>`).join('')}</ul>`; }
 const share = () => `${NAME} ${S.mode === 'daily' ? '#' + S.n : '∞'} 🦐\n${S.mode === 'daily' && mem.me[S.n] ? mem.me[S.n] + ': ' : ''}${score(S.log)}\n\n${S.log.map(x => x.t < 0 ? '⬛' : ['🫧', '🤓', '🐟', '🦑', '🐙', '🌟'][x.t]).join('')}`;
@@ -113,11 +123,12 @@ async function sign(name) {
   if (bad) { $('oops').textContent = bad; return $('who').focus(); }
   const at = S, go = app.querySelector('#sign button'); go.disabled = true; const r = await BOARD.add(S.n, name, S.log);
   if (r === 'taken') { if (S === at && $('oops')) { go.disabled = false; $('oops').textContent = `${name} is already on today’s board. Add an initial?`; $('who').focus(); } return; }
-  mem.me[at.n] = name; save(); if (S !== at) return; draw(); $('board').scrollIntoView({ block: 'nearest' }); tone('triangle', [523, 0, .14], [784, .1, .3]);
+  mem.me[at.n] = name; save(); if (S !== at) return; draw(); app.querySelector('#board .me')?.classList.add('land'); $('board').scrollIntoView({ block: 'nearest' }); tone('triangle', [523, 0, .14], [784, .1, .3]);
 }
+const from = () => S.log.length && score(S.log) ? `from ${m(score(S.log) * 10)} · ` : 'the ';
 function clock() {
   const now = performance.now(), left = (ends - now) / 1000;
-  if (S.phase === 'ready') { if (left <= 0) return ask(); $('msg').textContent = `the clock starts in ${Math.ceil(left)}`; }
+  if (S.phase === 'ready') { if (left <= 0) return ask(); $('msg').textContent = `${from()}clock starts in ${Math.ceil(left)}`; }
   if (S.phase === 'ask') {
     if (left <= 0) return settle(pend?.a || null); // a spelling waiting to be confirmed still counts
     const n = Math.ceil(left), e = $('sonar'); if (e.textContent !== String(n)) { e.textContent = n; e.classList.toggle('hot', n <= 5); if (n <= 5) tone('square', [n === 1 ? 900 : 700, 0, .05]); }
@@ -128,9 +139,9 @@ function clock() {
 }
 setInterval(clock, 50);
 
-const home = (mode, x = {}) => { S = { phase: 'home', mode, ...x }; draw(); };
+const home = (mode, x = {}) => { S = { phase: 'home', mode, ...x }; draw(); LIVE?.load(); };
 const DO = {
-  go1: () => begin(S.mode, S.pack), today: () => home('daily'), unl: () => home('endless'), surface: () => home(S.mode, { pack: S.pack }),
+  go1: async () => { const at = S; if (LIVE?.busy()) { $('go1').textContent = 'ONE MOMENT'; $('go1').disabled = true; await LIVE.wait(); } if (S === at) begin(S.mode, S.pack); }, today: () => home('daily'), unl: () => home('endless'), surface: () => home(S.mode, { pack: S.pack }),
   how1: () => { S.how = !S.how; S.packs = false; draw(); $('how1').focus(); }, packs: () => { S.packs = !S.packs; S.how = false; draw(); $('packs').focus(); },
   next: () => { if (performance.now() - settled > 300) S.log.length < LEN ? ready() : finish(); }, again: () => begin('endless', S.pack), turn: () => begin('daily', null, true),
   copy: async () => { try { await navigator.clipboard.writeText(share()); $('copy').textContent = 'Copied'; } catch { $('copy').textContent = 'Copy was blocked'; } },
@@ -145,6 +156,7 @@ $('mute').onclick = () => { mem.mute = !mem.mute; save(); vol(); }; vol();
 // If the page updates mid-dive, pick up at the same prompt.
 window.claude?.hot?.snapshot?.(() => ({ S }));
 const boot = d => { if (d?.S && VIEW[d.S.phase]) S = d.S; if (S.ids && S.phase !== 'end') scene.at(score(S.log) * 10); if (S.phase === 'ready' || S.phase === 'ask') ready(); else { if (S.phase === 'sink') S.phase = 'show'; draw(); } };
+LIVE?.start(() => S.phase === 'home');
 BOARD.start(mem, save, () => {
   const n = dayNo(), mine = BOARD.rows(n).filter(e => e.mine).sort((a, b) => b.at - a.at)[0]; // played today on another device
   if (mine && !mem.days[n] && mem.live?.n !== n && S.phase === 'home') { const ids = daily(n); mem.days[n] = ids.map((id, i) => ({ id, a: mine.a?.[i] ?? null, t: mine.t[i] })); mem.me[n] = mine.name; save(); draw(); } else paint();
