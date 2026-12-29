@@ -27,7 +27,7 @@ function tone(type, ...notes) { if (mem.mute) return; try { ac ??= new AudioCont
 function begin(mode, pack = null, again = false) {
   const n = mode === 'daily' ? dayNo() : mem.dives + 1;
   if (mode === 'daily' && mem.days[n] && !again && mem.live?.n !== n) { S = { phase: 'end', mode, n, log: mem.days[n], ids: mem.days[n].map(x => x.id) }; return draw(); }
-  const live = mode === 'daily' && mem.live?.n === n ? mem.live : null; // a reload does not buy a second chance
+  const live = mode === 'daily' && mem.live?.n === n && mem.live.ids.every(P) ? mem.live : null; // a reload does not buy a second chance
   S = { phase: 'ready', mode, pack, n, ids: live ? live.ids : mode === 'daily' ? daily(n) : endless(pack), log: live ? live.log : [] };
   if (mode === 'daily') mem.live = { n, ids: S.ids, log: S.log }; save();
   scene.at(score(S.log) * 10); S.log.length >= LEN ? finish() : ready();
@@ -92,7 +92,7 @@ ${S.mode === 'daily' ? `<section><h3>TODAY’S BOARD</h3>${mem.me[S.n] ? '' : `<
   },
 };
 const card = dock => { const p = P(S.ids[S.log.length]); return `<div id="dive">${hud()}<div id="mid" class="ask"><div class="card"><span class="lab">PROMPT ${S.log.length + 1} OF ${LEN}</span><h2>${esc(p.q)}</h2><p>${esc(p.hint || '▼ rarer answers sink deeper ▼')}</p></div></div>${dock}</div>`; };
-function every(i) { const x = S.log[i], l = [...build(P(x.id)).list].sort((a, b) => b.tier - a.tier || a.name.localeCompare(b.name)), c = [0, 0, 0, 0, 0, 0]; l.forEach(a => c[a.tier]++);
+function every(i) { const x = S.log[i]; if (!P(x.id)) return ''; const l = [...build(P(x.id)).list].sort((a, b) => b.tier - a.tier || a.name.localeCompare(b.name)), c = [0, 0, 0, 0, 0, 0]; l.forEach(a => c[a.tier]++);
   return `<div class="row"><span>All ${l.length}</span>${[5, 4, 3, 2, 1, 0].map(t => `<span style="color:${TIERS[t].col}">${t === 5 ? NAME : TIERS[t].name} ${c[t]}</span>`).join('')}</div><ul tabindex="0" aria-label="Every answer">${l.map(a => `<li><span>${a.name === x.a ? '► ' : ''}${esc(a.name)}${a.fact ? `<small>${esc(a.fact)}</small>` : ''}</span><span style="color:${TIERS[a.tier].col}">+${TIERS[a.tier].pts}</span></li>`).join('')}</ul>`; }
 const share = () => `${NAME} ${S.mode === 'daily' ? '#' + S.n : '∞'} 🦐\n${S.mode === 'daily' && mem.me[S.n] ? mem.me[S.n] + ': ' : ''}${score(S.log)}\n\n${S.log.map(x => x.t < 0 ? '⬛' : ['🫧', '🤓', '🐟', '🦑', '🐙', '🌟'][x.t]).join('')}`;
 
