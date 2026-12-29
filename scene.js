@@ -2,10 +2,10 @@
 const NAME = 'Galaxillion'; // the game's name, used everywhere except index.html's <title>
 const TIERS = [
   { name: 'Plankton', pts: 10, col: '#bfe3f2', says: 'The answer everyone in the shop blurts out.' },
-  { name: 'Too clever', pts: 15, col: '#c79bff', says: 'You thought it was obscure. So did everyone else.' },
+  { name: 'Too clever', pts: 15, col: '#ff9a4a', says: 'You thought it was obscure. So did everyone else.' },
   { name: 'Schooler', pts: 30, col: '#45cdf5', says: 'Solid. Swimming with the school.' },
   { name: 'Rare', pts: 60, col: '#ff5f63', says: 'Properly uncommon. Nice one.' },
-  { name: 'Deep cut', pts: 85, col: '#ff9a4a', says: 'Hardly anyone goes down this far.' },
+  { name: 'Deep cut', pts: 85, col: '#c79bff', says: 'Hardly anyone goes down this far.' },
   { name: 'One in a ' + NAME, pts: 100, col: '#ffd25a', says: '' },
 ];
 // Pixel sprites. a body, l light, b stripe, w white, k black, y glow.
