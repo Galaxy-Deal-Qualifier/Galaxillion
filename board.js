@@ -1,24 +1,34 @@
 // Today's board, kept in one shared table that anyone with the link can read and add to. Scores can't be changed or removed from here.
 const BOARD = (() => {
   const API = 'https://ovrgezgfwfmrgjbpqcew.supabase.co/rest/v1/scores', KEY = 'sb_publishable_8awmfEDine-mC7Z0-4HEgA_WvVWNWh9'; // a public key: the table's own rules decide what it may do
-  let mem, save, changed = () => {}, shared = {}, old = {}, state = 'wait', busy = false;
+  let mem, save, changed = () => {}, shared = {}, old = {}, top = null, look = null, state = 'wait', busy = false;
   const key = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
   const good = e => e && typeof e.name === 'string' && e.name.trim() && Array.isArray(e.t) && e.t.length === 7 && e.t.every(t => Number.isInteger(t) && t >= -1 && t <= 5);
   const pts = e => e.t.reduce((n, t) => n + (t < 0 ? 0 : TIERS[t].pts), 0);
   const tidy = s => s.replace(/[^\p{L}\p{N} .'’-]/gu, '').replace(/\s+/g, ' ').replace(/^[^\p{L}\p{N}]+/u, '').slice(0, 16).trim();
   const call = (path, o = {}) => fetch(API + path, { ...o, headers: { apikey: KEY, 'Content-Type': 'application/json', ...o.headers }, signal: AbortSignal.timeout(9000) });
+  const rank = out => { out.forEach(e => e.pts = pts(e)); out.sort((a, b) => b.pts - a.pts || (a.at || 0) - (b.at || 0)); out.forEach((e, i) => e.rank = i && out[i - 1].pts === e.pts ? out[i - 1].rank : i + 1); return out; };
   function rows(n) {
     const own = mem.board[n] || {}, out = (shared[n] || old[n] || []).filter(good).map(e => ({ ...e, k: key(e.name), mine: !!own[key(e.name)] })), seen = new Set(out.map(e => e.k));
     for (const [k, e] of Object.entries(own)) if (!seen.has(k) && good(e)) out.push({ ...e, k, mine: true });
-    out.forEach(e => e.pts = pts(e)); out.sort((a, b) => b.pts - a.pts || a.at - b.at);
-    out.forEach((e, i) => e.rank = i && out[i - 1].pts === e.pts ? out[i - 1].rank : i + 1);
-    return out;
+    return rank(out);
+  }
+  // every dive anyone has put a name to, up to day `last`. The table sends the best 300, which always leaves 100 to show
+  function all(last) {
+    const seen = new Set(), out = [];
+    for (const e of top || []) if (good(e)) { const k = key(e.name); seen.add(e.day + k); out.push({ ...e, k, mine: !!mem.board[e.day]?.[k] }); }
+    for (const [n, l] of Object.entries(mem.board)) for (const [k, e] of Object.entries(l)) if (!seen.has(n + k) && good(e)) out.push({ ...e, k, day: +n, mine: true });
+    return rank(out.filter(e => e.day >= 1 && e.day <= last)).slice(0, 100);
+  }
+  async function best() {
+    try { const r = await call('?select=day,name,t,created_at&day=gte.1&order=pts.desc,created_at&limit=300'); if (!r.ok) throw 0; top = (await r.json()).map(e => ({ day: e.day, name: String(e.name), t: e.t, at: Date.parse(e.created_at) })); state = 'live'; } catch { state = 'slow'; }
+    changed();
   }
   async function read() {
     const n = DAY.now();
     try {
       const r = await call(`?select=day,name,t,created_at&day=gte.${n - 1}&day=lte.${n}&order=created_at&limit=500`); if (!r.ok) throw 0;
-      const l = await r.json(); shared = { [n - 1]: [], [n]: [] }; for (const e of l) (shared[e.day] ??= []).push({ name: String(e.name), t: e.t, at: Date.parse(e.created_at) }); state = 'live';
+      const l = await r.json(); old = { ...old, ...shared }; shared = { [n - 1]: [], [n]: [] }; for (const e of l) (shared[e.day] ??= []).push({ name: String(e.name), t: e.t, at: Date.parse(e.created_at) }); state = 'live';
     } catch { state = 'slow'; }
     changed();
   }
@@ -45,14 +55,17 @@ const BOARD = (() => {
     }
     busy = false;
   }
-  const turn = async () => { if (document.hidden) return; await retry(); await read(); };
+  const turn = async () => { if (document.hidden) return; await retry(); await read(); if (look === 'all') await best(); else if (look) await open(look); };
   return {
     hint: 'First name or nickname. Anyone with the link can see the board.',
-    start(m, s, cb) { mem = m; save = s; changed = cb; turn(); setInterval(turn, 20000); document.addEventListener('visibilitychange', turn); }, rows, tidy, open,
+    start(m, s, cb) { mem = m; save = s; changed = cb; turn(); setInterval(turn, 20000); document.addEventListener('visibilitychange', turn); }, rows, tidy, open, all,
+    // what the leaderboard has on screen: 'all', a day, or null once it is closed
+    look(x) { if (x === look) return; look = x; if (x === 'all') best(); else if (x) open(x); },
+    loaded: x => x === 'all' ? !!top : !!(shared[x] || old[x]),
     taken: (n, name) => rows(n).some(e => e.k === key(name)), ok: name => !!key(name),
     async add(n, name, log) {
       const e = { name, t: log.map(x => x.t), at: Date.now() }, r = await send(n, e); if (r === 'taken') return r;
-      if (r !== 'later') e.sent = r; (mem.board[n] ??= {})[key(name)] = e; for (const k of Object.keys(mem.board)) if (n - k > 30) delete mem.board[k]; save(); if (r === 'ok') read();
+      if (r !== 'later') e.sent = r; (mem.board[n] ??= {})[key(name)] = e; save(); if (r === 'ok') read();
     },
     note: () => state === 'slow' ? 'Can’t reach the shared board right now. Your score is safe here and will be sent when it answers.' : '',
   };
