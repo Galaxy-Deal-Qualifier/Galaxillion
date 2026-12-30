@@ -20,7 +20,14 @@ function daily(n) {
   const all = LIVE ? LIVE.pool(n) : PROMPTS.map(p => p.id).sort(), per = Math.floor(all.length / LEN), k = slot - 1 + 7000 * per, round = Math.floor(k / per), mix = shuffle(all, seeded(round * 7919 + 13)), out = mix.slice((k % per) * LEN, (k % per) * LEN + LEN);
   return LIVE ? LIVE.fit(out, mix, n) : out;
 }
-function endless(pack) { const pool = PROMPTS.filter(p => !pack || p.pack === pack).map(p => p.id), k = pack || 'all'; let q = (mem.queue[k] || []).filter(id => pool.includes(id)); const out = q.splice(0, LEN); if (out.length < LEN) { q = shuffle(pool.filter(id => !out.includes(id))); out.push(...q.splice(0, LEN - out.length)); } mem.queue[k] = q; return out; }
+// what Unlimited may ask: questions a daily dive has already used. Today's join once you have finished today's dive.
+// A question that is never due in a daily dive has nothing to give away, so it is in from the start
+function unlocked(pack) {
+  const due = new Set(PROMPTS.map(p => p.id).filter(id => !LIVE || LIVE.due(id))), held = new Set(due), n = dayNo();
+  for (let k = mem.days[n] ? n : n - 1; k > 0 && held.size; k--) daily(k).forEach(id => held.delete(id));
+  return PROMPTS.filter(p => !held.has(p.id) && (!pack || p.pack === pack)).map(p => p.id);
+}
+function endless(pack) { const pool = unlocked(pack), k = pack || 'all'; let q = (mem.queue[k] || []).filter(id => pool.includes(id)); const out = q.splice(0, LEN); if (out.length < LEN) { q = shuffle(pool.filter(id => !out.includes(id))); out.push(...q.splice(0, LEN - out.length)); } mem.queue[k] = q; return out; }
 
 let S = { phase: 'home', mode: 'daily' }, ends = 0, tick = 0, timer = 0, settled = 0, pend = null;
 const score = l => l.reduce((n, x) => n + (x.t < 0 ? 0 : TIERS[x.t].pts), 0);
@@ -31,6 +38,7 @@ function tone(type, ...notes) { if (mem.mute) return; try { ac ??= new AudioCont
 
 // ---- the dive
 function begin(mode, pack = null, again = false) {
+  if (mode === 'endless' && unlocked(pack).length < LEN) return home('endless');
   const n = mode === 'daily' ? dayNo() : mem.dives + 1;
   if (mode === 'daily' && mem.days[n] && !again && mem.live?.n !== n) { S = { phase: 'end', mode, n, log: mem.days[n], ids: mem.days[n].map(x => x.id) }; return draw(); }
   const live = mode === 'daily' && mem.live?.n === n && mem.live.ids.every(P) ? mem.live : null; // a reload does not buy a second chance
@@ -79,11 +87,11 @@ const hud = () => { const k = S.log.length, now = Math.min(k + (S.phase === 'sho
   return `<div id="hud"><div class="gauge"><span class="lab">DEPTH</span><b id="deep">${m(Math.round(scene.depth()))}</b></div><div id="pips"><div>${S.ids.map((_, i) => `<i style="background:${S.log[i] ? (S.log[i].t < 0 ? '#3a4868' : TIERS[S.log[i].t].col) : i === now && live ? '#ff5588' : ''}"></i>`).join('')}</div><span class="lab" style="font-size:17px;color:#d5e4fb;text-shadow:0 0 5px #140a38,0 0 3px #140a38">${live ? k + 1 : k} OF ${LEN}</span></div><div class="gauge"><span class="lab">SCORE</span><b>${score(S.phase === 'sink' ? S.log.slice(0, -1) : S.log)}</b></div></div>`; };
 const VIEW = {
   home() {
-    const e = S.mode === 'endless', n = dayNo(), done = mem.days[n], going = mem.live?.n === n && (mem.live.log.length || done);
-    return `<div id="home"><header><h1><small>Samsung trivia</small>${NAME.toUpperCase()}</h1><p class="sub">${e ? (S.pack ? PACKS[S.pack].toUpperCase() : 'UNLIMITED') : 'THE DAILY DIVE'}</p><p>${e ? 'dive after dive · rarer answers sink deeper' : 'one dive a day · same 7 for everyone'}</p>${e ? '' : '<p id="count"></p>'}</header>
-<div id="deck">${S.how ? `<ul id="how"><li>7 prompts a dive. 25 seconds to name one thing.</li><li>Rare answers score big. Obvious ones float.</li><li>The pick that feels clever? Everyone else thought of it too.</li><li>Every point sinks you 10 metres. 700 is the black hole.</li><li>The daily is the same for everyone. One go each, then put your name on the board. A new one opens at 9am Melbourne time.</li><li>Yesterday’s dive moves to Past dives. Play those as often as you like. They don’t change the board.</li><li>Unlimited never ends.</li></ul>` : ''}${S.packs ? `<div class="row" style="justify-content:flex-start"><button class="sm" data-pack="" aria-pressed="${!S.pack}">Everything</button>${Object.entries(PACKS).map(([k, v]) => `<button class="sm" data-pack="${k}" aria-pressed="${S.pack === k}">${v}</button>`).join('')}</div>` : ''}
-<button class="big" id="go1">▼ ${!e && going ? 'KEEP DESCENDING' : !e && done ? 'SEE TODAY’S BOARD' : 'BEGIN DESCENT'} ▼</button>
-<div class="row"><span class="lab">${e ? `DIVE #${mem.dives + 1}` : `DIVE #${n}`}</span><div class="row"><button class="sm" id="how1" aria-expanded="${!!S.how}">How to play</button>${e ? `<button class="sm" id="packs" aria-expanded="${!!S.packs}">Themed packs</button><button class="sm" id="today">Today’s dive</button>` : '<button class="sm" id="list">Past dives</button><button class="sm" id="unl">Unlimited ∞</button>'}</div></div>
+    const e = S.mode === 'endless', n = dayNo(), done = mem.days[n], going = mem.live?.n === n && (mem.live.log.length || done), pool = e ? unlocked().length : 0, shut = e && pool < LEN;
+    return `<div id="home"><header><h1><small>Samsung trivia</small>${NAME.toUpperCase()}</h1><p class="sub">${e ? (S.pack ? PACKS[S.pack].toUpperCase() : 'UNLIMITED') : 'THE DAILY DIVE'}</p><p>${e ? (shut ? 'opens once you finish today’s dive' : pool < PROMPTS.length ? `${pool} of ${PROMPTS.length} questions so far · each daily dive adds more` : 'dive after dive · rarer answers sink deeper') : 'one dive a day · same 7 for everyone'}</p>${e ? '' : '<p id="count"></p>'}</header>
+<div id="deck">${S.how ? `<ul id="how"><li>7 prompts a dive. 25 seconds to name one thing.</li><li>Rare answers score big. Obvious ones float.</li><li>The pick that feels clever? Everyone else thought of it too.</li><li>Every point sinks you 10 metres. 700 is the black hole.</li><li>The daily is the same for everyone. One go each, then put your name on the board. A new one opens at 9am Melbourne time.</li><li>Yesterday’s dive moves to Past dives. Play those as often as you like. They don’t change the board.</li><li>Unlimited never ends. Questions join it once they have been in a daily dive.</li></ul>` : ''}${S.packs ? `<div class="row" style="justify-content:flex-start"><button class="sm" data-pack="" aria-pressed="${!S.pack}">Everything</button>${Object.entries(PACKS).map(([k, v]) => `<button class="sm" data-pack="${k}" aria-pressed="${S.pack === k}"${unlocked(k).length < LEN ? ' disabled' : ''}>${v}</button>`).join('')}</div>${Object.keys(PACKS).some(k => unlocked(k).length < LEN) ? `<p class="fine">A pack opens once ${LEN} of its questions have been in a daily dive.</p>` : ''}` : ''}
+${shut ? '<button class="big" id="today">▼ GO TO TODAY’S DIVE ▼</button>' : `<button class="big" id="go1">▼ ${!e && going ? 'KEEP DESCENDING' : !e && done ? 'SEE TODAY’S BOARD' : 'BEGIN DESCENT'} ▼</button>`}
+<div class="row"><span class="lab">${e ? `DIVE #${mem.dives + 1}` : `DIVE #${n}`}</span><div class="row"><button class="sm" id="how1" aria-expanded="${!!S.how}">How to play</button>${e ? `<button class="sm" id="packs" aria-expanded="${!!S.packs}">Themed packs</button>${shut ? '' : '<button class="sm" id="today">Today’s dive</button>'}` : '<button class="sm" id="list">Past dives</button><button class="sm" id="unl">Unlimited ∞</button>'}</div></div>
 <p class="fine" style="padding-right:50px">A fan game for the team, inspired by Krillion. Not made by Samsung or Krillion.</p></div></div>`;
   },
   archive() {

@@ -46,6 +46,7 @@ const SHEET = (() => {
   const inDaily = (id, n) => from[id] != null && from[id] <= n && PROMPTS.some(p => p.id === id);
   return {
     read, load, start(f) { free = f; load(); }, busy: () => !!job, wait: () => Promise.race([job, new Promise(r => setTimeout(r, 3500))]),
+    due: id => from[id] != null, // it has a place in the daily dives, now or later
     pool: n => [...BASE.values(), ...Object.keys(from).filter(id => id.startsWith('new-') && inDaily(id, n)).sort()],
     fit(out, mix, n) { const spare = mix.filter(id => !out.includes(id) && inDaily(id, n)); return out.map(id => inDaily(id, n) ? id : spare.shift()).filter(Boolean); },
   };
