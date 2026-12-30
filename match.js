@@ -2,7 +2,8 @@
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/['’‘`."]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const FILLER = ['samsung', 'galaxy', 'the', 'a', 'an', 'my'];
 function spellings(p, s) {
-  const w = norm(s).split(' '), out = [w.join('')];
+  // a slip in "samsung" or "galaxy" still counts as filler
+  const w = norm(s).split(' ').map(x => ['samsung', 'galaxy'].find(f => dist(x, f, 1) <= 1) || x), out = [w.join('')];
   // only ever drop filler when something is left over
   const drop = (from, list) => { const r = from.filter((x, i) => !(list.includes(x) && !(x === 'a' && i))); return r.length ? r : from; };
   const a = drop(w, FILLER); out.push(a.join(''));
@@ -44,17 +45,27 @@ function dist(a, b, max) {
   return r[b.length];
 }
 const singular = k => k.endsWith('ies') ? k.slice(0, -3) + 'y' : k.endsWith('es') ? k.slice(0, -2) : k.endsWith('s') ? k.slice(0, -1) : k;
+// model numbers typed or listed as their own word: S24, A05s, 10e
+const codes = s => norm(s).split(' ').filter(w => /^[a-z]?\d+[a-z]?$/.test(w));
+const letters = k => [...k].sort().join('');
+// Clear typos are fixed on the spot (sure, fixed). Shakier guesses come back with sure: false, for the player to confirm.
 function find(p, text) {
   const { keys } = build(p), sp = spellings(p, text);
   for (const k of sp) if (keys.has(k)) return { a: keys.get(k), sure: true };
   for (const k of sp) for (const v of [singular(k), k + 's', k.endsWith('s') ? k.slice(0, -1) : k]) if (v.length > 2 && keys.has(v)) return { a: keys.get(v), sure: true };
   const nums = s => (s.match(/\d+/g) || []).join('-');
-  let best = null, score = 99, tie = false;
+  let best = null, score = 99, tie = false, sure = false;
   for (const k of sp) for (const [key, a] of keys) {
-    const L = Math.min(k.length, key.length), max = L >= 9 ? 2 : L >= 5 ? 1 : 0;
-    if (!max || nums(k) !== nums(key)) continue;
-    const d = dist(k, key, max);
-    if (d <= max && (d < score)) { best = a; score = d; tie = false; } else if (d === score && best !== a) tie = true;
+    const L = Math.min(k.length, key.length), max = L >= 9 ? 2 : L >= 4 ? 1 : 0;
+    if (!max || nums(k) !== nums(key) || (L === 4 && /\d/.test(k))) continue;
+    // right letters, wrong order: ranks behind a single slip but ahead of two
+    const mixed = L >= 5 && letters(k) === letters(key), d = dist(k, key, mixed ? 2 : max), rank = mixed && d === 2 ? 1.5 : d;
+    if (d > (mixed ? 2 : max)) continue;
+    if (rank < score) {
+      best = a; score = rank; tie = false;
+      // one letter out in a four-letter word is often another real word, and a different model number is never a typo
+      sure = (mixed || d === 1 && (L >= 5 || letters(k) === letters(key))) && codes(text).every(c => key.includes(c)) && a.names.flatMap(codes).every(c => !key.includes(c) || k.includes(c));
+    } else if (rank === score && best !== a) tie = true;
   }
-  return tie || !best ? null : { a: best, sure: false };
+  return tie || !best ? null : { a: best, sure, fixed: sure };
 }
