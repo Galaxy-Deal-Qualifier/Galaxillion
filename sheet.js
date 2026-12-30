@@ -48,6 +48,12 @@ const SHEET = (() => {
     read, load, start(f) { free = f; load(); }, busy: () => !!job, wait: () => Promise.race([job, new Promise(r => setTimeout(r, 3500))]),
     due: id => from[id] != null, // it has a place in the daily dives, now or later
     pool: n => [...BASE.values(), ...Object.keys(from).filter(id => id.startsWith('new-') && inDaily(id, n)).sort()],
-    fit(out, mix, n) { const spare = mix.filter(id => !out.includes(id) && inDaily(id, n)); return out.map(id => inDaily(id, n) ? id : spare.shift()).filter(Boolean); },
+    // mix is the week's shuffle: 49 to deal, then leftovers. Leftovers fill the gaps of questions that were taken out.
+    // A question that starts partway through a week takes the last place on its start day, and nothing else moves
+    fit(mix, at, first, n) {
+      const ok = id => inDaily(id, n), left = mix.slice(49).filter(ok), out = mix.slice(0, 49).map(id => ok(id) ? id : left.shift()).slice(at, at + 7), more = mix.filter(id => ok(id) && !out.includes(id));
+      const fresh = n === first ? [] : Object.keys(from).filter(id => id.startsWith('new-') && from[id] === n && ok(id)).sort().slice(0, 7);
+      return [...out.map(id => id || more.shift()).filter(Boolean).slice(0, 7 - fresh.length), ...fresh];
+    },
   };
 })();

@@ -13,12 +13,12 @@ if (mem.reset !== 1) { for (const k of ['days', 'me', 'board']) delete mem[k][1]
 const dayNo = DAY.now;
 const seeded = s => () => { s = s + 0x6D2B79F5 | 0; let x = Math.imul(s ^ s >>> 15, 1 | s); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; };
 function shuffle(a, r = Math.random) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-// one long shuffled run of every question, seven a day, so a question only comes back after six days
+// each week (seven dives) deals from one shuffle, fixed on its first day, so nothing comes up twice in a week
 const LIVE = typeof SHEET === 'undefined' ? null : SHEET; // the public copy reads its questions from a sheet
 function daily(n) {
   const slot = n === 1 || n === 7 ? 8 - n : n; // the reset swapped the first and seventh days, so day 1 got new questions
-  const all = LIVE ? LIVE.pool(n) : PROMPTS.map(p => p.id).sort(), per = Math.floor(all.length / LEN), k = slot - 1 + 7000 * per, round = Math.floor(k / per), mix = shuffle(all, seeded(round * 7919 + 13)), out = mix.slice((k % per) * LEN, (k % per) * LEN + LEN);
-  return LIVE ? LIVE.fit(out, mix, n) : out;
+  const first = n - (n - 1) % 7, at = (slot - 1) % 7 * LEN, all = LIVE ? LIVE.pool(first) : PROMPTS.map(p => p.id).sort(), mix = shuffle(all, seeded((7000 + (first - 1) / 7) * 7919 + 13));
+  return LIVE ? LIVE.fit(mix, at, first, n) : mix.slice(at, at + LEN);
 }
 // what Unlimited may ask: questions a daily dive has already used. Today's join once you have finished today's dive.
 // A question that is never due in a daily dive has nothing to give away, so it is in from the start
