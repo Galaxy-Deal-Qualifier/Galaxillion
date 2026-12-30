@@ -4,6 +4,7 @@ const SHEET = (() => {
   const URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRYa1doPp4Df8E-T9vObZ5p9GOx34PcxysAwvy-cekFZb3ZCGEzBSAL9xowtpLkg3JesWQLcztvpFnf/pub?gid=777&single=true&output=csv', KEEP = 'galaxillion-sheet';
   // the first set of questions, in the fixed order the daily dive is dealt from
   const BASE = new Map([["A series", "a-series"], ["Accessories", "accessory"], ["Galaxy AI", "ai"], ["Android nicknames", "android"], ["Home appliances", "appliance"], ["Samsung apps", "apps"], ["Bixby", "bixby"], ["Broken phones", "break"], ["Earbuds", "buds"], ["Camera modes", "camera"], ["Repair emails", "chain"], ["Price drops", "cheaper"], ["Closing jobs", "closing"], ["Team-ups", "collab"], ["Phone colours", "colour"], ["Computers", "computer"], ["Customer questions", "customerq"], ["Back room", "desk"], ["Team dreads", "dread"], ["End-of-day report", "eod"], ["Store calendar", "events"], ["Late excuses", "excuse"], ["Store floor", "floor"], ["Foldables", "fold"], ["Lost features", "gone"], ["Good Lock", "goodlock"], ["Samsung empire", "group"], ["Abbreviations", "jargon"], ["Centre memos", "memo"], ["Milkrun", "milkrun"], ["Not a phone", "not-phone"], ["Galaxy Note", "note"], ["Officeworks order", "officeworks"], ["Other phones", "oldphone"], ["Software versions", "oneui"], ["Ways to pay", "payment"], ["Galaxy over iPhone", "pitch"], ["Price comparisons", "pricecheck"], ["Trade-in brands", "rivals"], ["Retail jobs", "roles"], ["S series", "s-series"], ["Settings menu", "settings"], ["Spec sheet", "spec"], ["S Pen", "spen"], ["Stocktake", "stocktake"], ["Samsung stores", "stores"], ["Tablets", "tab"], ["Watch tracking", "track"], ["TVs", "tvs"], ["Walk-in reasons", "walkin"], ["Watches", "watch"]]);
+  const OPENED = ['buds', 'memo', 'payment', 'spen', 'eod', 'walkin', 'apps', 'desk', 'cheaper', 'bixby', 'gone', 'collab', 'watch', 'note']; // dealt to dives 1 and 2
   const PTS = [10, 15, 30, 60, 85, 100], first = { P: [...PROMPTS], E: { ...EXTRA } }, from = {};
   let free = () => true, got = 0, job = null;
   function csv(s) {
@@ -48,12 +49,22 @@ const SHEET = (() => {
     read, load, start(f) { free = f; load(); }, busy: () => !!job, wait: () => Promise.race([job, new Promise(r => setTimeout(r, 3500))]),
     due: id => from[id] != null, // it has a place in the daily dives, now or later
     pool: n => [...BASE.values(), ...Object.keys(from).filter(id => id.startsWith('new-') && inDaily(id, n)).sort()],
-    // mix is the week's shuffle: 49 to deal, then leftovers. Leftovers fill the gaps of questions that were taken out.
-    // A question that starts partway through a week takes the last place on its start day, and nothing else moves
-    fit(mix, at, first, n) {
-      const ok = id => inDaily(id, n), left = mix.slice(49).filter(ok), out = mix.slice(0, 49).map(id => ok(id) ? id : left.shift()).slice(at, at + 7), more = mix.filter(id => ok(id) && !out.includes(id));
-      const fresh = n === first ? [] : Object.keys(from).filter(id => id.startsWith('new-') && from[id] === n && ok(id)).sort().slice(0, 7);
-      return [...out.map(id => id || more.shift()).filter(Boolean).slice(0, 7 - fresh.length), ...fresh];
+    // mix is the week's shuffle. From dive 3 on, every dive has all four groups in it; dives 1 and 2 keep the plain deal they opened with
+    fit(mix, at, start, n) {
+      const ok = id => inDaily(id, n), fresh = n === start ? [] : Object.keys(from).filter(id => id.startsWith('new-') && from[id] === n && ok(id)).sort().slice(0, 7), more = l => mix.filter(id => ok(id) && !l.includes(id) && !fresh.includes(id));
+      if (n < 3) { const left = mix.slice(49).filter(ok), out = mix.slice(0, 49).map(id => ok(id) ? id : left.shift()).slice(at, at + 7), m = more(out); return [...out.map(id => id || m.shift()).filter(Boolean).slice(0, 7 - fresh.length), ...fresh]; }
+      const group = id => (PROMPTS.find(p => p.id === id) || first.P.find(p => p.id === id))?.pack, days = start === 1 ? 5 : 7, day = start === 1 ? n - 3 : n - start, count = {};
+      // Each group gets one seat a day before anything else is seated. Laid out group by group and dealt round the days, each day then gets some of each
+      const left = mix.filter(id => group(id) && !(start === 1 && OPENED.includes(id))), extra = new Set(left.filter(id => (count[group(id)] = (count[group(id)] || 0) + 1) > days));
+      const seats = [...left.filter(id => !extra.has(id)), ...extra].slice(0, days * 7), packs = Object.keys(PACKS), rank = id => packs.indexOf(group(id)) * 1e3 + mix.indexOf(id);
+      const grid = [...seats].sort((a, b) => rank(a) - rank(b)), spare = left.filter(id => !seats.includes(id) && ok(id));
+      // a question taken out midweek leaves its seat to a spare from the same group, and nobody else moves
+      const swap = new Map(); for (const id of grid) if (!ok(id)) { const i = spare.findIndex(x => group(x) === group(id)); swap.set(id, i < 0 ? null : spare.splice(i, 1)[0]); }
+      const mine = grid.filter((_, i) => i % days === day).sort((a, b) => mix.indexOf(a) - mix.indexOf(b)).map(id => swap.has(id) ? swap.get(id) : id), m = more([...grid, ...swap.values()]);
+      let out = mine.map(id => id || m.shift()).filter(Boolean); if (out.length < 7) out.push(...more(out).slice(0, 7 - out.length));
+      // a question that starts partway through a week takes a place on its start day from a group that can spare one
+      const has = new Set(fresh.map(group)), twice = new Set(out.filter(id => has.has(group(id)) || !has.add(group(id)))), keep = new Set([...out.filter(id => !twice.has(id)), ...twice].slice(0, 7 - fresh.length));
+      return [...out.filter(id => keep.has(id)), ...fresh];
     },
   };
 })();
