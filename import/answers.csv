@@ -1,0 +1,3940 @@
+TV plugs,10,Xbox,xbox series x
+TV plugs,10,PlayStation,"ps5, ps4, playstation 5, playstation 4, games console, console"
+TV plugs,10,Soundbar,"sound bar, speaker, speakers"
+TV plugs,10,HDMI,"hdmi cable, hdmi cord"
+TV plugs,10,Power,"power cord, plug, power cable"
+TV plugs,15,Nintendo Switch,"switch, nintendo, switch 2, wii"
+TV plugs,15,Laptop,"computer, pc, macbook"
+TV plugs,30,Chromecast,"google tv, google chromecast"
+TV plugs,30,Apple TV,apple tv box
+TV plugs,30,USB stick,"usb, flash drive, thumb drive, memory stick"
+TV plugs,30,DVD player,dvd
+TV plugs,30,Aerial,"antenna, aerial cable, coax, coaxial"
+TV plugs,30,Foxtel,"foxtel box, set top box, cable box, fetch, fetch tv, pay tv"
+TV plugs,30,Hard drive,"external hard drive, usb hard drive"
+TV plugs,30,Phone,"galaxy, iphone"
+TV plugs,60,Blu-ray player,"blu ray, bluray"
+TV plugs,60,Fire Stick,"firestick, amazon fire stick, fire tv"
+TV plugs,60,Headphones,earphones
+TV plugs,60,Home theatre,"home theater, amplifier, receiver, av receiver, surround sound"
+TV plugs,60,Webcam,"camera, slimfit cam"
+TV plugs,60,Ethernet,"internet cable, network cable, lan cable, ethernet cable"
+TV plugs,60,Keyboard,mouse
+TV plugs,60,Telstra TV,"roku, hubbl"
+TV plugs,85,Optical cable,"optical, toslink"
+TV plugs,85,Karaoke machine,"karaoke, microphone"
+TV plugs,85,One Connect box,one connect
+TV plugs,85,Record player,turntable
+TV plugs,85,Steam Deck,"steam link, rog ally"
+TV plugs,85,Security camera,"dvr, nvr, cctv"
+TV plugs,85,Retro console,"nes, snes, sega, nintendo 64, n64, gamecube, atari, playstation 2"
+TV plugs,85,Subwoofer,sub
+TV plugs,85,AV cable,"rca, red white and yellow, composite, av"
+TV plugs,85,PVR,"recorder, tv recorder, tivo"
+TV plugs,85,DeX dock,"dex, dex pad"
+TV plugs,85,Camcorder,video camera
+TV plugs,85,Light strip,"led lights, bias lighting, lights"
+TV plugs,85,Satellite dish,satellite
+TV plugs,85,Wall mount,bracket
+TV plugs,85,Controller,"game controller, xbox controller"
+TV plugs,85,Projector,
+TV plugs,85,Tablet,"ipad, galaxy tab"
+TV plugs,85,Digital photo frame,digital camera
+TV plugs,85,CD player,stereo
+TV plugs,85,Raspberry Pi,
+TV plugs,85,Phone charger,charger
+TV plugs,85,Laserdisc,laserdisc player
+TV plugs,100,VCR,"vhs, vhs player, video player, video recorder, vcr player, video cassette"
+Air con settings,10,Cool,"cooling, cold"
+Air con settings,10,Heat,"heating, hot, warm"
+Air con settings,10,Temperature,"temperature up, temp, 24, 22, 24 degrees, degrees, 21, 23, temperature down, 18"
+Air con settings,10,Fan,"fan only, fan mode"
+Air con settings,10,Power,"on, off, on off"
+Air con settings,15,Timer,"on timer, off timer, set timer"
+Air con settings,15,Fan speed,"high, low, medium, speed, wind speed"
+Air con settings,15,Dry,"dehumidify, dehumidifier, dry mode"
+Air con settings,30,Swing,"air swing, air direction, vertical swing, direction, up and down, left and right"
+Air con settings,30,Sleep,"good sleep, night, good night, sleep mode"
+Air con settings,30,Auto,"automatic, ai auto"
+Air con settings,30,Eco,"energy saver, energy saving, economy, power saving"
+Air con settings,30,Quiet,"silent, whisper"
+Air con settings,30,Turbo,"fast, fast cool, boost, powerful, max, fast cooling"
+Air con settings,30,Mode,mode button
+Air con settings,60,Clean filter,"filter reset, filter, filter light"
+Air con settings,60,Self clean,"clean, auto clean, freeze wash"
+Air con settings,60,Wi-Fi,"wifi, smartthings, app control"
+Air con settings,60,Zones,"zone, zone control, rooms"
+Air con settings,60,Display light,"light, display, lighting"
+Air con settings,60,Beep,"beep off, mute, sound"
+Air con settings,60,Motion detect,"motion sensor, direct wind, indirect wind, md, sensor"
+Air con settings,60,Clock,time
+Air con settings,60,Away,"welcome cooling, welcome, geofencing, holiday mode"
+Air con settings,60,Purify,"air purify, spi, virus doctor, ioniser, ion, purifier"
+Air con settings,60,Child lock,lock
+Air con settings,85,Bixby,"voice control, alexa"
+Air con settings,85,Schedule,weekly schedule
+Air con settings,85,Dust sensor,air quality
+Air con settings,85,Usage,"energy monitor, energy usage"
+Air con settings,85,Humidity,
+Air con settings,85,Fahrenheit,celsius
+Air con settings,85,Settings,"options, menu"
+Air con settings,85,Defrost,
+Air con settings,85,Reset,
+Air con settings,85,8 degree heat,frost protection
+Air con settings,85,Single user,"2-step, 2 step, two step"
+Air con settings,85,Outdoor unit quiet,
+Air con settings,85,Arrow,"up arrow, up, down, plus, minus"
+Air con settings,85,Battery,"batteries, battery cover"
+Air con settings,85,Blade,
+Air con settings,85,AI comfort,"ai, ai energy mode"
+Air con settings,85,Emergency button,"auto restart, emergency"
+Air con settings,85,Follow me,
+Air con settings,85,Argument,"whatever dad says, dads permission"
+Air con settings,85,Vent,"recirculate, fresh air"
+Air con settings,100,WindFree,"wind free, wind-free, windfree cooling, windfree good sleep"
+Ultra devices,10,S26 Ultra,
+Ultra devices,10,S25 Ultra,
+Ultra devices,10,S24 Ultra,
+Ultra devices,10,S23 Ultra,
+Ultra devices,15,Fold8 Ultra,fold 8 ultra
+Ultra devices,15,Watch Ultra,ultra watch
+Ultra devices,30,S22 Ultra,
+Ultra devices,30,S21 Ultra,
+Ultra devices,30,S20 Ultra,
+Ultra devices,30,Note 20 Ultra,note 20
+Ultra devices,30,Watch Ultra 2,
+Ultra devices,60,Tab S11 Ultra,
+Ultra devices,60,Tab S12 Ultra,
+Ultra devices,60,Tab S10 Ultra,
+Ultra devices,60,Tab S9 Ultra,
+Ultra devices,85,Book3 Ultra,galaxy book 3 ultra
+Ultra devices,85,Book4 Ultra,galaxy book 4 ultra
+Ultra devices,85,Book5 Ultra,galaxy book 5 ultra
+Ultra devices,85,Book6 Ultra,galaxy book 6 ultra
+Ultra devices,100,Tab S8 Ultra,
+USB-C plugs,10,Charger,"charging cable, cable, power, cord, usb cable"
+USB-C plugs,10,Headphones,"earphones, wired headphones, wired earphones"
+USB-C plugs,10,USB stick,"flash drive, thumb drive, memory stick, pen drive, usb drive"
+USB-C plugs,10,Power bank,"powerbank, battery pack, portable charger"
+USB-C plugs,15,Laptop,"computer, pc"
+USB-C plugs,15,TV,"hdmi, hdmi cable, hdmi adapter, television"
+USB-C plugs,30,Headphone adapter,"aux adapter, headphone jack adapter, dongle, 3.5mm adapter"
+USB-C plugs,30,Mouse,
+USB-C plugs,30,Keyboard,
+USB-C plugs,30,Hard drive,"external hard drive, ssd, external ssd, portable ssd"
+USB-C plugs,30,Monitor,"screen, display, dex cable"
+USB-C plugs,30,Car,"android auto, car usb"
+USB-C plugs,30,Another phone,"old phone, phone, data transfer cable"
+USB-C plugs,60,Controller,"game controller, gamepad, xbox controller, ps5 controller"
+USB-C plugs,60,Microphone,"mic, wireless mic"
+USB-C plugs,60,Hub,"usb hub, dock, docking station, dex station, dex pad"
+USB-C plugs,60,SD card reader,"card reader, memory card reader, sd card, memory card"
+USB-C plugs,60,OTG adapter,"otg, usb adapter, adapter"
+USB-C plugs,60,Earbuds case,"buds, earbuds, earbud case"
+USB-C plugs,60,Watch charger,"watch, smartwatch, galaxy watch"
+USB-C plugs,60,Camera,"dslr, webcam, digital camera"
+USB-C plugs,60,Speaker,"speakers, soundbar"
+USB-C plugs,60,Fan,"mini fan, phone fan, cooling fan"
+USB-C plugs,60,Tablet,ipad
+USB-C plugs,60,Ethernet adapter,"ethernet, lan adapter, network cable"
+USB-C plugs,85,Piano,"midi keyboard, midi, electric piano"
+USB-C plugs,85,Guitar,"guitar adapter, amp, audio interface"
+USB-C plugs,85,DAC,headphone amp
+USB-C plugs,85,Light,"ring light, lamp, usb light, led light"
+USB-C plugs,85,Thermal camera,"thermal imaging, flir"
+USB-C plugs,85,Endoscope,"inspection camera, borescope"
+USB-C plugs,85,Microscope,
+USB-C plugs,85,Dust plug,"dust cover, plug"
+USB-C plugs,85,Lint,"pocket lint, dust, dirt, fluff"
+USB-C plugs,85,Projector,
+USB-C plugs,85,Security key,yubikey
+USB-C plugs,85,Payment terminal,"eftpos, card machine, square reader"
+USB-C plugs,85,Drone,drone controller
+USB-C plugs,85,Heart monitor,"glucose meter, blood pressure monitor, medical device"
+USB-C plugs,85,Ultrasound,
+USB-C plugs,85,Car diagnostic,"obd, obd reader"
+USB-C plugs,85,Record player,turntable
+USB-C plugs,85,VR headset,"ar glasses, xreal, vr"
+USB-C plugs,85,Floppy drive,"floppy disk drive, dvd drive, cd drive"
+USB-C plugs,85,Toothpick,"pin, needle"
+USB-C plugs,85,Telescope,
+USB-C plugs,85,Barcode scanner,scanner
+USB-C plugs,85,Lava lamp,"toy, usb toy"
+USB-C plugs,85,Battery tester,usb tester
+USB-C plugs,85,Drum kit,electronic drums
+USB-C plugs,85,Arduino,raspberry pi
+USB-C plugs,100,Printer,"usb printer, receipt printer"
+TV settings,10,Brightness,backlight
+TV settings,10,Volume,"mute, sound"
+TV settings,10,Contrast,
+TV settings,10,Colour,"color, colours, saturation"
+TV settings,10,Wi-Fi,"wifi, network, internet, connection"
+TV settings,15,Movie mode,"movie, cinema"
+TV settings,15,Game mode,"game, gaming"
+TV settings,15,Subtitles,"captions, closed captions"
+TV settings,30,Sharpness,
+TV settings,30,Standard,standard picture
+TV settings,30,Dynamic,vivid
+TV settings,30,Tint,
+TV settings,30,Sleep timer,"timer, off timer, sleep"
+TV settings,30,Sound output,"speaker, speakers, soundbar, tv speaker"
+TV settings,30,Picture size,"aspect ratio, zoom, 16:9, screen size"
+TV settings,30,Picture mode,picture
+TV settings,30,Sound mode,"amplify, adaptive sound"
+TV settings,30,Bluetooth,
+TV settings,60,Filmmaker Mode,"filmmaker, film maker"
+TV settings,60,Ambient,"ambient mode, art mode"
+TV settings,60,Input,"source, hdmi, inputs"
+TV settings,60,Language,"english, audio language"
+TV settings,60,Eco,"energy saving, power saving, energy saver, eco solution"
+TV settings,60,HDR,"hdr10, hdr10+"
+TV settings,60,Colour tone,"warm, warm tone, cool, color tone, white balance"
+TV settings,60,Parental lock,"pin, parental controls, channel lock, child lock"
+TV settings,60,Software update,"update, updates"
+TV settings,60,Channel tuning,"auto tuning, tune, tune channels, channels, retune, scan"
+TV settings,60,Bass,"treble, equaliser, equalizer"
+TV settings,85,Local dimming,dimming
+TV settings,85,Audio description,"voice guide, accessibility"
+TV settings,85,Q-Symphony,q symphony
+TV settings,85,Digital output audio,"arc, earc"
+TV settings,85,Clock,"time, date"
+TV settings,85,Factory reset,"reset, restore"
+TV settings,85,Location,postcode
+TV settings,85,Autoplay,"autorun, autorun last app, auto run"
+TV settings,85,Voice assistant,"bixby, alexa, voice"
+TV settings,85,Eye comfort,"eye saver, blue light, eye care"
+TV settings,85,Multi View,"multiview, split screen, picture in picture"
+TV settings,85,Screen saver,screensaver
+TV settings,85,Gamma,"shadow detail, st.2084"
+TV settings,85,Privacy,"terms, ads, privacy choices"
+TV settings,85,Pixel shift,"pixel refresh, panel care, screen burn protection"
+TV settings,85,SmartThings,
+TV settings,85,Wallpaper,
+TV settings,85,Reduce blue,rgb only
+TV settings,85,Dialogue,"speech, amplify voice, active voice amplifier, clear voice"
+TV settings,85,Upscaling,"ai upscaling, vision ai, ai mode"
+TV settings,85,Panel lock,button lock
+TV settings,85,HbbTV,"freeview, epg"
+TV settings,85,Retail mode,"store mode, demo mode, store demo"
+TV settings,85,Wake on LAN,
+TV settings,85,Store,
+TV settings,100,Motion smoothing,"picture clarity, auto motion plus, motion plus, soap opera effect, motion, judder, blur reduction, picture clarity settings"
+Laptop keys,10,Space,"spacebar, space bar"
+Laptop keys,10,Enter,return
+Laptop keys,10,Shift,
+Laptop keys,10,Ctrl,control
+Laptop keys,10,Backspace,back space
+Laptop keys,10,Delete,del
+Laptop keys,15,Tab,
+Laptop keys,15,Esc,escape
+Laptop keys,15,Caps Lock,"caps, capslock"
+Laptop keys,30,Alt,
+Laptop keys,30,Windows,"start, win, windows key, command"
+Laptop keys,30,F1,"f2, f3, f4, f5, f6, f7, f8, f9, f10, f11, f12, function keys, f keys"
+Laptop keys,30,Fn,function
+Laptop keys,30,Arrows,"arrow, up, down, left, right, up arrow, arrow keys"
+Laptop keys,30,Volume,"volume up, volume down, mute"
+Laptop keys,30,Brightness,"brightness up, brightness down"
+Laptop keys,30,Power,"on, off, power on"
+Laptop keys,30,Full stop,"period, dot"
+Laptop keys,30,Question mark,"slash, forward slash"
+Laptop keys,60,Comma,
+Laptop keys,60,Exclamation mark,exclamation point
+Laptop keys,60,At,"at sign, at symbol"
+Laptop keys,60,Home,
+Laptop keys,60,End,
+Laptop keys,60,Insert,ins
+Laptop keys,60,Page up,"pg up, pgup"
+Laptop keys,60,Page down,"pg down, pgdn"
+Laptop keys,60,Num Lock,"numlock, number lock"
+Laptop keys,60,Plus,s plus
+Laptop keys,60,Minus,"dash, hyphen, underscore"
+Laptop keys,60,Hash,hashtag
+Laptop keys,60,Dollar,dollar sign
+Laptop keys,60,Fingerprint,"fingerprint reader, finger print"
+Laptop keys,60,Copilot,"co-pilot, ai, copilot key"
+Laptop keys,85,Tilde,"squiggle, grave, backtick"
+Laptop keys,85,Asterisk,"star, times"
+Laptop keys,85,Brackets,"bracket, square brackets, parentheses, curly brackets"
+Laptop keys,85,Semicolon,"semi colon, colon"
+Laptop keys,85,Apostrophe,"quote, quotation marks, inverted commas, quotes"
+Laptop keys,85,Backslash,"back slash, pipe"
+Laptop keys,85,Ampersand,"&, and"
+Laptop keys,85,Percent,percentage
+Laptop keys,85,Caret,hat
+Laptop keys,85,Scroll Lock,scroll
+Laptop keys,85,Pause,"break, pause break"
+Laptop keys,85,Menu,"right click, context menu"
+Laptop keys,85,Airplane mode,"aeroplane mode, flight mode"
+Laptop keys,85,Keyboard light,"backlight, keyboard backlight"
+Laptop keys,85,Microphone,"mic, mic mute"
+Laptop keys,85,Touchpad,"trackpad, touchpad lock"
+Laptop keys,85,Play,"play pause, next, previous"
+Laptop keys,85,Settings,galaxy settings
+Laptop keys,85,Projector,"second screen, display switch"
+Laptop keys,85,Alt Gr,"altgr, option"
+Laptop keys,85,Clear,
+Laptop keys,85,Less than,greater than
+Laptop keys,85,Any key,any
+Laptop keys,100,Print Screen,"printscreen, prtsc, prt sc, print, screenshot, prtscn, prt scr"
+Fan Editions,10,S24 FE,
+Fan Editions,10,S25 FE,
+Fan Editions,10,S23 FE,
+Fan Editions,15,Buds FE,earbuds fe
+Fan Editions,15,S26 FE,
+Fan Editions,15,Flip7 FE,z flip 7 fe
+Fan Editions,30,S21 FE,
+Fan Editions,30,S20 FE,
+Fan Editions,30,Buds3 FE,
+Fan Editions,30,Watch FE,
+Fan Editions,60,Tab S9 FE,
+Fan Editions,60,Tab S10 FE,
+Fan Editions,60,Tab S9 FE+,
+Fan Editions,60,Tab S10 FE+,
+Fan Editions,85,Tab S7 FE,
+Fan Editions,100,Note FE,"note 7 fe, note fan edition"
+About phone,10,Model number,"model, model name, model code"
+About phone,10,IMEI,imei number
+About phone,10,Phone number,"number, mobile number"
+About phone,10,Storage,"gb, memory, 256gb, storage size"
+About phone,15,Android version,"android, version, operating system"
+About phone,15,Phone name,"name, device name, product name, galaxy"
+About phone,30,Software version,"software, software information, one ui, one ui version"
+About phone,30,Battery,"battery capacity, battery information, mah, battery size"
+About phone,30,Colour,color
+About phone,30,Barcode,"bar code, qr code"
+About phone,30,Samsung logo,"samsung, brand, logo"
+About phone,30,Build number,
+About phone,60,RAM,
+About phone,60,Legal information,"legal info, legal, terms and conditions, open source licences"
+About phone,60,SIM status,"sim, sim card status, esim, eid"
+About phone,60,Wi-Fi address,"wifi mac address, mac address, wifi address"
+About phone,60,Status,status information
+About phone,60,Processor,"chip, cpu, snapdragon, exynos"
+About phone,60,IP address,
+About phone,60,Bluetooth address,bluetooth
+About phone,60,Security patch,"security update, security patch level, android security"
+About phone,60,Knox version,knox
+About phone,60,Baseband version,baseband
+About phone,60,Kernel version,kernel
+About phone,60,Region,"country, country code, csc"
+About phone,85,Made in,"made in vietnam, vietnam, made in korea, country of origin"
+About phone,85,What's inside,"contents, box contents, in the box"
+About phone,85,Price,"price tag, cost"
+About phone,85,Uptime,up time
+About phone,85,Regulatory information,"certification, regulatory, rcm, ce mark, compliance"
+About phone,85,Warranty,"warranty info, warranty information"
+About phone,85,Google Play update,google play system update
+About phone,85,First use date,"first used, manufacture date, date made, date"
+About phone,85,Battery health,"battery status, cycle count, battery cycles"
+About phone,85,EAN,"upc, sku, product code"
+About phone,85,Network,"carrier, carrier version, service provider"
+About phone,85,5G,
+About phone,85,Screen size,"display size, dimensions"
+About phone,85,Weight,
+About phone,85,Camera,megapixels
+About phone,85,SAR,"sar value, radiation"
+About phone,85,Recycling symbol,"recycling, recycle, bin symbol"
+About phone,85,Seal,"sticker, tape"
+About phone,85,Picture of the phone,"photo, picture, image"
+About phone,85,Website,"samsung website, support, address, samsung address"
+About phone,85,Developer mode,developer options
+About phone,85,Reset,
+About phone,85,ICCID,
+About phone,100,Serial number,"serial, serial no, s/n, sn"
+Remote buttons,10,Power,"on, off, on off, power on"
+Remote buttons,10,Volume,"volume up, volume down, vol"
+Remote buttons,10,Mute,silence
+Remote buttons,10,Netflix,
+Remote buttons,10,Channel,"channel up, channel down, ch"
+Remote buttons,15,Home,"smart hub, home button"
+Remote buttons,15,Back,return
+Remote buttons,15,Prime Video,"prime, amazon prime, amazon, amazon prime video"
+Remote buttons,30,Play,"pause, play pause"
+Remote buttons,30,OK,"enter, select, middle"
+Remote buttons,30,Up,"down, left, right, arrows, arrow, direction"
+Remote buttons,30,Input,"source, hdmi"
+Remote buttons,30,Settings,"setting, gear, cog"
+Remote buttons,30,Numbers,"1, 2, 3, number pad, number, 0, 5, 7, 9"
+Remote buttons,30,Disney+,"disney, disney plus"
+Remote buttons,30,Menu,
+Remote buttons,30,YouTube,
+Remote buttons,30,Microphone,"mic, voice, bixby, voice search"
+Remote buttons,60,Guide,"tv guide, epg"
+Remote buttons,60,Info,"i, information"
+Remote buttons,60,Fast forward,"forward, skip, ff"
+Remote buttons,60,Rewind,back 10
+Remote buttons,60,Stop,
+Remote buttons,60,Record,rec
+Remote buttons,60,Exit,close
+Remote buttons,60,Subtitles,"captions, subt, cc, ad/subt"
+Remote buttons,60,Red,red button
+Remote buttons,60,Blue,"green, yellow, colour buttons, coloured buttons"
+Remote buttons,60,Stan,"kayo, binge, foxtel"
+Remote buttons,85,Text,"teletext, ttx, ttx/mix"
+Remote buttons,85,Sleep,"sleep timer, timer"
+Remote buttons,85,Samsung TV Plus,"tv plus, samsung tv"
+Remote buttons,85,Multi View,multiview
+Remote buttons,85,123,"color 123, 123 button, virtual numbers"
+Remote buttons,85,Picture mode,"p.mode, picture, p mode"
+Remote buttons,85,Aspect,"picture size, p.size, zoom, wide"
+Remote buttons,85,Last channel,"pre-ch, pre ch, previous channel, recall"
+Remote buttons,85,Favourites,"fav, favourite, favorite, star"
+Remote buttons,85,Apps,"app, more"
+Remote buttons,85,E-Manual,"e manual, help"
+Remote buttons,85,Channel list,ch list
+Remote buttons,85,Search,find
+Remote buttons,85,Eject,open
+Remote buttons,85,Game,"gaming, game mode, game bar"
+Remote buttons,85,Rakuten,"rakuten tv, hulu"
+Remote buttons,85,Tools,
+Remote buttons,85,Backlight,light
+Remote buttons,85,TV,"tv button, vcr, dvd"
+Remote buttons,85,Sound mode,"s.mode, sound"
+Remote buttons,85,Slow motion,slow
+Remote buttons,85,3D,
+Remote buttons,85,Dual,dual i-ii
+Remote buttons,85,Solar panel,"battery cover, sun"
+Remote buttons,100,Ambient,"ambient mode, art, art mode"
+Accessibility,10,Bigger text,"large text, font size, text size, bigger font, large font, big text, big font, bold font"
+Accessibility,10,TalkBack,"talk back, screen reader, voice reader"
+Accessibility,10,Voice typing,"voice to text, dictation, speech to text"
+Accessibility,10,Magnifier,"magnify, magnification, zoom, magnifying glass"
+Accessibility,15,Easy mode,"simple mode, seniors mode"
+Accessibility,15,Subtitles,"captions, live caption, closed captions, live captions"
+Accessibility,15,Bixby,"voice control, voice assistant, voice commands, voice access, gemini, google assistant"
+Accessibility,30,Dark mode,night mode
+Accessibility,30,Brightness,"extra dim, brighter screen"
+Accessibility,30,Colour correction,"color correction, colour blind mode, colour filter, color blind mode, colour adjustment"
+Accessibility,30,Hearing aid support,"hearing aids, hearing aid, hearing aid mode"
+Accessibility,30,Vibration,"vibrate, haptics"
+Accessibility,30,Bigger icons,"big icons, screen zoom, bigger buttons, large icons"
+Accessibility,30,Volume,"louder, loud, amplify, volume boost"
+Accessibility,30,Live transcribe,"transcribe, transcript"
+Accessibility,30,Eye comfort shield,"eye comfort, blue light filter"
+Accessibility,60,Colour inversion,"invert colours, color inversion, negative colours"
+Accessibility,60,High contrast,"high contrast fonts, high contrast keyboard, contrast"
+Accessibility,60,Assistant menu,"assistive menu, floating menu"
+Accessibility,60,One handed mode,"one handed, one hand mode"
+Accessibility,60,Speak keyboard,"read aloud, select to speak, text to speech, speak passwords"
+Accessibility,60,Mono audio,"mono, left right balance, sound balance"
+Accessibility,60,Sound notifications,"sound detector, sound detectors, baby crying detector, doorbell detector"
+Accessibility,60,Remove animations,"reduce animations, reduce motion"
+Accessibility,60,Universal switch,"switch access, switch"
+Accessibility,60,Touch delay,"tap duration, touch and hold delay, ignore repeated touches"
+Accessibility,60,S Pen,"stylus, pen"
+Accessibility,85,Braille,"braille keyboard, braille display"
+Accessibility,85,Face control,"head control, camera switches, eye tracking, face gestures"
+Accessibility,85,Relumino,relumino outline
+Accessibility,85,Ambient sound,amplify ambient sound
+Accessibility,85,Corner actions,"auto action, auto click, dwell"
+Accessibility,85,Interaction control,
+Accessibility,85,Mouse,"bigger cursor, big mouse pointer, pointer size, bigger pointer"
+Accessibility,85,Answer automatically,"auto answer, answer with volume key, power key ends call"
+Accessibility,85,Audio description,
+Accessibility,85,RTT,"real time text, teletypewriter, tty"
+Accessibility,85,Adapt sound,"hearing test, hearing check"
+Accessibility,85,Bixby Vision,"lookout, scene describer, describe image, image description"
+Accessibility,85,Voice label,nfc labels
+Accessibility,85,Slow keys,"sticky keys, bounce keys"
+Accessibility,85,Direct access,"accessibility button, accessibility shortcut"
+Accessibility,85,Fingerprint,face unlock
+Accessibility,85,Text call,bixby text call
+Accessibility,85,Reading glasses,glasses
+Accessibility,85,Grandkids,"grandchild, ask a kid"
+Accessibility,85,Watch vibration,vibrating watch
+Accessibility,85,Sip and puff,
+Accessibility,100,Flash notification,"flash, camera flash, flash alerts, flashing light, screen flash, light notification, flash notifications, torch notification"
+Headphone jack,10,S10,
+Headphone jack,10,S9,
+Headphone jack,10,S8,
+Headphone jack,10,S7,
+Headphone jack,15,S10e,
+Headphone jack,15,Note 9,
+Headphone jack,30,S10+,
+Headphone jack,30,S9+,
+Headphone jack,30,S8+,
+Headphone jack,30,S7 Edge,
+Headphone jack,30,S6,
+Headphone jack,30,S5,
+Headphone jack,30,Note 8,
+Headphone jack,60,S4,
+Headphone jack,60,S3,
+Headphone jack,60,S2,
+Headphone jack,60,S6 Edge,
+Headphone jack,60,Note 5,
+Headphone jack,60,Note 4,
+Headphone jack,60,Note 3,
+Headphone jack,60,Galaxy S,"s1, s 1, original s"
+Headphone jack,85,S6 Edge+,
+Headphone jack,85,S10 5G,
+Headphone jack,85,Note 2,
+Headphone jack,85,Galaxy Note,"note 1, original note"
+Headphone jack,85,Note 7,
+Headphone jack,85,Note FE,
+Headphone jack,85,Note Edge,
+Headphone jack,85,S5 Mini,
+Headphone jack,85,S4 Mini,
+Headphone jack,85,S3 Mini,
+Headphone jack,85,S4 Zoom,
+Headphone jack,85,S4 Active,
+Headphone jack,85,S5 Active,
+Headphone jack,85,S6 Active,
+Headphone jack,85,S7 Active,
+Headphone jack,85,S8 Active,
+Headphone jack,100,Note 10 Lite,
+2019 phones,10,S10,
+2019 phones,10,S10+,
+2019 phones,10,Note 10,
+2019 phones,10,Note 10+,
+2019 phones,15,S10e,
+2019 phones,15,Galaxy Fold,"fold, original fold, first fold, fold 1"
+2019 phones,30,A50,
+2019 phones,30,A20,
+2019 phones,30,A30,
+2019 phones,30,A70,
+2019 phones,30,A10,
+2019 phones,60,A80,
+2019 phones,60,A40,
+2019 phones,60,A90,
+2019 phones,60,A20e,
+2019 phones,60,A30s,
+2019 phones,60,A50s,
+2019 phones,60,A10s,
+2019 phones,60,A20s,
+2019 phones,60,M10,
+2019 phones,60,M20,
+2019 phones,60,M30,
+2019 phones,85,A70s,
+2019 phones,85,A60,
+2019 phones,85,A2 Core,
+2019 phones,85,M40,
+2019 phones,85,M30s,
+2019 phones,85,M10s,
+2019 phones,85,XCover 4s,"xcover 4, x cover 4s"
+2019 phones,85,W20,
+2019 phones,85,A10e,
+2019 phones,100,S10 5G,s 10 5g
+Fridge features,10,Freezer,freezer drawer
+Fridge features,10,Ice maker,"ice, ice dispenser, ice machine, ice cubes"
+Fridge features,10,Water dispenser,"water, cold water, chilled water"
+Fridge features,10,Screen,"touchscreen, touch screen, tv, tablet, family hub, display"
+Fridge features,10,Light,"lights, led light, interior light"
+Fridge features,15,Shelves,"shelf, glass shelves, adjustable shelves"
+Fridge features,15,Wi-Fi,"wifi, internet, smartthings"
+Fridge features,30,Crisper,"vegetable drawer, veggie drawer, vegetables, fruit drawer, crisper drawer"
+Fridge features,30,Camera,"cameras, camera inside, inside camera"
+Fridge features,30,French,"french door, four door, 4 door, double, side by side"
+Fridge features,30,Door alarm,"alarm, door beep, beep"
+Fridge features,30,Drawers,drawer
+Fridge features,30,Egg tray,"eggs, egg holder"
+Fridge features,30,Temperature control,"thermostat, temperature"
+Fridge features,30,Wine rack,"bottle rack, bottle shelf"
+Fridge features,60,Bespoke panels,"coloured panels, colour panels, bespoke, custom colours"
+Fridge features,60,Beverage centre,"beverage center, drinks door, showcase, water pitcher, autofill pitcher, jug"
+Fridge features,60,Convertible zone,"flexzone, flex zone, flex crisper, convertible, cool select, cool select plus"
+Fridge features,60,Handles,"handle, recessed handle, no handle"
+Fridge features,60,Magnets,"fridge magnets, magnet"
+Fridge features,60,Child lock,lock
+Fridge features,60,Crushed ice,"ice bites, slushy ice, cocktail ice"
+Fridge features,60,Speaker,"speakers, music, spotify, radio"
+Fridge features,60,Water filter,filter
+Fridge features,60,Stainless steel,"stainless, black, black steel"
+Fridge features,60,Butter shelf,"butter compartment, dairy shelf, dairy"
+Fridge features,60,Fast freeze,"power freeze, power cool, fast cool, quick cool"
+Fridge features,85,Auto open,"auto open door, touch to open, knock, voice open"
+Fridge features,85,Energy rating,"stars, energy stars, energy efficient"
+Fridge features,85,Food list,"shopping list, recipes, meal planning, food tracking"
+Fridge features,85,AI Vision Inside,"ai, food recognition, ai vision, ai food manager"
+Fridge features,85,Twin cooling,"twin cooling plus, two fans, no frost, frost free"
+Fridge features,85,Bixby,"voice assistant, voice control"
+Fridge features,85,Vacation mode,holiday mode
+Fridge features,85,Photos,"slideshow, photo"
+Fridge features,85,Notes,"memo, whiteboard, message board"
+Fridge features,85,Calendar,family calendar
+Fridge features,85,Doorbell,"ring doorbell, see who is at the door"
+Fridge features,85,Wheels,feet
+Fridge features,85,Deodoriser,"deodorizer, deodorising filter, uv, uv light"
+Fridge features,85,Inverter,"digital inverter, compressor"
+Fridge features,85,Kimchi,"kimchi drawer, kimchi fridge"
+Fridge features,85,Mirror,glass
+Fridge features,85,Metal cooling,metal cooling plate
+Fridge features,85,Reversible,reversible door
+Fridge features,85,Humidity control,humidity
+Fridge features,85,Games,"ai home, tiktok, youtube, browser"
+Fridge features,85,Peltier,hybrid cooling
+Fridge features,100,Soda water,"sparkling water, sparkling, soda, soda stream, sodastream, carbonated water"
+Gone apps,10,S Voice,"svoice, voice"
+Gone apps,10,S Health,"shealth, health"
+Gone apps,10,Samsung Pay,"pay, samsung pay mini"
+Gone apps,15,Samsung Messages,"messages, texts, sms"
+Gone apps,15,Milk Music,milk
+Gone apps,30,Samsung Kies,kies
+Gone apps,30,S Planner,"splanner, planner"
+Gone apps,30,Find My Mobile,
+Gone apps,30,Samsung Apps,"samsung app store, galaxy apps, app store"
+Gone apps,30,S Note,"snote, s memo, memo"
+Gone apps,30,Bixby Vision,vision
+Gone apps,60,Bixby Home,bixby home screen
+Gone apps,60,Samsung Daily,"daily, samsung free, free"
+Gone apps,60,Gear VR,"oculus, vr, samsung vr"
+Gone apps,60,WatchON,"watch on, remote, smart remote, peel, peel remote"
+Gone apps,60,DeX for PC,"dex on pc, dex"
+Gone apps,60,Samsung Cloud Gallery,"samsung cloud, gallery sync, cloud"
+Gone apps,60,Linux on DeX,linux
+Gone apps,60,S Translator,"translator, translate"
+Gone apps,60,Samsung Music Hub,music hub
+Gone apps,60,Samsung Experience,
+Gone apps,60,Samsung Max,"opera max, max, data saver"
+Gone apps,85,Milk Video,
+Gone apps,85,Samsung Video Hub,"video hub, video, videos"
+Gone apps,85,S Beam,beam
+Gone apps,85,Group Play,group cast
+Gone apps,85,Story Album,
+Gone apps,85,Samsung Level,level
+Gone apps,85,AllShare,"all share, allshare play, samsung link, link"
+Gone apps,85,Samsung Hub,hub
+Gone apps,85,SideSync,side sync
+Gone apps,85,Game Tuner,game launcher
+Gone apps,85,My Magazine,"flipboard, briefing, upday"
+Gone apps,85,Samsung Focus,focus
+Gone apps,85,Car Mode,"in car mode, car"
+Gone apps,85,Readers Hub,"books, learning hub, reader"
+Gone apps,85,Social Hub,
+Gone apps,85,S Suggest,
+Gone apps,85,Gear Manager,"gear, gear fit manager"
+Gone apps,85,Samsung Connect,connect
+Gone apps,85,Bada,bada store
+Gone apps,85,S Console,
+Gone apps,85,Papergarden,paper garden
+Gone apps,85,Samsung Flow,flow
+Gone apps,85,Smart Switch for PC,
+Gone apps,85,TouchWiz,
+Gone apps,100,ChatON,"chat on, chat, messenger, chatting"
+S Pen ready,10,S26 Ultra,
+S Pen ready,10,S25 Ultra,
+S Pen ready,10,S24 Ultra,
+S Pen ready,10,S23 Ultra,
+S Pen ready,10,Note 20 Ultra,
+S Pen ready,15,Fold6,z fold 6
+S Pen ready,15,S21 Ultra,
+S Pen ready,30,S22 Ultra,
+S Pen ready,30,Note 20,
+S Pen ready,30,Note 10,
+S Pen ready,30,Note 10+,
+S Pen ready,30,Note 9,
+S Pen ready,30,Fold5,
+S Pen ready,30,Fold4,
+S Pen ready,30,Tab S11,
+S Pen ready,30,Tab S11 Ultra,
+S Pen ready,60,Fold3,
+S Pen ready,60,Note 8,
+S Pen ready,60,Note 5,
+S Pen ready,60,Note 4,
+S Pen ready,60,Note 3,
+S Pen ready,60,Tab S10 Ultra,
+S Pen ready,60,Tab S10+,
+S Pen ready,60,Tab S9,
+S Pen ready,60,Tab S9 Ultra,
+S Pen ready,60,Tab S9+,
+S Pen ready,60,Tab S9 FE,
+S Pen ready,60,Tab S10 FE,
+S Pen ready,60,Tab S6 Lite,
+S Pen ready,60,Tab S10 Lite,
+S Pen ready,60,Tab S12 Ultra,
+S Pen ready,60,Tab S12+,
+S Pen ready,85,Note 2,
+S Pen ready,85,Note 7,
+S Pen ready,85,Note FE,
+S Pen ready,85,Note 10 Lite,
+S Pen ready,85,Note Edge,
+S Pen ready,85,Galaxy Note,note 1
+S Pen ready,85,Tab S8,
+S Pen ready,85,Tab S8 Ultra,
+S Pen ready,85,Tab S8+,
+S Pen ready,85,Tab S7,
+S Pen ready,85,Tab S7+,
+S Pen ready,85,Tab S7 FE,
+S Pen ready,85,Tab S6,
+S Pen ready,85,Tab S4,
+S Pen ready,85,Tab S3,
+S Pen ready,85,Tab Active5,
+S Pen ready,85,Tab Active3,
+S Pen ready,85,Tab Active4 Pro,
+S Pen ready,85,Note 10.1,
+S Pen ready,85,Note Pro 12.2,note pro
+S Pen ready,85,Galaxy Book 360,"book 360, galaxy book pro 360, book3 pro 360, book4 pro 360, book5 pro 360, laptop"
+S Pen ready,100,Galaxy Chromebook,"chromebook, samsung chromebook"
+2022 phones,10,S22 Ultra,
+2022 phones,10,S22,
+2022 phones,10,S22+,
+2022 phones,15,Flip4,
+2022 phones,15,Fold4,
+2022 phones,30,A53,
+2022 phones,30,A33,
+2022 phones,30,A13,
+2022 phones,30,A23,
+2022 phones,60,A04,
+2022 phones,60,A04s,
+2022 phones,60,A04e,
+2022 phones,60,M13,
+2022 phones,60,M53,
+2022 phones,60,M33,
+2022 phones,60,M23,
+2022 phones,85,XCover6 Pro,"xcover 6 pro, xcover 6, x cover 6"
+2022 phones,85,F13,
+2022 phones,85,F23,
+2022 phones,85,W23,
+2022 phones,100,A73,
+Washing cycles,10,Quick,"fast, quick wash, 15 minute, super speed, express, speed"
+Washing cycles,10,Delicates,"delicate, gentle, hand"
+Washing cycles,10,Heavy duty,"heavy, heavy soil, intensive"
+Washing cycles,10,Spin,"spin only, spin speed"
+Washing cycles,10,Rinse,"rinse only, rinse and spin, extra rinse"
+Washing cycles,15,Cotton,"cottons, normal, everyday, daily, regular"
+Washing cycles,15,Wool,"woollens, woolens, wools"
+Washing cycles,15,Cold,"cold water, 20 degrees"
+Washing cycles,30,Eco,"eco 40-60, energy saving, energy saver"
+Washing cycles,30,Bedding,"sheets, bed, blankets, doona"
+Washing cycles,30,Hot,"hot water, warm, 60 degrees, temperature, 40 degrees"
+Washing cycles,30,Synthetics,"synthetic, polyester"
+Washing cycles,30,Towels,towel
+Washing cycles,30,Delay start,"delay end, delay, timer"
+Washing cycles,30,Baby care,"baby, baby clothes"
+Washing cycles,30,Colours,"colour, colors, color, darks, dark"
+Washing cycles,30,Sports,"sportswear, activewear, active wear"
+Washing cycles,60,Whites,"white, bright whites"
+Washing cycles,60,Jeans,denim
+Washing cycles,60,Steam,"hygiene steam, sanitise, sanitize, hygiene, allergy"
+Washing cycles,60,Shirts,"shirt, business shirts"
+Washing cycles,60,Soak,"bubble soak, pre soak, presoak"
+Washing cycles,60,Drain,"drain only, drain/spin"
+Washing cycles,60,Prewash,pre wash
+Washing cycles,60,Outdoor,"waterproof, jackets, outdoor care"
+Washing cycles,60,EcoBubble,"ecobubble, eco bubble, bubble"
+Washing cycles,60,AI Wash,"ai, smart, auto, auto optimal wash"
+Washing cycles,60,Child lock,"lock, door lock"
+Washing cycles,60,Dry,"tumble dry, wash and dry, air dry"
+Washing cycles,60,Mixed load,"mixed, mixed fabrics"
+Washing cycles,85,Silent,"silent wash, night, quiet"
+Washing cycles,85,Cloudy day,
+Washing cycles,85,Stain removal,"stain, stains"
+Washing cycles,85,Permanent press,"perm press, easy iron, easy care, iron"
+Washing cycles,85,Water level,"water saving, water"
+Washing cycles,85,Auto dispense,"auto dose, detergent, softener, fabric softener"
+Washing cycles,85,Add wash,"addwash, add door, add clothes"
+Washing cycles,85,Curtains,curtain
+Washing cycles,85,Shoes,sneakers
+Washing cycles,85,Silk,"lingerie, underwear"
+Washing cycles,85,Soil level,soil
+Washing cycles,85,Intense cold,
+Washing cycles,85,Less microfibre,"less microfiber, microfibre"
+Washing cycles,85,Download,downloaded cycle
+Washing cycles,85,Power foam,
+Washing cycles,85,Pet,pet hair
+Washing cycles,85,School uniform,uniform
+Washing cycles,85,Start,"pause, power, start pause"
+Washing cycles,85,Refresh,"air wash, airwash"
+Washing cycles,100,Drum clean,"drum clean+, tub clean, clean, self clean, eco drum clean, drum"
+Make it yours,10,Wallpaper,"background, home screen wallpaper, picture"
+Make it yours,10,Case,"phone case, cover"
+Make it yours,10,Ringtone,"ring tone, notification sound, sounds, sound"
+Make it yours,10,Lock screen,"lock screen photo, lock screen wallpaper"
+Make it yours,10,Theme,themes
+Make it yours,15,Widgets,widget
+Make it yours,15,Colour,"color, colour palette, colours, phone colour"
+Make it yours,15,Font,"text, text style, font style, writing"
+Make it yours,30,Font size,text size
+Make it yours,30,Dark mode,night mode
+Make it yours,30,Always On Display,aod
+Make it yours,30,Clock style,"clock, lock screen clock"
+Make it yours,30,Stickers,sticker
+Make it yours,30,Home screen layout,"app layout, layout, home screen, app order"
+Make it yours,30,Folders,"folder, app folders"
+Make it yours,30,Pop socket,"popsocket, ring grip, strap, charm, phone charm"
+Make it yours,30,Vibration,vibration pattern
+Make it yours,60,Keyboard,"keyboard theme, keyboard colour"
+Make it yours,60,Alarm sound,"alarm, alarm tone"
+Make it yours,60,Screen protector,
+Make it yours,60,Name,"phone name, bluetooth name, device name"
+Make it yours,60,Language,spanish
+Make it yours,60,Edge lighting,"edge light, notification light"
+Make it yours,60,Navigation buttons,"buttons, gestures, nav bar, swipe gestures"
+Make it yours,60,Watch face,watch
+Make it yours,60,Brightness,screen brightness
+Make it yours,60,Charging animation,charging sound
+Make it yours,60,Skin,"dbrand, wrap, phone skin"
+Make it yours,60,AR Emoji,"emoji, avatar"
+Make it yours,60,Notification style,"notifications, pop ups, notification pop up"
+Make it yours,60,Grid,"grid size, icon size, app size"
+Make it yours,60,Good Lock,"launcher, nova launcher, theme park"
+Make it yours,60,Fingerprint animation,
+Make it yours,85,Profile photo,"profile picture, account photo"
+Make it yours,85,Voicemail,voicemail greeting
+Make it yours,85,Volume,
+Make it yours,85,Call background,"caller background, call screen, call wallpaper"
+Make it yours,85,Bixby voice,"voice, assistant voice"
+Make it yours,85,Boot animation,"start up sound, startup sound"
+Make it yours,85,Lock screen shortcuts,shortcuts
+Make it yours,85,Quick panel,quick settings
+Make it yours,85,Screen saver,
+Make it yours,85,Cover screen,"flip cover, flip screen"
+Make it yours,85,Contact photos,contact photo
+Make it yours,85,Refresh rate,"resolution, screen mode, vivid"
+Make it yours,85,Edge panel,edge panels
+Make it yours,85,Side button,side key
+Make it yours,85,Autocorrect,dictionary
+Make it yours,85,Screen timeout,timeout
+Make it yours,85,Photo behind the case,"photo in case, polaroid"
+Make it yours,85,S Pen,s pen sound
+Make it yours,85,Lights,led cover
+Make it yours,85,Battery percentage,status bar
+Make it yours,85,Secret text tone,"text tone, custom ringtone, message tone"
+Make it yours,85,Panels,"flip panels, bespoke edition, bespoke"
+Make it yours,85,Weather effects,"live wallpaper, video wallpaper, moving wallpaper"
+Make it yours,85,Modes,routines
+Make it yours,100,Icons,"icon pack, app icons, icon shape, icon, icon packs, icon theme"
+Outside a phone,10,Screen,"display, glass, touchscreen"
+Outside a phone,10,Camera,"cameras, lens, camera lens"
+Outside a phone,10,Charging port,"usb-c port, usb port, charger port, port"
+Outside a phone,10,Power button,"side button, side key, lock button"
+Outside a phone,15,Selfie camera,"front camera, hole punch, punch hole"
+Outside a phone,15,Speaker,"speakers, bottom speaker, loudspeaker"
+Outside a phone,30,Volume buttons,"volume button, volume keys, volume rocker, volume"
+Outside a phone,30,SIM tray,"sim slot, sim card tray, sim card slot"
+Outside a phone,30,Flash,"torch, flashlight, led"
+Outside a phone,30,Samsung logo,"logo, brand name, samsung name, branding"
+Outside a phone,60,Back glass,"back, back cover, back panel, rear glass"
+Outside a phone,60,Frame,"metal frame, sides, edges, edge"
+Outside a phone,60,S Pen,"pen, stylus"
+Outside a phone,60,Hinge,"fold, crease"
+Outside a phone,60,Earpiece,"ear speaker, top speaker, call speaker"
+Outside a phone,60,Bezel,"bezels, border"
+Outside a phone,85,Camera bump,"camera island, camera ring, camera rings, camera housing"
+Outside a phone,85,Antenna lines,"antenna, antenna bands, lines"
+Outside a phone,85,Headphone jack,"aux, aux port, audio jack"
+Outside a phone,85,Home button,home key
+Outside a phone,85,Bixby button,bixby key
+Outside a phone,85,Cover screen,"outer screen, flex window"
+Outside a phone,85,Heart rate sensor,heart sensor
+Outside a phone,85,Colour,"color, paint"
+Outside a phone,85,Regulatory text,"model number, serial number, imei, small print"
+Outside a phone,85,Scratches,"scratch, cracks, crack, damage"
+Outside a phone,85,Fingerprints,"smudges, smudge, dust"
+Outside a phone,85,Laser autofocus,"laser, sensor, sensors"
+Outside a phone,100,Microphone hole,"microphone, mic, mic hole, mics, microphones"
+2024 phones,10,S24 Ultra,
+2024 phones,10,S24,
+2024 phones,10,S24+,
+2024 phones,15,S24 FE,
+2024 phones,15,Flip6,
+2024 phones,15,Fold6,
+2024 phones,30,A55,
+2024 phones,30,A35,
+2024 phones,30,A15,
+2024 phones,30,A25,
+2024 phones,30,A16,
+2024 phones,60,A06,
+2024 phones,60,M55,
+2024 phones,60,M35,
+2024 phones,60,M15,
+2024 phones,60,XCover7,"xcover 7, x cover 7"
+2024 phones,85,F55,
+2024 phones,85,F15,
+2024 phones,85,M05,
+2024 phones,85,F05,
+2024 phones,85,M55s,
+2024 phones,85,W25,
+2024 phones,85,C55,
+2024 phones,100,Fold Special Edition,"fold6 special edition, fold se, z fold special edition, fold 6 se"
+Oven settings,10,Defrost,thaw
+Oven settings,10,Grill,griller
+Oven settings,10,Bake,"baking, conventional"
+Oven settings,10,Fan forced,"fan, convection, fan bake"
+Oven settings,10,Reheat,"heat, heat up, warm up"
+Oven settings,10,Popcorn,
+Oven settings,15,Air fry,"air fryer, airfry"
+Oven settings,15,Roast,roasting
+Oven settings,15,High,"full power, power level, medium, low"
+Oven settings,30,Steam,"steam cook, add steam, steaming"
+Oven settings,30,Timer,"time, kitchen timer"
+Oven settings,30,Pizza,intensive
+Oven settings,30,Keep warm,"warm, warming, plate warming"
+Oven settings,30,Clock,set clock
+Oven settings,30,Add 30 seconds,"+30s, 30 seconds, plus 30, quick start, 30s"
+Oven settings,30,Temperature,"180, 180 degrees, 200 degrees"
+Oven settings,30,Preheat,"pre heat, fast preheat, rapid heat"
+Oven settings,60,Broil,"top heat, top grill"
+Oven settings,60,Bottom heat,"bottom, bottom element"
+Oven settings,60,Child lock,lock
+Oven settings,60,Light,"oven light, lamp"
+Oven settings,60,Dual cook,"dual cook flex, two zones, dual"
+Oven settings,60,Slow cook,slow
+Oven settings,60,Potato,"jacket potato, baked potato"
+Oven settings,60,Melt,"soften, butter, chocolate, melt butter"
+Oven settings,60,Proof,"prove, dough, dough proof, proofing"
+Oven settings,60,Beverage,"drink, coffee"
+Oven settings,60,Frozen food,"frozen, frozen dinner"
+Oven settings,60,Auto cook,"sensor cook, auto"
+Oven settings,60,Rice,pasta
+Oven settings,60,Vegetables,"veggies, fresh vegetables"
+Oven settings,60,Dehydrate,"dry, drying"
+Oven settings,85,Rotisserie,spit
+Oven settings,85,Sous vide,air sous vide
+Oven settings,85,Turntable,"turntable off, plate"
+Oven settings,85,Eco,eco mode
+Oven settings,85,Meat probe,"probe, temperature probe"
+Oven settings,85,Bread,toast
+Oven settings,85,Yoghurt,"yogurt, ferment"
+Oven settings,85,Chicken,"meat, fish"
+Oven settings,85,Healthy cook,healthy
+Oven settings,85,Deodorise,"deodorize, deodorisation, freshen"
+Oven settings,85,Steam clean,clean
+Oven settings,85,Sabbath,sabbath mode
+Oven settings,85,Browning,"brown, crisp, crusty plate, grill plate"
+Oven settings,85,Combination,"combi, microwave and grill, combo"
+Oven settings,85,Delay start,delay
+Oven settings,85,Kids meals,"nuggets, chicken nuggets"
+Oven settings,85,Soup,
+Oven settings,85,Mute,"sound off, silent"
+Oven settings,85,AI Pro Cooking,"ai, camera"
+Oven settings,85,Stop,"cancel, start"
+Oven settings,100,Pyrolytic,"self clean, pyrolytic clean, self cleaning, pyro"
+Now Brief,10,Weather,"forecast, rain, temperature, bring an umbrella, its raining"
+Now Brief,10,Calendar,"events, schedule, appointments, meeting, meetings"
+Now Brief,10,News,"headlines, top stories"
+Now Brief,10,Traffic,"commute, travel time, how long to work, traffic to work"
+Now Brief,10,Time,"date, day"
+Now Brief,15,Sleep score,"sleep, how you slept, how i slept"
+Now Brief,15,Reminders,"reminder, to do list, tasks, things to do"
+Now Brief,15,Good morning,"greeting, hello, morning"
+Now Brief,30,Birthday,"birthdays, someones birthday"
+Now Brief,30,Battery,"battery level, charge your phone, charge"
+Now Brief,30,Music,"playlist, songs, song recommendation"
+Now Brief,30,Missed calls,"missed call, messages, unread messages, notifications, texts"
+Now Brief,30,Alarm,"wake up, get up"
+Now Brief,30,Emails,"email, unread emails"
+Now Brief,30,Steps,"yesterdays steps, step goal, activity"
+Now Brief,30,Parcel,"delivery, package, parcel arriving"
+Now Brief,60,Photos,"memories, photo memories, on this day"
+Now Brief,60,YouTube,"videos, youtube videos, video recommendations"
+Now Brief,60,Flight,"flight details, boarding pass, travel plans, trip"
+Now Brief,60,Coupons,"coupon, expiring coupon, voucher, expiring voucher"
+Now Brief,60,Sports scores,"footy scores, sport, game results, scores, afl scores"
+Now Brief,60,Stocks,"share market, share price, bitcoin"
+Now Brief,60,Restaurant booking,"booking, reservation, dinner booking"
+Now Brief,60,Concert ticket,"ticket, tickets, event ticket"
+Now Brief,60,UV index,"sunscreen, wear sunscreen, sunrise"
+Now Brief,60,Work roster,"work, shift, roster, your shift"
+Now Brief,60,Bills,"bill due, bill, payment due"
+Now Brief,60,Air quality,"pollen, hay fever, pollen count"
+Now Brief,60,Bin night,"bins, bin day, take the bins out"
+Now Brief,85,Heart rate,resting heart rate
+Now Brief,85,Energy use,"smartthings, home status, home energy"
+Now Brief,85,Doorbell activity,"doorbell, security camera"
+Now Brief,85,Medication,"medicine, take your tablets"
+Now Brief,85,Joke,joke of the day
+Now Brief,85,Quote,"motivation, motivational quote"
+Now Brief,85,Word of the day,
+Now Brief,85,Fuel prices,petrol prices
+Now Brief,85,Running advice,"exercise advice, workout, exercise"
+Now Brief,85,Fridge contents,"fridge, breakfast, recipe, breakfast ideas"
+Now Brief,85,Anniversary,wedding anniversary
+Now Brief,85,Public holiday,holiday
+Now Brief,85,Parking,where you parked
+Now Brief,85,Star sign,horoscope
+Now Brief,85,Nothing,"blank, nothing useful"
+Now Brief,85,Routine suggestion,"bedtime, go to bed earlier"
+Now Brief,85,Moon phase,
+Now Brief,85,Software update,update
+Now Brief,85,Late for work,"running late, late"
+Now Brief,85,Lost item,lost buds
+Now Brief,100,Energy score,"energy, energy level"
+Battery drainers,10,Brightness,"screen brightness, bright screen, screen, screen time, display"
+Battery drainers,10,Games,"gaming, playing games, game"
+Battery drainers,10,Videos,"video, streaming, youtube, netflix, watching videos"
+Battery drainers,10,Social media,"tiktok, instagram, facebook, snapchat, scrolling"
+Battery drainers,15,GPS,"location, maps, google maps, navigation, location services"
+Battery drainers,15,Always On Display,"aod, always on"
+Battery drainers,30,Bluetooth,blue tooth
+Battery drainers,30,Background apps,"apps, open apps, too many apps, apps in the background"
+Battery drainers,30,Hotspot,"mobile hotspot, tethering, personal hotspot"
+Battery drainers,30,Camera,"taking photos, filming, recording video, photos"
+Battery drainers,30,5G,"mobile data, data, 4g"
+Battery drainers,30,Wi-Fi,"wifi, internet"
+Battery drainers,60,Phone calls,"calls, calling, talking"
+Battery drainers,60,Video calls,"facetime, video call, whatsapp call, zoom"
+Battery drainers,60,Torch,"flashlight, flash light, flash"
+Battery drainers,60,Notifications,"alerts, push notifications"
+Battery drainers,60,High refresh rate,"refresh rate, 120hz, motion smoothness"
+Battery drainers,60,Old battery,"old age, battery health, age, worn battery"
+Battery drainers,60,Music,"spotify, playing music, music streaming"
+Battery drainers,85,Vibration,"vibrate, haptics"
+Battery drainers,85,Live wallpaper,"wallpaper, widgets, widget"
+Battery drainers,85,Updates,"software update, update, updating"
+Battery drainers,85,Cold weather,"cold, winter, freezing"
+Battery drainers,85,Heat,"hot weather, overheating, sun, summer"
+Battery drainers,85,Malware,"virus, viruses, bugs"
+Battery drainers,85,Syncing,"sync, backup, backing up, cloud backup, email"
+Battery drainers,85,Wireless power sharing,"power share, powershare, reverse charging"
+Battery drainers,85,Smart View,"casting, screen mirroring"
+Battery drainers,85,Moisture,"water, water damage"
+Battery drainers,85,AI,"galaxy ai, bixby, gemini"
+Battery drainers,85,Smartwatch,"watch, watch connection"
+Battery drainers,100,Weak signal,"bad signal, no signal, poor signal, bad reception, no reception, reception, searching for signal, signal"
+Curvy screens,10,S22 Ultra,
+Curvy screens,10,S23 Ultra,
+Curvy screens,10,S7 Edge,
+Curvy screens,10,S8,
+Curvy screens,10,S9,
+Curvy screens,15,S6 Edge,
+Curvy screens,15,Note 20 Ultra,
+Curvy screens,30,S8+,
+Curvy screens,30,S9+,
+Curvy screens,30,S10,
+Curvy screens,30,S10+,
+Curvy screens,30,S21 Ultra,
+Curvy screens,30,Note 9,
+Curvy screens,30,Note 8,
+Curvy screens,30,Note 10,
+Curvy screens,30,Note 10+,
+Curvy screens,60,S6 Edge+,
+Curvy screens,60,S20 Ultra,
+Curvy screens,60,S20,
+Curvy screens,60,S20+,
+Curvy screens,60,Note 7,
+Curvy screens,60,Note FE,
+Curvy screens,85,S10 5G,
+Curvy screens,85,Note Edge,
+Curvy screens,100,Galaxy Round,round
+Robot vacuums,10,Vacuum,"clean, clean floors, sweep, suck up dirt, vacuum floor"
+Robot vacuums,10,Mop,"mop floors, wash floors, mopping"
+Robot vacuums,10,Charge itself,"dock, go home, return to dock, recharge, charge"
+Robot vacuums,10,Get stuck,"stuck, get stuck under couch, get stuck on rug"
+Robot vacuums,15,Map the house,"map, map your home, mapping, make a map, learn the house"
+Robot vacuums,15,Empty itself,"empty, self empty, empty its bin"
+Robot vacuums,15,Avoid things,"avoid objects, avoid obstacles, dodge things, avoid furniture"
+Robot vacuums,30,Follow a schedule,"schedule, scheduled clean, clean while you are out, timer, run on a timer"
+Robot vacuums,30,Pick up pet hair,"pet hair, hair, dog hair"
+Robot vacuums,30,Obey the app,"app control, control from phone, smartthings, use wifi"
+Robot vacuums,30,Go under furniture,"under the bed, clean under the couch, under the couch, clean under the bed"
+Robot vacuums,30,Eat a sock,"eat socks, eat cables, eat a cable, eat a charger, swallow a sock"
+Robot vacuums,30,Bump into things,"hit walls, crash, bump into walls, bump"
+Robot vacuums,30,Scare the dog,"scare the cat, scare pets, annoy the dog"
+Robot vacuums,60,No-go zones,"no go zone, avoid rooms, stay out of rooms, virtual wall"
+Robot vacuums,60,Talk,"speak, voice, beep, make noise"
+Robot vacuums,60,Listen to Bixby,"voice control, bixby, voice commands, alexa"
+Robot vacuums,60,Clean one room,"spot clean, choose rooms, clean a room"
+Robot vacuums,60,Wash its own mop,"wash mop, clean its mop, steam mop, steam clean pads, dry its mop"
+Robot vacuums,60,Lift its mop,"lift mop on carpet, detect carpet, carpet boost"
+Robot vacuums,60,Fall down stairs,"fall, not fall down stairs, detect stairs, cliff detection, stairs"
+Robot vacuums,60,Give the cat a ride,"carry a cat, cat ride, carry the cat"
+Robot vacuums,60,Climb over things,"climb, climb over rugs, climb thresholds"
+Robot vacuums,60,Clean corners,"corners, clean edges, edges"
+Robot vacuums,60,See in the dark,"night vision, lidar, see"
+Robot vacuums,85,Spread dog poo,"dog poo, spread poo, smear poo"
+Robot vacuums,85,Escape,"run away, get lost, leave the house"
+Robot vacuums,85,Get a name,"be named, have a name"
+Robot vacuums,85,Detect liquid,"see spills, avoid liquids, detect spills"
+Robot vacuums,85,Pick up crumbs,"crumbs, dust"
+Robot vacuums,85,Wake you up,"wake you, wake the baby"
+Robot vacuums,85,Break down,"break, run out of battery, go flat"
+Robot vacuums,85,Tell you it is stuck,"ask for help, send notifications, notify you, cry for help"
+Robot vacuums,85,Track tags,"find smarttags, find your keys"
+Robot vacuums,85,Move furniture,"pick up things, pick up socks"
+Robot vacuums,85,Play music,
+Robot vacuums,85,Fight the curtains,"curtains, get tangled, tangle"
+Robot vacuums,85,Be quiet,quiet mode
+Robot vacuums,85,Knock over things,"knock things over, knock over a drink"
+Robot vacuums,85,Climb stairs,
+Robot vacuums,85,Follow you,follow
+Robot vacuums,85,Dance,
+Robot vacuums,85,Take over the world,"take over, spy"
+Robot vacuums,100,Patrol the house,"security camera, pet cam, check on pets, home monitoring, watch pets, watch the dog, live camera, guard the house, watch the house, home security"
+Unit converter,10,Centimetre,"cm, centimeter, centimetres, centimeters"
+Unit converter,10,Metre,"m, meter, metres, meters"
+Unit converter,10,Kilometre,"km, kilometer, kilometres, kilometers"
+Unit converter,10,Inch,"inches, in"
+Unit converter,10,Kilogram,"kg, kilo, kilos, kilograms"
+Unit converter,10,Celsius,"c, degrees celsius, degrees"
+Unit converter,10,Mile,"miles, mi"
+Unit converter,10,Foot,"feet, ft"
+Unit converter,15,Fahrenheit,"f, degrees fahrenheit"
+Unit converter,15,Pound,"pounds, lb, lbs"
+Unit converter,15,Litre,"l, liter, litres"
+Unit converter,30,Gram,"g, grams"
+Unit converter,30,Millimetre,"mm, millimeter, millimetres"
+Unit converter,30,Millilitre,"ml, milliliter, mls"
+Unit converter,30,Yard,"yards, yd"
+Unit converter,30,Cup,cups
+Unit converter,30,Hour,hours
+Unit converter,30,Minute,minutes
+Unit converter,30,Second,seconds
+Unit converter,30,Ounce,"ounces, oz"
+Unit converter,30,Gallon,gallons
+Unit converter,30,Tonne,"ton, tonnes, tons"
+Unit converter,30,Gigabyte,"gb, gigabytes"
+Unit converter,60,Kilometres per hour,"kph, kmh, km/h, kilometres an hour"
+Unit converter,60,Miles per hour,mph
+Unit converter,60,Acre,acres
+Unit converter,60,Hectare,hectares
+Unit converter,60,Stone,
+Unit converter,60,Teaspoon,"tsp, teaspoons"
+Unit converter,60,Tablespoon,"tbsp, tablespoons"
+Unit converter,60,Megabyte,"mb, megabytes"
+Unit converter,60,Terabyte,"tb, terabytes"
+Unit converter,60,Pint,pints
+Unit converter,60,Day,days
+Unit converter,60,Week,weeks
+Unit converter,60,Year,years
+Unit converter,60,Kelvin,k
+Unit converter,60,Calorie,calories
+Unit converter,60,Kilojoule,"kj, kilojoules, joule"
+Unit converter,60,Fluid ounce,"fl oz, fluid ounces"
+Unit converter,60,Dollar,"dollars, currency, aud, usd, euro"
+Unit converter,60,Milligram,"mg, milligrams"
+Unit converter,85,Knot,knots
+Unit converter,85,Kilobyte,"kb, kilobytes"
+Unit converter,85,Byte,bytes
+Unit converter,85,Bit,bits
+Unit converter,85,Watt,"watts, kilowatt"
+Unit converter,85,Volt,volts
+Unit converter,85,Horsepower,hp
+Unit converter,85,Bar,bars
+Unit converter,85,PSI,
+Unit converter,85,Pascal,"kilopascal, kpa"
+Unit converter,85,Atmosphere,
+Unit converter,85,Light year,light years
+Unit converter,85,Month,months
+Unit converter,85,Millisecond,milliseconds
+Unit converter,85,Decade,century
+Unit converter,85,Quart,quarts
+Unit converter,85,Barrel,barrels
+Unit converter,85,Mil,thou
+Unit converter,85,Metres per second,"mps, m/s"
+Unit converter,85,Micrometre,"micron, microns"
+Unit converter,85,Nanometre,"nm, nanometer"
+Unit converter,85,Newton,newtons
+Unit converter,85,Decibel,db
+Unit converter,85,Hertz,hz
+Unit converter,85,Degree,"radian, radians"
+Unit converter,85,Carat,carats
+Unit converter,85,Hand,hands
+Unit converter,85,Fathom,fathoms
+Unit converter,85,Furlong,furlongs
+Unit converter,85,Football field,footy field
+Unit converter,85,Are,ares
+Unit converter,85,Petabyte,pb
+Unit converter,85,Hundredweight,
+Unit converter,85,Grain,grains
+Unit converter,85,Mach,
+Unit converter,85,Dozen,
+Unit converter,85,Fortnight,
+Unit converter,85,Parsec,
+Unit converter,85,Amp,amps
+Unit converter,85,Cubit,
+Unit converter,85,Bushel,
+Unit converter,85,League,leagues
+Unit converter,100,Nautical mile,"nautical miles, sea mile, nmi"
+Ways to charge,10,Wall charger,"wall, plug, power point, wall plug, adapter, mains, cable, usb-c"
+Ways to charge,10,Wireless charger,"wireless, wireless pad, charging pad"
+Ways to charge,10,Power bank,"powerbank, battery pack, portable charger, portable battery"
+Ways to charge,10,Car,"car charger, in the car, cigarette lighter"
+Ways to charge,15,Laptop,"computer, pc, usb port"
+Ways to charge,15,Fast charger,"super fast, super fast charger, fast charging"
+Ways to charge,30,Magnetic charger,"magsafe, magnetic, qi2, magnet"
+Ways to charge,30,Charging stand,"stand, wireless stand, dock"
+Ways to charge,30,Charging case,"battery case, power case"
+Ways to charge,30,Solar,"solar panel, solar power, sun"
+Ways to charge,60,Airport,"airport charging station, charging station, charging kiosk, kiosk"
+Ways to charge,60,Power board,"powerboard, extension cord, extension lead, usb power point, usb wall socket"
+Ways to charge,60,TV,"tv usb port, television"
+Ways to charge,60,Plane seat,"plane, aeroplane, train, bus, train seat"
+Ways to charge,60,Trio charger,"duo charger, charging trio, wireless duo, 3 in 1 charger, multi charger"
+Ways to charge,60,Tablet,"ipad, tab"
+Ways to charge,85,Games console,"playstation, xbox, console, ps5"
+Ways to charge,85,Friend's charger,"borrow one, borrow a charger, someone elses, coworkers"
+Ways to charge,85,Generator,petrol generator
+Ways to charge,85,Hand crank,"wind up, crank, winding"
+Ways to charge,85,Bike,"bicycle, dynamo, bike dynamo"
+Ways to charge,85,Desk lamp,"lamp, bedside lamp"
+Ways to charge,85,Ikea table,"furniture, bedside table, table"
+Ways to charge,85,Monitor,"computer monitor, screen"
+Ways to charge,85,Swap the battery,"new battery, spare battery, change the battery, replace the battery"
+Ways to charge,85,Portable power station,"power station, camping battery, caravan"
+Ways to charge,85,Library,"cafe, shopping centre, gym, work, school"
+Ways to charge,100,Another phone,"power share, powershare, wireless power sharing, reverse charging, reverse wireless charging, off another phone"
+Memory card slot,10,S10,
+Memory card slot,10,S9,
+Memory card slot,10,S8,
+Memory card slot,10,S7,
+Memory card slot,10,A15,
+Memory card slot,10,A16,
+Memory card slot,10,A17,
+Memory card slot,15,S20 FE,
+Memory card slot,15,Note 9,
+Memory card slot,15,A05s,
+Memory card slot,30,S10+,
+Memory card slot,30,S9+,
+Memory card slot,30,S8+,
+Memory card slot,30,S5,
+Memory card slot,30,S4,
+Memory card slot,30,S3,
+Memory card slot,30,S20,
+Memory card slot,30,Note 8,
+Memory card slot,30,A14,
+Memory card slot,30,A54,
+Memory card slot,30,A34,
+Memory card slot,30,A35,
+Memory card slot,30,A25,
+Memory card slot,30,A55,
+Memory card slot,30,A05,
+Memory card slot,30,A06,
+Memory card slot,30,A07,
+Memory card slot,60,S7 Edge,
+Memory card slot,60,S10e,
+Memory card slot,60,S20+,
+Memory card slot,60,Note 20 Ultra,
+Memory card slot,60,Note 10+,
+Memory card slot,60,Note 4,
+Memory card slot,60,Note 3,
+Memory card slot,60,A53,
+Memory card slot,60,A52,
+Memory card slot,60,A32,
+Memory card slot,60,A12,
+Memory card slot,60,A13,
+Memory card slot,60,A33,
+Memory card slot,60,A23,
+Memory card slot,60,A22,
+Memory card slot,60,A73,
+Memory card slot,60,A71,
+Memory card slot,60,A51,
+Memory card slot,60,A31,
+Memory card slot,60,A21s,
+Memory card slot,60,A11,
+Memory card slot,60,A50,
+Memory card slot,60,A30,
+Memory card slot,60,A20,
+Memory card slot,60,A10,
+Memory card slot,60,A70,
+Memory card slot,85,S2,
+Memory card slot,85,Note 2,
+Memory card slot,85,Galaxy S,s1
+Memory card slot,85,Galaxy Note,note 1
+Memory card slot,85,Note Edge,
+Memory card slot,85,S5 Mini,
+Memory card slot,85,S4 Mini,
+Memory card slot,85,XCover7,xcover 7
+Memory card slot,85,XCover6 Pro,"xcover 6 pro, xcover 6"
+Memory card slot,85,XCover 5,xcover5
+Memory card slot,85,XCover Pro,
+Memory card slot,85,A72,
+Memory card slot,85,A52s,
+Memory card slot,85,A42,
+Memory card slot,85,A02s,
+Memory card slot,85,A03s,
+Memory card slot,85,A04s,
+Memory card slot,85,A04,
+Memory card slot,85,A03,
+Memory card slot,85,A02,
+Memory card slot,85,A24,
+Memory card slot,85,A26,
+Memory card slot,85,A40,
+Memory card slot,85,S7 Active,
+Memory card slot,85,S8 Active,
+Memory card slot,85,S5 Active,
+Memory card slot,85,Note 10 Lite,
+Memory card slot,85,S10 Lite,
+Memory card slot,85,J5,
+Memory card slot,85,J7,
+Memory card slot,85,J3,
+Memory card slot,85,J2,
+Memory card slot,85,J8,
+Memory card slot,85,A5,
+Memory card slot,85,A7,
+Memory card slot,85,A3,
+Memory card slot,85,A8,
+Memory card slot,100,S20 Ultra,
+Smart home,10,Lights,"light, lamp, light bulb, bulb, lighting, globes"
+Smart home,10,TV,television
+Smart home,10,Air conditioner,"air con, aircon, ac, heating and cooling"
+Smart home,10,Washing machine,"washer, washing"
+Smart home,10,Robot vacuum,"vacuum, robovac, jet bot"
+Smart home,10,Fridge,refrigerator
+Smart home,15,Dryer,clothes dryer
+Smart home,15,Doorbell,"video doorbell, ring"
+Smart home,15,Oven,"stove, cooktop"
+Smart home,30,Lock,"door lock, front door, door"
+Smart home,30,Heater,"heating, radiator"
+Smart home,30,Camera,"security camera, cameras, indoor camera"
+Smart home,30,Speaker,"speakers, soundbar, music"
+Smart home,30,Thermostat,temperature
+Smart home,30,Garage door,"garage, roller door"
+Smart home,30,Blinds,"curtains, shades, shutters"
+Smart home,30,Power point,"plug, plugs, smart plug, power socket, outlet"
+Smart home,30,Dishwasher,
+Smart home,30,Fan,ceiling fan
+Smart home,60,Air purifier,purifier
+Smart home,60,Alarm,"siren, security system, home alarm"
+Smart home,60,Motion sensor,"motion, movement sensor, sensor, door sensor"
+Smart home,60,Watch,galaxy watch
+Smart home,60,Phone,"find my phone, tablet"
+Smart home,60,SmartTag,"tag, tags, keys"
+Smart home,60,Coffee machine,"coffee, coffee maker"
+Smart home,60,Sprinklers,"irrigation, garden, watering"
+Smart home,60,Microwave,
+Smart home,60,AirDresser,air dresser
+Smart home,60,Rangehood,
+Smart home,60,Projector,freestyle
+Smart home,60,Buds,earbuds
+Smart home,60,Kettle,
+Smart home,60,Monitor,"computer, printer"
+Smart home,60,Frame,"the frame, art mode, music frame"
+Smart home,85,Smoke alarm,smoke detector
+Smart home,85,Leak sensor,"water sensor, water leak sensor"
+Smart home,85,Solar,"solar panels, battery, solar battery"
+Smart home,85,Car,"tesla, ev, ev charger, car charger"
+Smart home,85,Pool pump,"pool, pool lights, spa"
+Smart home,85,Christmas lights,"christmas tree, fairy lights"
+Smart home,85,Humidifier,"dehumidifier, diffuser"
+Smart home,85,Gate,
+Smart home,85,Pet feeder,"cat feeder, dog feeder, fish tank"
+Smart home,85,Mattress,bed
+Smart home,85,Water heater,"hot water system, hot water"
+Smart home,85,Button,"switch, light switch, smart button"
+Smart home,85,Hub,"wifi router, router"
+Smart home,85,Shoe care,shoe dresser
+Smart home,85,Fireplace,
+Smart home,85,Toaster,
+Smart home,85,Bath,shower
+Smart home,85,Window,skylight
+Smart home,85,Iron,
+Smart home,85,Lawn mower,robot mower
+Smart home,100,Electric blanket,"blanket, heated blanket"
+Weather app,10,Temperature,"how hot it is, degrees, how hot, how cold, heat"
+Weather app,10,Rain,"chance of rain, raining, rainfall, precipitation, if it will rain"
+Weather app,10,Wind,"wind speed, windy"
+Weather app,10,Maximum,"high, max, max temperature, minimum, low, highs and lows"
+Weather app,10,Sunny,"sun, clear, fine"
+Weather app,15,Sunrise,"sunset, sunrise and sunset, sun up"
+Weather app,15,UV,"uv index, uv level, sunburn"
+Weather app,15,Clouds,"cloudy, cloud, overcast, partly cloudy"
+Weather app,30,Storms,"thunderstorm, storm, thunder, lightning, storm warning"
+Weather app,30,Tomorrow,"forecast, 7 day forecast, 10 day forecast, week ahead, weekly forecast"
+Weather app,30,Hourly forecast,"hourly, by the hour"
+Weather app,30,Feels like,"feels like temperature, apparent temperature"
+Weather app,30,Location,"suburb, city, where you are"
+Weather app,30,Snow,"snowing, snowfall"
+Weather app,30,Radar,"rain radar, map, weather map"
+Weather app,30,Time,"day, date"
+Weather app,60,Air quality,"aqi, pollution, smoke"
+Weather app,60,Severe weather,"warning, warnings, alerts, flood warning, weather warning"
+Weather app,60,Fog,"foggy, mist"
+Weather app,60,Hail,
+Weather app,60,Wind direction,"direction, northerly"
+Weather app,60,Pollen,"pollen count, hay fever"
+Weather app,60,Yesterday,"yesterdays temperature, compared to yesterday"
+Weather app,60,Moon phase,"moon, full moon"
+Weather app,60,Visibility,
+Weather app,60,Pressure,"air pressure, barometric pressure"
+Weather app,60,Fire danger,"fire, fire rating, bushfire, total fire ban"
+Weather app,60,Umbrella,"bring an umbrella, take an umbrella"
+Weather app,85,Dew point,
+Weather app,85,Tides,"tide, high tide"
+Weather app,85,Wind gusts,"gusts, gust"
+Weather app,85,Frost,"frosty, ice"
+Weather app,85,Heatwave,heat wave
+Weather app,85,Cyclone,"hurricane, tornado, typhoon"
+Weather app,85,Swell,"waves, surf, surf report"
+Weather app,85,Jacket,"what to wear, jacket weather, clothes"
+Weather app,85,Rain amount,"millimetres, mm"
+Weather app,85,Golf index,"golf, running index, outdoor activities"
+Weather app,85,Driving difficulty,"driving, driving conditions"
+Weather app,85,Water temperature,sea temperature
+Weather app,85,Season,"summer, winter"
+Weather app,85,News,"weather news, videos, ads"
+Weather app,85,Moonrise,moonset
+Weather app,85,Drought,dam levels
+Weather app,85,Earthquake,
+Weather app,85,Lies,"wrong forecast, the wrong thing, nothing true"
+Weather app,85,Mosquitoes,"mosquito, mozzies"
+Weather app,85,Dust,dust storm
+Weather app,85,Averages,"average temperature, historical average"
+Weather app,85,Rainbow,
+Weather app,85,Bin night,
+Weather app,85,Melbourne,four seasons in one day
+Weather app,85,Update time,last updated
+Weather app,85,Stargazing,stars
+Weather app,85,Weather in another city,"another city, holiday weather"
+Weather app,100,Humidity,"humid, how humid, humidity level, moisture"
+Case types,10,Clear,"see through, transparent"
+Case types,10,Leather,"vegan leather, faux leather"
+Case types,10,Silicone,"rubber, silicon, gel"
+Case types,10,Wallet,"flip wallet, card holder, card, cardholder"
+Case types,15,Rugged,"tough, heavy duty, protective, armour, shockproof, defender"
+Case types,15,Magnetic,"magsafe, magnet"
+Case types,30,Flip,"folio, book, flip cover, flip case"
+Case types,30,Hard,"plastic, hard shell, hard plastic, snap on"
+Case types,30,Slim,"thin, ultra thin, skin"
+Case types,30,Kickstand,"stand, standing, standing grip"
+Case types,30,Waterproof,"dry, water resistant, underwater"
+Case types,60,Glitter,"sparkly, sparkle, glittery"
+Case types,60,Ring,"ring holder, finger ring, grip, strap, finger loop"
+Case types,60,Bumper,"edge, frame"
+Case types,60,Custom,"photo, personalised, custom photo, picture"
+Case types,60,Soft,"tpu, jelly"
+Case types,60,Cute,"cartoon, character, anime, disney"
+Case types,60,Matte,frosted
+Case types,60,Lanyard,"neck strap, crossbody, wrist strap"
+Case types,85,Carbon fibre,"carbon fiber, carbon, kevlar, aramid"
+Case types,85,Wooden,"wood, bamboo"
+Case types,85,S Pen,pen holder
+Case types,85,Full body,"360, full cover, front and back"
+Case types,85,Popsocket,"pop socket, popgrip"
+Case types,85,Metal,aluminium
+Case types,85,Designer,"louis vuitton, gucci, kate spade"
+Case types,85,Fluffy,"fur, furry, plush"
+Case types,85,Glass,tempered glass
+Case types,85,Glow in the dark,"glow, light up, led"
+Case types,85,Belt clip,"belt, holster, pouch"
+Case types,85,Marble,stone
+Case types,85,Keyboard,
+Case types,85,Mirror,mirrored
+Case types,85,Liquid,"water, floating glitter, snow globe"
+Case types,85,Recycled,"eco, compostable, biodegradable"
+Case types,85,Fabric,"cloth, knitted, denim"
+Case types,85,Clear yellow,"yellow, yellowed, gone yellow"
+Case types,85,No case,"none, naked"
+Case types,100,Battery,"battery pack, charging, power, power bank"
+SmartTag spots,10,Keys,"key ring, keyring, car keys, house keys"
+SmartTag spots,10,Bag,"backpack, handbag, school bag, purse"
+SmartTag spots,10,Suitcase,"luggage, travel bag"
+SmartTag spots,10,Dog,"dog collar, puppy, pet, pets, pet collar"
+SmartTag spots,15,Wallet,card holder
+SmartTag spots,15,Car,"motorbike, motorcycle, ute"
+SmartTag spots,30,Bike,"bicycle, push bike"
+SmartTag spots,30,Kid,"child, kids, children, son, daughter, toddler"
+SmartTag spots,30,Remote,"tv remote, remote control"
+SmartTag spots,30,Laptop bag,"laptop, computer bag"
+SmartTag spots,30,Phone,old phone
+SmartTag spots,30,Jacket,"coat, jumper"
+SmartTag spots,60,Umbrella,
+SmartTag spots,60,Pram,"stroller, baby bag, nappy bag"
+SmartTag spots,60,Scooter,"e-scooter, electric scooter"
+SmartTag spots,60,Camera,camera bag
+SmartTag spots,60,Tool box,"toolbox, tools, drill"
+SmartTag spots,60,Wheelie bin,"bin, rubbish bin"
+SmartTag spots,60,Trailer,"caravan, boat"
+SmartTag spots,60,Drink bottle,water bottle
+SmartTag spots,60,Golf bag,"golf clubs, golf"
+SmartTag spots,60,Passport,passport holder
+SmartTag spots,60,Instrument,"guitar, violin, guitar case"
+SmartTag spots,60,Glasses,"glasses case, sunglasses"
+SmartTag spots,60,Gym bag,sports bag
+SmartTag spots,60,Drone,
+SmartTag spots,85,Tent,camping gear
+SmartTag spots,85,Toy,"teddy, favourite toy, soft toy, teddy bear"
+SmartTag spots,85,Partner,"husband, wife, boyfriend, girlfriend, spouse"
+SmartTag spots,85,Work lanyard,"lanyard, work badge, id card"
+SmartTag spots,85,Grandparent,"grandma, grandpa, nan, pop"
+SmartTag spots,85,Shoes,"shoe, sneakers"
+SmartTag spots,85,Hat,cap
+SmartTag spots,85,Esky,cooler
+SmartTag spots,85,Lunchbox,"lunch box, tupperware"
+SmartTag spots,85,Earbuds case,"buds, earbuds"
+SmartTag spots,85,Surfboard,"skateboard, snowboard"
+SmartTag spots,85,Medication,"medicine, medicine bag, epipen"
+SmartTag spots,85,Work trolley,"trolley, shopping trolley"
+SmartTag spots,85,Horse,"cow, sheep, chicken"
+SmartTag spots,85,Football,"ball, soccer ball"
+SmartTag spots,85,Kite,
+SmartTag spots,85,Calculator,
+SmartTag spots,85,Parcel,"package, mail"
+SmartTag spots,85,Vacuum,robot vacuum
+SmartTag spots,85,Lawn mower,"lawnmower, mower"
+SmartTag spots,85,Wedding ring,"ring box, jewellery box"
+SmartTag spots,85,Hard hat,helmet
+SmartTag spots,85,Coworker,"manager, boss, colleague"
+SmartTag spots,85,Stylus,"pen, s pen"
+SmartTag spots,85,Garden gnome,"gnome, garden ornament"
+SmartTag spots,85,Tortoise,"turtle, rabbit"
+SmartTag spots,85,Library book,book
+SmartTag spots,85,Store tablet,"tablet, ipad"
+SmartTag spots,85,Wheelchair,"walker, walking frame"
+SmartTag spots,85,Bird,parrot
+SmartTag spots,100,Cat,"cat collar, kitten, cats"
+Samsung Health,10,Steps,"walking, step count"
+Samsung Health,10,Sleep,sleep score
+Samsung Health,10,Heart rate,"heart, pulse"
+Samsung Health,10,Weight,body weight
+Samsung Health,10,Exercise,"workouts, workout, activity"
+Samsung Health,10,Food,"meals, calories, diet, calorie intake"
+Samsung Health,15,Water,"water intake, hydration, drinks"
+Samsung Health,15,Running,"run, runs"
+Samsung Health,15,Stress,stress level
+Samsung Health,30,Calories burned,"active calories, energy burned"
+Samsung Health,30,Period,"cycle tracking, menstrual cycle, periods, womens health"
+Samsung Health,30,Blood pressure,
+Samsung Health,30,Blood oxygen,"oxygen, spo2"
+Samsung Health,30,Cycling,"bike rides, bike"
+Samsung Health,30,Swimming,swim
+Samsung Health,30,Body composition,"body fat, muscle, skeletal muscle, bmi"
+Samsung Health,30,Distance,"kilometres, kms"
+Samsung Health,30,Floors,"floors climbed, stairs"
+Samsung Health,60,ECG,"heart rhythm, irregular heart rhythm"
+Samsung Health,60,Blood glucose,"blood sugar, glucose"
+Samsung Health,60,Energy score,energy
+Samsung Health,60,Snoring,snore
+Samsung Health,60,Medication,"medicine, medications, pills, tablets"
+Samsung Health,60,Height,
+Samsung Health,60,Skin temperature,"temperature, body temperature"
+Samsung Health,60,Active time,"active minutes, move minutes"
+Samsung Health,60,Yoga,"pilates, stretching"
+Samsung Health,60,Mindfulness,"meditation, breathing, breathe, breathing exercises"
+Samsung Health,60,Mood,"feelings, emotions, how you feel"
+Samsung Health,60,Challenges,"together, competition, friends, leaderboard"
+Samsung Health,60,Protein,"nutrients, carbs, macros, nutrition"
+Samsung Health,85,Antioxidants,"antioxidant index, antioxidant"
+Samsung Health,85,Vascular load,
+Samsung Health,85,AGEs,ages index
+Samsung Health,85,Sleep apnea,sleep apnoea
+Samsung Health,85,Sleep animal,"sleep coaching, sleep animals, sleep coach"
+Samsung Health,85,Badges,"awards, personal best, streaks, goals"
+Samsung Health,85,VO2 max,vo2
+Samsung Health,85,Heart health score,heart health
+Samsung Health,85,Goal weight,"weight goal, target"
+Samsung Health,85,Allergies,
+Samsung Health,85,Blood type,
+Samsung Health,85,Hiking,hike
+Samsung Health,85,Golf,"tennis, basketball"
+Samsung Health,85,Hearing,
+Samsung Health,85,Naps,"nap, bedtime, bedtime guidance"
+Samsung Health,85,Running coach,"running form, running level"
+Samsung Health,85,Health records,medical records
+Samsung Health,85,Alcohol,beer
+Samsung Health,85,Recipes,meal plan
+Samsung Health,85,Heart rate variability,hrv
+Samsung Health,85,Respiratory rate,breathing rate
+Samsung Health,85,Pregnancy,"ovulation, fertility"
+Samsung Health,85,Bathroom trips,poo
+Samsung Health,100,Caffeine,"coffee, coffee intake, coffees, caffeine intake"
+AI assistants,10,ChatGPT,"chat gpt, openai, gpt, open ai, chat"
+AI assistants,10,Gemini,"google gemini, bard, google ai"
+AI assistants,10,Siri,
+AI assistants,10,Bixby,
+AI assistants,10,Alexa,"amazon alexa, echo"
+AI assistants,15,Copilot,"microsoft copilot, co pilot, bing, bing chat"
+AI assistants,15,Google Assistant,"google, ok google, hey google, google home"
+AI assistants,15,Claude,anthropic
+AI assistants,30,Grok,xai
+AI assistants,30,Meta AI,"meta, llama, whatsapp ai, facebook ai"
+AI assistants,30,DeepSeek,deep seek
+AI assistants,30,Perplexity,perplexity ai
+AI assistants,30,Cortana,
+AI assistants,30,Snapchat My AI,"my ai, snapchat ai, snapchat"
+AI assistants,60,S Voice,svoice
+AI assistants,60,Clippy,
+AI assistants,60,Character.AI,"character, character.ai"
+AI assistants,60,Replika,
+AI assistants,60,Mistral,le chat
+AI assistants,60,Midjourney,"dall-e, dalle"
+AI assistants,60,Apple Intelligence,
+AI assistants,60,Google Now,
+AI assistants,60,NotebookLM,notebook lm
+AI assistants,60,Watson,ibm watson
+AI assistants,60,Duolingo Max,"duolingo, lily"
+AI assistants,85,Alice,"yandex, yandex alice"
+AI assistants,85,Ernie,"ernie bot, baidu"
+AI assistants,85,Qwen,"alibaba, tongyi"
+AI assistants,85,Kimi,
+AI assistants,85,Doubao,bytedance
+AI assistants,85,Pi,inflection
+AI assistants,85,Poe,quora
+AI assistants,85,You.com,you
+AI assistants,85,Cleverbot,clever bot
+AI assistants,85,SmarterChild,smarter child
+AI assistants,85,Tay,
+AI assistants,85,HAL 9000,hal
+AI assistants,85,Jarvis,j.a.r.v.i.s
+AI assistants,85,Evie,
+AI assistants,85,Xiaoice,
+AI assistants,85,Viv,
+AI assistants,85,Hound,soundhound
+AI assistants,85,Khanmigo,
+AI assistants,85,Manus,
+AI assistants,85,Codex,"github copilot, cursor"
+AI assistants,85,Sam,samsung sam
+AI assistants,85,Gauss,samsung gauss
+AI assistants,85,HuggingChat,"hugging chat, hugging face"
+AI assistants,85,Ask Jeeves,jeeves
+AI assistants,85,Google Duplex,duplex
+AI assistants,85,Telstra Codi,codi
+AI assistants,85,Rufus,
+AI assistants,85,Woebot,
+AI assistants,85,Celia,
+AI assistants,85,Xiao AI,
+AI assistants,85,Jasper,
+AI assistants,85,Lumo,
+AI assistants,85,Aria,
+AI assistants,85,Leo,
+AI assistants,85,Parry,
+AI assistants,85,Olivia,
+AI assistants,85,Bonzi Buddy,bonzibuddy
+AI assistants,85,Nomi,
+AI assistants,85,Bot at the bank,bank chatbot
+AI assistants,100,Eliza,
+Official cases,10,Clear,clear case
+Official cases,10,Silicone,silicon
+Official cases,10,Smart View Wallet,"smart view, s view wallet, wallet"
+Official cases,10,Rugged,"rugged case, rugged protective"
+Official cases,15,Standing Grip,"clear standing grip, grip, silicone grip"
+Official cases,15,Magnet,"magnetic, clear magnet, magnet case"
+Official cases,30,Leather,"vegan leather, leather cover"
+Official cases,30,Standing,"protective standing, clear standing"
+Official cases,30,LED View,"led, smart led view, led wallet"
+Official cases,30,S View,"s-view, sview"
+Official cases,30,Flip wallet,"flip cover, flip"
+Official cases,30,S Pen,"fold s pen, s pen fold cover, slim s pen"
+Official cases,60,Carbon Shield,"carbon, carbon fibre, aramid"
+Official cases,60,Clear View Standing,"clear view, clearview"
+Official cases,60,Strap,"silicone strap, strap cover, silicone with strap"
+Official cases,60,Kindsuit,kind suit
+Official cases,60,Smart LED,"smart led cover, led back"
+Official cases,60,Silicone ring,"ring, flip ring, silicone with ring"
+Official cases,60,Clear gadget,"gadget, clear gadget case"
+Official cases,85,Alcantara,suede
+Official cases,85,Kvadrat,kvadrat green
+Official cases,85,Flipsuit,"flip suit, interactive, suit case, suit"
+Official cases,85,Hyperknit,"hyper knit, knit"
+Official cases,85,Frame,frame cover
+Official cases,85,Neon Flip,neon
+Official cases,85,Lens,"lens cover, camera lens cover"
+Official cases,85,Backpack battery,"battery, battery pack, wireless charging pack"
+Official cases,85,Leather sling,
+Official cases,85,Thin fit,"slim, slim cover"
+Official cases,85,Rugged gadget,
+Official cases,85,Airbag,"thom browne, bts"
+Official cases,85,Aramid standing,
+Official cases,100,Keyboard,"keyboard cover, qwerty"
+Buying second-hand,10,Screen,"cracks, cracked screen, screen condition, scratches, damage"
+Buying second-hand,10,Battery,"battery health, battery life"
+Buying second-hand,10,Price,"cost, how much"
+Buying second-hand,10,Storage,"storage size, memory, gb"
+Buying second-hand,15,Locked to a carrier,"network locked, carrier lock, unlocked, sim locked, network lock"
+Buying second-hand,15,Camera,"cameras, camera works"
+Buying second-hand,30,Age,"how old, year, release date"
+Buying second-hand,30,Google account,"account locked, google lock, frp, samsung account, signed out, logged out, icloud, factory reset lock"
+Buying second-hand,30,Charging port,"charging, does it charge, charge port"
+Buying second-hand,30,Model,"model number, which model"
+Buying second-hand,30,Water damage,"moisture, liquid damage"
+Buying second-hand,30,Warranty,"warranty left, samsung warranty"
+Buying second-hand,30,Speaker,"speakers, sound"
+Buying second-hand,30,Buttons,"power button, volume buttons, button"
+Buying second-hand,60,Factory reset,"reset, wiped"
+Buying second-hand,60,Seller,"seller reviews, reviews, seller rating, who is selling it"
+Buying second-hand,60,Fingerprint reader,"fingerprint, fingerprint sensor, face id"
+Buying second-hand,60,Receipt,"proof of purchase, original receipt"
+Buying second-hand,60,Fake,"real, genuine, is it real, counterfeit"
+Buying second-hand,60,Charger,"included charger, comes with charger, accessories"
+Buying second-hand,60,Repairs,"been repaired, genuine parts, repair history, opened"
+Buying second-hand,60,Screen burn-in,"burn in, burn, dead pixels, green line"
+Buying second-hand,60,Software updates,"updates, still gets updates, android version"
+Buying second-hand,60,Microphone,"mic, make a call, calls"
+Buying second-hand,60,Touchscreen,"touch works, touch"
+Buying second-hand,60,Colour,color
+Buying second-hand,60,Turns on,"does it turn on, works, does it work"
+Buying second-hand,60,Wi-Fi,"wifi, bluetooth"
+Buying second-hand,60,SIM works,"sim, sim slot, signal"
+Buying second-hand,85,Hinge,"fold hinge, crease"
+Buying second-hand,85,Box,original box
+Buying second-hand,85,Return policy,"returns, refund"
+Buying second-hand,85,Dents,"bent, frame, bent frame"
+Buying second-hand,85,S Pen,pen
+Buying second-hand,85,Back glass,"back, back cracked"
+Buying second-hand,85,5G,"network bands, 4g, 3g shutdown, works in australia"
+Buying second-hand,85,Region,"overseas model, country"
+Buying second-hand,85,Vibration,
+Buying second-hand,85,Processor,"specs, ram"
+Buying second-hand,85,Meeting place,"meet in public, public place"
+Buying second-hand,85,Old photos,"photos, someone elses photos"
+Buying second-hand,85,Payment method,"paypal, payid, payid scam, cash"
+Buying second-hand,85,Smell,"cigarette smell, smoke"
+Buying second-hand,85,NFC,tap to pay
+Buying second-hand,85,Wireless charging,
+Buying second-hand,85,Trade-in price,"trade in, trade in value"
+Buying second-hand,85,Finance owing,"owing money, still on a plan, contract, plan"
+Buying second-hand,85,Headphone jack,
+Buying second-hand,85,Overheating,"heat, hot"
+Buying second-hand,85,Photo is real,"stock photo, pictures"
+Buying second-hand,85,Home button,
+Buying second-hand,85,Torch,flash
+Buying second-hand,85,Ghost touch,
+Buying second-hand,85,Screen protector,
+Buying second-hand,85,Weight,
+Buying second-hand,100,IMEI,"stolen, blacklisted, is it stolen, blocked, imei number, imei blocked, blacklist, if its stolen, reported stolen"
+Browser tricks,10,Search,"google, search bar, google search"
+Browser tricks,10,Bookmarks,"bookmark, favourites, favorites, save a page"
+Browser tricks,10,Tabs,"new tab, tab, open a tab"
+Browser tricks,10,History,"browsing history, clear history"
+Browser tricks,10,Downloads,"download, download files"
+Browser tricks,10,Private mode,"incognito, secret mode, private browsing, incognito mode, private"
+Browser tricks,15,Refresh,reload
+Browser tricks,15,Back button,"back, go back, forward"
+Browser tricks,15,Home page,"homepage, home button, home"
+Browser tricks,30,Address bar,"url, url bar, website, web address, link, websites"
+Browser tricks,30,Ad blocker,"block ads, ads, ad block"
+Browser tricks,30,Zoom,"zoom in, text size, make text bigger"
+Browser tricks,30,Passwords,"saved passwords, autofill, save password"
+Browser tricks,30,Translate,"translate page, translation"
+Browser tricks,30,Dark mode,night mode
+Browser tricks,30,Desktop site,"desktop mode, desktop version, request desktop site"
+Browser tricks,30,Cookies,"accept cookies, clear cookies, cache, clear cache"
+Browser tricks,30,Share,"share page, send link"
+Browser tricks,60,Extensions,"extension, add ons, plugins"
+Browser tricks,60,Find on page,"find in page, find text, ctrl f"
+Browser tricks,60,Settings,"menu, three dots, three lines"
+Browser tricks,60,Print,"print page, save as pdf"
+Browser tricks,60,Copy and paste,"copy, paste, copy link"
+Browser tricks,60,Shop,"shopping, online shopping, buy things, ebay"
+Browser tricks,60,Watch videos,"youtube, video, netflix"
+Browser tricks,60,Screenshot,"screen capture, scroll capture"
+Browser tricks,60,Pop-ups,"pop ups, popups, block popups"
+Browser tricks,60,Tab groups,"group tabs, tab group"
+Browser tricks,60,Scroll,"scroll down, scroll to top"
+Browser tricks,60,Summarise,"ai, summarize, browsing assist, summary"
+Browser tricks,60,Email,"gmail, webmail"
+Browser tricks,60,Close all tabs,"close tabs, close tab"
+Browser tricks,85,Read aloud,"listen to page, read out loud"
+Browser tricks,85,Security padlock,"padlock, lock icon, https"
+Browser tricks,85,Video assistant,"pop up video, picture in picture"
+Browser tricks,85,Voice search,"microphone, voice"
+Browser tricks,85,Privacy report,"anti tracking, smart anti tracking, privacy, tracker blocking"
+Browser tricks,85,Quick access,"shortcuts, top sites"
+Browser tricks,85,Notifications,allow notifications
+Browser tricks,85,Add to home screen,add shortcut
+Browser tricks,85,QR scanner,qr code
+Browser tricks,85,Saved pages,"save offline, reading list, offline pages"
+Browser tricks,85,Error 404,"404, page not found, dinosaur game, dinosaur, no internet"
+Browser tricks,85,Sync,"sync tabs, samsung cloud"
+Browser tricks,85,Status bar,hide status bar
+Browser tricks,85,View source,"inspect, source code, developer tools"
+Browser tricks,85,Default browser,set as default
+Browser tricks,85,News,"read news, discover"
+Browser tricks,85,Bottom bar,"toolbar, customise menu"
+Browser tricks,85,Virus,"malware, scam, scams"
+Browser tricks,85,Banking,bank
+Browser tricks,85,Play games,games
+Browser tricks,85,Upload,upload a file
+Browser tricks,85,Wikipedia,wiki
+Browser tricks,85,Social media,facebook
+Browser tricks,100,Reader mode,"reader, reading mode, simplified view, reader view"
+Smart home brands,10,Google,"nest, google nest, google home"
+Smart home brands,10,Amazon,"alexa, echo, amazon echo"
+Smart home brands,10,Philips Hue,"philips, hue"
+Smart home brands,10,Ring,ring doorbell
+Smart home brands,10,Samsung,"smartthings, smart things"
+Smart home brands,10,Apple,"homekit, homepod"
+Smart home brands,15,TP-Link,"tapo, tp link, kasa"
+Smart home brands,15,Arlo,
+Smart home brands,15,Xiaomi,mi
+Smart home brands,30,Eufy,anker
+Smart home brands,30,Aqara,
+Smart home brands,30,LIFX,lifx
+Smart home brands,30,Sonos,
+Smart home brands,30,LG,thinq
+Smart home brands,30,Yale,
+Smart home brands,30,Swann,
+Smart home brands,30,Dyson,
+Smart home brands,30,Bosch,
+Smart home brands,30,Belkin,wemo
+Smart home brands,30,Kmart,"anko, mirabella, mirabella genio, genio"
+Smart home brands,60,Nanoleaf,
+Smart home brands,60,Tuya,smart life
+Smart home brands,60,Ecobee,
+Smart home brands,60,August,
+Smart home brands,60,Schlage,
+Smart home brands,60,Logitech,harmony
+Smart home brands,60,Shelly,
+Smart home brands,60,Sonoff,
+Smart home brands,60,Wyze,
+Smart home brands,60,Blink,
+Smart home brands,60,Roborock,"irobot, roomba, ecovacs"
+Smart home brands,60,Honeywell,
+Smart home brands,60,Meross,
+Smart home brands,60,Govee,
+Smart home brands,60,SwitchBot,switch bot
+Smart home brands,60,Grid Connect,"arlec, bunnings"
+Smart home brands,60,Reolink,
+Smart home brands,60,Uniden,
+Smart home brands,60,D-Link,d link
+Smart home brands,60,Netgear,
+Smart home brands,60,Tado,
+Smart home brands,60,Lockly,
+Smart home brands,60,Lockwood,
+Smart home brands,60,Bose,
+Smart home brands,60,Clipsal,"wiser, schneider, schneider electric"
+Smart home brands,60,Sengled,
+Smart home brands,60,Chamberlain,"myq, merlin"
+Smart home brands,60,Netatmo,
+Smart home brands,85,Lutron,
+Smart home brands,85,Control4,
+Smart home brands,85,Fibaro,
+Smart home brands,85,Hive,
+Smart home brands,85,Hubitat,
+Smart home brands,85,Home Assistant,
+Smart home brands,85,Withings,
+Smart home brands,85,Kwikset,
+Smart home brands,85,Brilliant,
+Smart home brands,85,Broadlink,
+Smart home brands,85,Leviton,
+Smart home brands,85,Osram,ledvance
+Smart home brands,85,Hikvision,
+Smart home brands,85,Ezviz,
+Smart home brands,85,Ubiquiti,unifi
+Smart home brands,85,Hisense,
+Smart home brands,85,Panasonic,
+Smart home brands,85,Sensibo,
+Smart home brands,85,Zigbee,"z-wave, matter, thread"
+Smart home brands,85,Cync,ge
+Smart home brands,85,Wiz,
+Smart home brands,85,Somfy,
+Smart home brands,85,Third Reality,
+Smart home brands,85,Heiman,
+Smart home brands,85,August Lock,
+Smart home brands,85,Crestron,
+Smart home brands,85,Haier,
+Smart home brands,85,Miele,
+Smart home brands,85,Breville,
+Smart home brands,85,Daikin,
+Smart home brands,85,AirTouch,"airtouch, izone, advantage air"
+Smart home brands,85,Tesla,powerwall
+Smart home brands,85,Holman,
+Smart home brands,85,Gardena,
+Smart home brands,85,Rachio,
+Smart home brands,85,Wink,
+Smart home brands,85,Eve,
+Smart home brands,85,Hampton,
+Smart home brands,85,Brinks,
+Smart home brands,85,Vivint,
+Smart home brands,85,ADT,
+Smart home brands,85,Simplisafe,
+Smart home brands,85,Aldi,
+Smart home brands,85,Sony,
+Smart home brands,85,Garmin,
+Smart home brands,100,Ikea,"dirigera, tradfri"
+Watch workouts,10,Running,"run, jogging, jog"
+Watch workouts,10,Walking,walk
+Watch workouts,10,Swimming,"swim, pool swim, laps, open water"
+Watch workouts,10,Cycling,"bike, bike riding, riding, cycle, bicycle"
+Watch workouts,15,Weights,"weight lifting, weightlifting, gym, strength training, weight machines, lifting"
+Watch workouts,15,Hiking,"hike, bushwalking, trekking"
+Watch workouts,30,Yoga,
+Watch workouts,30,Treadmill,treadmill run
+Watch workouts,30,Exercise bike,"stationary bike, spin, spin class, indoor bike"
+Watch workouts,30,Pilates,
+Watch workouts,30,Basketball,
+Watch workouts,30,Football,"footy, soccer, afl, rugby"
+Watch workouts,30,Tennis,
+Watch workouts,30,Elliptical,"cross trainer, elliptical trainer"
+Watch workouts,60,Dancing,"dance, zumba, aerobics"
+Watch workouts,60,Golf,
+Watch workouts,60,Squats,squat
+Watch workouts,60,Push-ups,"pushups, push ups, press ups"
+Watch workouts,60,Sit-ups,"situps, sit ups, crunches"
+Watch workouts,60,Skipping,"jump rope, skipping rope, rope"
+Watch workouts,60,Boxing,"kickboxing, boxercise"
+Watch workouts,60,Badminton,
+Watch workouts,60,Stairs,"stair climber, step machine, stair climbing, climbing stairs"
+Watch workouts,60,HIIT,"circuit training, circuits, crossfit, interval training"
+Watch workouts,60,Cricket,
+Watch workouts,60,Bench press,bench
+Watch workouts,60,Deadlifts,deadlift
+Watch workouts,85,Skiing,"ski, cross country skiing"
+Watch workouts,85,Snowboarding,snowboard
+Watch workouts,85,Surfing,surf
+Watch workouts,85,Rock climbing,"climbing, bouldering"
+Watch workouts,85,Volleyball,
+Watch workouts,85,Netball,
+Watch workouts,85,Table tennis,ping pong
+Watch workouts,85,Squash,
+Watch workouts,85,Burpees,burpee
+Watch workouts,85,Star jumps,"jumping jacks, star jump"
+Watch workouts,85,Lunges,lunge
+Watch workouts,85,Pull-ups,"pull ups, chin ups"
+Watch workouts,85,Plank,planking
+Watch workouts,85,Ice skating,"skating, rollerblading, roller skating"
+Watch workouts,85,Baseball,softball
+Watch workouts,85,Hockey,"ice hockey, field hockey"
+Watch workouts,85,Martial arts,"karate, taekwondo, judo, bjj"
+Watch workouts,85,Kayaking,"canoeing, paddling, paddle boarding"
+Watch workouts,85,Hula hoop,"hula hooping, hula"
+Watch workouts,85,Horse riding,horseback riding
+Watch workouts,85,Mountain biking,mountain bike
+Watch workouts,85,Stretching,stretch
+Watch workouts,85,Bowling,ten pin bowling
+Watch workouts,85,Triathlon,multi sport
+Watch workouts,85,Sailing,"windsurfing, kitesurfing"
+Watch workouts,85,Diving,"scuba diving, snorkelling"
+Watch workouts,100,Rowing machine,"rowing, rower, row, erg"
+Moving phones,10,Photos,"pictures, gallery, pics"
+Moving phones,10,Contacts,"phone numbers, numbers"
+Moving phones,10,Messages,"texts, text messages, sms"
+Moving phones,10,Apps,"applications, app"
+Moving phones,15,SIM card,"sim, esim, phone number"
+Moving phones,15,WhatsApp,"whatsapp chats, whatsapp messages, whatsapp backup, chats"
+Moving phones,30,Videos,video
+Moving phones,30,Music,"songs, spotify"
+Moving phones,30,Notes,samsung notes
+Moving phones,30,Passwords,"password, logins, samsung pass"
+Moving phones,30,Calendar,events
+Moving phones,30,Accounts,"google account, samsung account, email, emails, gmail, email accounts"
+Moving phones,30,Bank cards,"samsung wallet, wallet, cards, credit cards, banking app"
+Moving phones,30,Documents,"files, pdfs, downloads"
+Moving phones,60,Settings,"phone settings, preferences"
+Moving phones,60,Wi-Fi passwords,"wifi, wifi password, saved wifi, wi-fi"
+Moving phones,60,Memory card,"sd card, micro sd"
+Moving phones,60,Call history,"call log, calls, recent calls"
+Moving phones,60,Home screen,"home screen layout, app layout, layout, home layout"
+Moving phones,60,Wallpaper,"background, lock screen"
+Moving phones,60,Alarms,alarm
+Moving phones,60,Game progress,"games, saved games, candy crush"
+Moving phones,60,Voice recordings,"voice memos, voicemail, voicemails"
+Moving phones,60,Bookmarks,"browser history, internet tabs, tabs, favourites"
+Moving phones,60,Watch,"smartwatch, galaxy watch, watch connection"
+Moving phones,60,Authenticator,"authenticator app, two factor, mygov, 2fa"
+Moving phones,60,Health data,"steps, samsung health"
+Moving phones,60,Case,phone case
+Moving phones,60,Charger,cable
+Moving phones,85,Secure Folder,
+Moving phones,85,Themes,theme
+Moving phones,85,Bluetooth devices,"earbuds, bluetooth, buds, headphones"
+Moving phones,85,Blocked numbers,blocked contacts
+Moving phones,85,Screenshots,"screenshot, memes"
+Moving phones,85,Loyalty cards,"flybuys, rewards cards"
+Moving phones,85,Tickets,boarding passes
+Moving phones,85,Reminders,reminder
+Moving phones,85,Snapchat,"snapchat memories, streaks, snap streaks"
+Moving phones,85,Podcasts,"podcast, audiobooks"
+Moving phones,85,Bixby routines,"routines, modes"
+Moving phones,85,Bad habits,"habits, addiction"
+Moving phones,85,Keyboard words,"autocorrect, dictionary, predictive text, keyboard"
+Moving phones,85,Ex's number,"ex, ex girlfriend, exes"
+Moving phones,85,Driver licence,"licence, digital licence"
+Moving phones,85,Unread emails,unread messages
+Moving phones,85,Car connection,"car, android auto"
+Moving phones,85,Uber account,"uber, tiktok, facebook, instagram"
+Moving phones,85,Screen protector,
+Moving phones,85,Smart home,"smartthings, lights"
+Moving phones,85,Banking PIN,"pin, bank details"
+Moving phones,85,Popsocket,
+Moving phones,85,Everything,"the lot, all of it, all data, data"
+Moving phones,85,Lock screen password,passcode
+Moving phones,85,Emojis,stickers
+Moving phones,85,Recipes,
+Moving phones,85,Medical info,emergency contacts
+Moving phones,85,Subscriptions,subscription
+Moving phones,85,Stylus,
+Moving phones,100,Ringtone,"ringtones, ring tone, notification sound"
+Translate this,10,Korean,
+Translate this,10,Chinese,"mandarin, cantonese, simplified chinese"
+Translate this,10,Spanish,mexican spanish
+Translate this,10,French,canadian french
+Translate this,10,Japanese,
+Translate this,10,English,australian
+Translate this,15,Italian,
+Translate this,15,German,
+Translate this,15,Hindi,
+Translate this,30,Portuguese,"brazilian, brazilian portuguese"
+Translate this,30,Vietnamese,
+Translate this,30,Thai,
+Translate this,30,Arabic,
+Translate this,30,Indonesian,"bahasa, bahasa indonesia"
+Translate this,30,Russian,
+Translate this,60,Polish,
+Translate this,60,Turkish,
+Translate this,60,Dutch,
+Translate this,85,Swedish,
+Translate this,85,Romanian,
+Translate this,85,Filipino,tagalog
+Translate this,100,Gujarati,
+Android Auto,10,Spotify,
+Android Auto,10,Google Maps,"maps, navigation"
+Android Auto,10,Waze,
+Android Auto,10,YouTube Music,yt music
+Android Auto,10,Phone,"calls, call, dialer"
+Android Auto,15,Messages,"text, texts, sms, text messages"
+Android Auto,15,WhatsApp,whats app
+Android Auto,15,Radio,"fm radio, fm"
+Android Auto,30,Apple Music,itunes
+Android Auto,30,Amazon Music,
+Android Auto,30,Podcasts,"podcast, pocket casts, google podcasts"
+Android Auto,30,SoundCloud,sound cloud
+Android Auto,30,Messenger,facebook messenger
+Android Auto,30,Google Assistant,"assistant, gemini"
+Android Auto,30,Calendar,
+Android Auto,30,Weather,
+Android Auto,30,iHeartRadio,"iheart, i heart radio, iheart radio"
+Android Auto,30,Samsung Music,"music, music player"
+Android Auto,60,Tidal,
+Android Auto,60,Deezer,
+Android Auto,60,LiSTNR,"listnr, listener"
+Android Auto,60,ABC Listen,"abc, triple j"
+Android Auto,60,TuneIn,"tune in, tunein radio"
+Android Auto,60,Telegram,
+Android Auto,60,Discord,
+Android Auto,60,Signal,
+Android Auto,60,PlugShare,"plug share, chargefox, evie, ev charging"
+Android Auto,60,Fuel app,"petrolspy, petrol spy, 7-eleven, my 7-eleven, fuelcheck"
+Android Auto,60,HERE WeGo,"here we go, here maps"
+Android Auto,60,Sygic,
+Android Auto,60,Zoom,"teams, webex, meetings"
+Android Auto,60,Pandora,
+Android Auto,60,Stitcher,
+Android Auto,60,Settings,"android auto settings, exit"
+Android Auto,60,SiriusXM,sirius xm
+Android Auto,60,YouTube,"netflix, video"
+Android Auto,60,News,
+Android Auto,85,VLC,
+Android Auto,85,Poweramp,
+Android Auto,85,Plex,plexamp
+Android Auto,85,TomTom,tom tom
+Android Auto,85,Skype,
+Android Auto,85,Castbox,cast box
+Android Auto,85,Nova,"nova player, kiis, triple m, smooth fm, fox fm, gold"
+Android Auto,85,Overcast,
+Android Auto,85,ChargePoint,charge point
+Android Auto,85,Games,"game snacks, gamesnacks, angry birds, candy crush"
+Android Auto,85,SmartThings,"garage door, google home"
+Android Auto,85,ParkWhiz,"easypark, easy park, paystay, cellopark, parking"
+Android Auto,85,Radarbot,speed cameras
+Android Auto,85,A Better Routeplanner,abrp
+Android Auto,85,BBC Sounds,bbc
+Android Auto,85,Line,"viber, wechat"
+Android Auto,85,TikTok,
+Android Auto,85,Spotify Kids,
+Android Auto,85,OsmAnd,organic maps
+Android Auto,85,Uber,
+Android Auto,85,Lichess,sudoku
+Android Auto,85,Reminders,
+Android Auto,85,Quran,"bible, abide"
+Android Auto,85,Libby,borrowbox
+Android Auto,85,Browser,"vivaldi, chrome"
+Android Auto,85,Qobuz,
+Android Auto,85,Caterham,"torque, obd"
+Android Auto,85,WikiCamps,wiki camps
+Android Auto,100,Audible,"audiobooks, audio books, audiobook, amazon audible"
+Watch faces,10,Time,"clock, digital clock, hands, analogue clock"
+Watch faces,10,Date,"day, calendar date, day of the week"
+Watch faces,10,Steps,"step count, step counter"
+Watch faces,10,Heart rate,"heart, pulse, bpm"
+Watch faces,15,Battery,"battery percentage, battery level, phone battery"
+Watch faces,15,Weather,"temperature, forecast"
+Watch faces,30,Photo,"picture, my photo, family photo, pet photo"
+Watch faces,30,Calendar,"events, next event, schedule, appointments"
+Watch faces,30,Alarm,"alarms, next alarm"
+Watch faces,30,Calories,"calories burned, active calories"
+Watch faces,30,Sleep,"sleep score, sleep time"
+Watch faces,30,Seconds,second hand
+Watch faces,60,World clock,"another time zone, dual time, time zone, timezones"
+Watch faces,60,Timer,"countdown, countdown timer"
+Watch faces,60,Stopwatch,stop watch
+Watch faces,60,Notifications,"unread messages, messages, texts"
+Watch faces,60,Floors,"floors climbed, stairs"
+Watch faces,60,Distance,"kilometres, km"
+Watch faces,60,Activity rings,"daily activity, activity, heart shape"
+Watch faces,60,Music,"music player, now playing, spotify"
+Watch faces,60,Moon phase,"moon, phase of the moon"
+Watch faces,60,Energy score,energy
+Watch faces,60,Animal,"bear, cat, dog, animated character"
+Watch faces,60,Rain,"chance of rain, rain chance, precipitation"
+Watch faces,60,UV index,uv
+Watch faces,85,Compass,
+Watch faces,85,Altitude,"altimeter, elevation, height"
+Watch faces,85,Air pressure,"barometer, pressure"
+Watch faces,85,Stress,stress level
+Watch faces,85,Water,"water intake, hydration"
+Watch faces,85,Blood oxygen,"oxygen, spo2"
+Watch faces,85,Emoji,"ar emoji, emojis"
+Watch faces,85,Shortcut,"app shortcut, apps, app"
+Watch faces,85,Contact,"contacts, favourite contact"
+Watch faces,85,Wallet,"samsung wallet, pay"
+Watch faces,85,Wind,wind speed
+Watch faces,85,Humidity,
+Watch faces,85,Coffee,caffeine
+Watch faces,85,Torch,flashlight
+Watch faces,85,Bezel,"numbers, roman numerals, dial"
+Watch faces,85,Logo,"brand logo, gucci, rolex"
+Watch faces,85,Stocks,"share price, share market"
+Watch faces,85,Bixby,"voice, gemini"
+Watch faces,85,Reminder,"reminders, to do list"
+Watch faces,85,Name,"your name, text"
+Watch faces,100,Sunset,"sunrise, sun set, sunset time, sunrise and sunset, sun"
+Phone shapes,10,Flip,"flip phone, clamshell"
+Phone shapes,10,Smartphone,"smart, touchscreen, touch screen"
+Phone shapes,10,Brick,"nokia, brick phone"
+Phone shapes,10,Foldable,"fold, folding, z fold"
+Phone shapes,15,Landline,"home, house phone, corded"
+Phone shapes,15,Rotary,"rotary dial, dial, old dial"
+Phone shapes,30,QWERTY,"keyboard, blackberry, full keyboard"
+Phone shapes,30,Payphone,"pay, phone booth, phone box, public"
+Phone shapes,30,Cordless,"wireless, cordless home"
+Phone shapes,30,Car,car phone
+Phone shapes,30,Button,"push button, keypad, big button, seniors, number buttons"
+Phone shapes,30,Bar,"candy bar, candybar, chocolate bar"
+Phone shapes,60,Tri-fold,"trifold, tri fold"
+Phone shapes,60,Satellite,sat phone
+Phone shapes,60,Rugged,"tough, builder, tradie, xcover, waterproof"
+Phone shapes,60,Camera,camera phone
+Phone shapes,60,Burner,"prepaid, burner phone, cheap"
+Phone shapes,60,Gaming,"game, gaming phone"
+Phone shapes,60,Dumb,"dumbphone, basic, feature, feature phone"
+Phone shapes,60,Phablet,"big, tablet, large"
+Phone shapes,60,Mini,"small, compact, tiny"
+Phone shapes,60,iPhone,"apple, android, galaxy"
+Phone shapes,60,Toy,"kids, kids phone, fisher price"
+Phone shapes,60,Thin,"slim, edge"
+Phone shapes,60,Wall,"wall phone, kitchen"
+Phone shapes,60,Office,"desk, desk phone, work"
+Phone shapes,60,Swivel,"twist, rotating, swivel phone"
+Phone shapes,85,Bag,bag phone
+Phone shapes,85,Watch,"watch phone, smartwatch"
+Phone shapes,85,Novelty,"banana, burger, hamburger, garfield, lips"
+Phone shapes,85,Walkie-talkie,"walkie talkie, push to talk, two way"
+Phone shapes,85,Video,"videophone, video phone"
+Phone shapes,85,Tin can,"tin cans, cup and string, string"
+Phone shapes,85,Music,"walkman phone, music phone"
+Phone shapes,85,Curved,curve
+Phone shapes,85,Dual screen,
+Phone shapes,85,Shoe,shoe phone
+Phone shapes,85,Red,"red phone, bat phone, hotline"
+Phone shapes,85,Intercom,intercom phone
+Phone shapes,85,Projector,"beam, projector phone"
+Phone shapes,85,Stylus,"pen, note"
+Phone shapes,85,Pager,beeper
+Phone shapes,85,Side-kick,"sidekick, t-mobile sidekick"
+Phone shapes,85,Candlestick,candlestick phone
+Phone shapes,85,Conference,
+Phone shapes,85,Modular,modular phone
+Phone shapes,85,Pebble,"egg, round"
+Phone shapes,85,Razor,"razr, motorola razr"
+Phone shapes,85,Braille,
+Phone shapes,85,Hands-free,headset
+Phone shapes,85,Fax,fax machine
+Phone shapes,85,Antenna,"pull up antenna, aerial"
+Phone shapes,100,Slider,"slide, slide phone, sliding, slide up, slide out"
+Samsung factories,10,South Korea,korea
+Samsung factories,10,Vietnam,
+Samsung factories,10,China,
+Samsung factories,15,India,
+Samsung factories,15,USA,"america, us, united states, texas, united states of america"
+Samsung factories,30,Brazil,
+Samsung factories,30,Mexico,
+Samsung factories,30,Indonesia,
+Samsung factories,30,Malaysia,
+Samsung factories,30,Thailand,
+Samsung factories,60,Poland,
+Samsung factories,60,Turkey,turkiye
+Samsung factories,60,Hungary,
+Samsung factories,60,Egypt,
+Samsung factories,60,South Africa,
+Samsung factories,60,Russia,
+Samsung factories,85,Romania,
+Samsung factories,85,Spain,
+Samsung factories,85,UK,"england, united kingdom, britain, great britain"
+Samsung factories,85,Argentina,
+Samsung factories,85,Kazakhstan,
+Samsung factories,85,Bangladesh,
+Samsung factories,85,Pakistan,
+Samsung factories,85,Philippines,
+Samsung factories,85,Portugal,
+Samsung factories,100,Slovakia,
+Storage hogs,10,Photos,"pictures, selfies, photo, pics"
+Storage hogs,10,Videos,"video, 4k video, 8k video, long videos"
+Storage hogs,10,Apps,"app, unused apps, applications"
+Storage hogs,10,Games,"game, call of duty, genshin impact, mobile games, fortnite"
+Storage hogs,15,WhatsApp,"whatsapp photos, whatsapp videos, group chats, group chat"
+Storage hogs,15,Music,"downloaded music, songs, spotify, spotify downloads"
+Storage hogs,30,Downloads,"downloaded files, download, pdfs, downloaded"
+Storage hogs,30,Screenshots,"screenshot, screen shots"
+Storage hogs,30,Messages,"texts, text messages, sms"
+Storage hogs,30,System,"software, android, operating system, one ui, system files"
+Storage hogs,30,Cache,"app cache, cached data, cookies, temporary files, temp files"
+Storage hogs,30,Movies,"netflix, netflix downloads, downloaded movies, tv shows, downloaded shows, shows"
+Storage hogs,60,TikTok,"facebook, instagram, social media, snapchat, tiktok drafts"
+Storage hogs,60,Memes,meme
+Storage hogs,60,Podcasts,podcast
+Storage hogs,60,Emails,"email, attachments, gmail, email attachments"
+Storage hogs,60,Documents,"files, file, word documents, work files"
+Storage hogs,60,Duplicate photos,"duplicates, blurry photos, same photo twice"
+Storage hogs,60,Voice recordings,"voice memos, voice messages, recordings, audio"
+Storage hogs,60,Screen recordings,screen recording
+Storage hogs,60,Updates,"software update, software updates, update"
+Storage hogs,60,GIFs,gif
+Storage hogs,60,Secure Folder,hidden photos
+Storage hogs,60,Backups,"backup, whatsapp backup"
+Storage hogs,60,Audiobooks,"books, ebooks, audible"
+Storage hogs,60,Photos of kids,"baby photos, kids photos"
+Storage hogs,60,Pet photos,"dog photos, cat photos, photos of the dog"
+Storage hogs,85,RAW photos,"raw files, expert raw, raw"
+Storage hogs,85,Burst shots,"burst photos, burst mode"
+Storage hogs,85,Bloatware,"preinstalled apps, bloat, samsung apps"
+Storage hogs,85,Offline maps,"google maps, maps"
+Storage hogs,85,Data,"app data, junk, junk files, rubbish"
+Storage hogs,85,Browser tabs,"tabs, history, browser history"
+Storage hogs,85,Contacts,
+Storage hogs,85,Photos of food,"food photos, food"
+Storage hogs,85,Notes,samsung notes
+Storage hogs,85,Ringtones,
+Storage hogs,85,Wallpapers,wallpaper
+Storage hogs,85,Zip files,"zip file, apk, apks"
+Storage hogs,85,Live focus,"motion photos, motion photo"
+Storage hogs,85,Stickers,"sticker, emojis"
+Storage hogs,85,Virus,malware
+Storage hogs,85,Keyboard,
+Storage hogs,85,Concert videos,"concert, concert video, fireworks"
+Storage hogs,85,QR codes,
+Storage hogs,85,AI,"ai models, galaxy ai, gemini"
+Storage hogs,85,Voicemail,
+Storage hogs,85,Receipts,
+Storage hogs,85,Ex,"photos of my ex, ex photos"
+Storage hogs,85,Themes,
+Storage hogs,85,Accidental pocket videos,"pocket video, accidental videos, photos of the floor"
+Storage hogs,85,Google Drive,cloud
+Storage hogs,85,Podcast episodes,
+Storage hogs,85,Log files,logs
+Storage hogs,85,Tax documents,receipts for tax
+Storage hogs,100,Trash,"recycle bin, bin, deleted photos, recently deleted, rubbish bin, deleted files, trash bin, recycling bin"
+Watch bands,10,Leather,"eco leather, hybrid leather, vegan leather"
+Watch bands,10,Silicone,"rubber, silicon, sport, sports"
+Watch bands,10,Metal,"metal link, stainless steel, steel, link"
+Watch bands,10,Fabric,"cloth, material, fabric sport"
+Watch bands,15,Milanese,"mesh, metal mesh, milanese loop"
+Watch bands,15,Nylon,"nato, canvas, woven nylon"
+Watch bands,30,Magnetic,"magnet, magnetic clasp"
+Watch bands,30,Velcro,"hook and loop, trail"
+Watch bands,30,Gold,"rose gold, silver"
+Watch bands,30,Black,"plain black, white, colour"
+Watch bands,30,Titanium,titanium link
+Watch bands,60,Stretchy,"elastic, stretch, solo loop, scrunchie"
+Watch bands,60,Buckle,"classic buckle, pin buckle, clasp"
+Watch bands,60,Ridge,"ridge sport, ridged"
+Watch bands,60,Marine,"ocean, dive, diving, waterproof"
+Watch bands,60,Ceramic,
+Watch bands,60,Suede,"alcantara, nubuck"
+Watch bands,60,Bracelet,"bangle, chain, jewellery"
+Watch bands,60,Extreme sport,extreme
+Watch bands,60,Quick release,"one click, click, dynamic lug, pin"
+Watch bands,60,D-buckle,"d buckle, deployment clasp, butterfly clasp, folding clasp"
+Watch bands,85,Denim,jeans
+Watch bands,85,Wooden,"wood, bamboo"
+Watch bands,85,Beaded,"beads, pearl, pearls"
+Watch bands,85,Camo,"camouflage, army, military"
+Watch bands,85,Crocodile,"alligator, croc, snake skin, snakeskin, lizard"
+Watch bands,85,Resin,"plastic, acrylic"
+Watch bands,85,Glow in the dark,glow
+Watch bands,85,Rainbow,pride
+Watch bands,85,Knitted,"wool, crochet"
+Watch bands,85,Tweed,tartan
+Watch bands,85,Carbon fibre,"carbon, carbon fiber"
+Watch bands,85,Rally,"racing, perforated"
+Watch bands,85,Seatbelt,seat belt
+Watch bands,85,Charm,friendship bracelet
+Watch bands,85,Cork,
+Watch bands,85,Kids,"cartoon, disney, character"
+Watch bands,85,Designer,"hermes, gucci"
+Watch bands,85,Reflective,hi vis
+Watch bands,100,Braided,"braid, braided loop, woven, paracord, plaited"
+Galaxy surnames,10,Ultra,
+Galaxy surnames,10,Plus,s plus
+Galaxy surnames,10,FE,fan edition
+Galaxy surnames,10,Pro,
+Galaxy surnames,15,Edge,
+Galaxy surnames,15,Lite,light
+Galaxy surnames,30,5G,4g
+Galaxy surnames,30,Classic,
+Galaxy surnames,30,Mini,
+Galaxy surnames,30,Fold,z fold
+Galaxy surnames,30,Flip,z flip
+Galaxy surnames,30,Max,
+Galaxy surnames,30,Note,
+Galaxy surnames,60,Neo,
+Galaxy surnames,60,Core,
+Galaxy surnames,60,Live,
+Galaxy surnames,60,Watch,
+Galaxy surnames,60,Buds,
+Galaxy surnames,60,Tab,
+Galaxy surnames,60,Special Edition,"se, special"
+Galaxy surnames,60,s,"a10s, the letter s"
+Galaxy surnames,60,e,"s10e, the letter e"
+Galaxy surnames,85,Duos,"dual, duo, dual sim"
+Galaxy surnames,85,Zoom,
+Galaxy surnames,85,Prime,
+Galaxy surnames,85,Star,
+Galaxy surnames,85,Frontier,lte
+Galaxy surnames,85,Ace,
+Galaxy surnames,85,Young,
+Galaxy surnames,85,Pocket,fame
+Galaxy surnames,85,Advance,
+Galaxy surnames,85,Mega,
+Galaxy surnames,85,Grand,
+Galaxy surnames,85,Alpha,on
+Galaxy surnames,85,Beam,
+Galaxy surnames,85,Quantum,
+Galaxy surnames,85,Sport,
+Galaxy surnames,85,Chat,
+Galaxy surnames,85,Win,
+Galaxy surnames,85,Trend,
+Galaxy surnames,85,Round,
+Galaxy surnames,85,Fit,
+Galaxy surnames,85,360,book 360
+Galaxy surnames,85,Ring,
+Galaxy surnames,85,XCover,x cover
+Galaxy surnames,85,Nexus,
+Galaxy surnames,85,View,
+Galaxy surnames,85,Tactical,"tactical edition, enterprise, enterprise edition"
+Galaxy surnames,85,Olympic edition,"olympic, bts edition, thom browne, thom browne edition, retro"
+Galaxy surnames,100,Active,"s8 active, tab active"
+Appliance rivals,10,LG,
+Appliance rivals,10,Sony,
+Appliance rivals,10,Panasonic,
+Appliance rivals,10,Hisense,
+Appliance rivals,10,TCL,
+Appliance rivals,15,Bosch,
+Appliance rivals,15,Fisher & Paykel,"fisher and paykel, fisher paykel"
+Appliance rivals,15,Kmart,anko
+Appliance rivals,30,Westinghouse,
+Appliance rivals,30,Haier,
+Appliance rivals,30,Miele,
+Appliance rivals,30,Philips,
+Appliance rivals,30,Toshiba,
+Appliance rivals,30,Sharp,
+Appliance rivals,30,Electrolux,
+Appliance rivals,30,Breville,
+Appliance rivals,30,Kogan,
+Appliance rivals,30,Mitsubishi,mitsubishi electric
+Appliance rivals,30,Smeg,
+Appliance rivals,30,Whirlpool,
+Appliance rivals,60,Beko,
+Appliance rivals,60,Chiq,changhong
+Appliance rivals,60,JVC,
+Appliance rivals,60,Sunbeam,
+Appliance rivals,60,Delonghi,de longhi
+Appliance rivals,60,Kelvinator,
+Appliance rivals,60,Hitachi,
+Appliance rivals,60,Fujitsu,
+Appliance rivals,60,Daikin,
+Appliance rivals,60,Shark,ninja
+Appliance rivals,60,Soniq,
+Appliance rivals,60,Xiaomi,mi
+Appliance rivals,60,Siemens,
+Appliance rivals,60,AEG,
+Appliance rivals,60,Simpson,
+Appliance rivals,60,Asko,
+Appliance rivals,60,KitchenAid,kitchen aid
+Appliance rivals,60,Chef,
+Appliance rivals,60,Omega,
+Appliance rivals,60,Euromaid,euro maid
+Appliance rivals,60,Tefal,
+Appliance rivals,60,Russell Hobbs,
+Appliance rivals,60,Loewe,
+Appliance rivals,60,Bang & Olufsen,bang and olufsen
+Appliance rivals,60,Midea,
+Appliance rivals,60,Apple,apple tv
+Appliance rivals,85,Sub-Zero,sub zero
+Appliance rivals,85,Gaggenau,
+Appliance rivals,85,Neff,
+Appliance rivals,85,Liebherr,
+Appliance rivals,85,Hoover,
+Appliance rivals,85,Vax,
+Appliance rivals,85,Bissell,
+Appliance rivals,85,Roborock,
+Appliance rivals,85,Ecovacs,
+Appliance rivals,85,iRobot,"roomba, i robot"
+Appliance rivals,85,Dreame,
+Appliance rivals,85,Eufy,
+Appliance rivals,85,GE,general electric
+Appliance rivals,85,Maytag,
+Appliance rivals,85,Frigidaire,
+Appliance rivals,85,Candy,
+Appliance rivals,85,Zanussi,
+Appliance rivals,85,Indesit,
+Appliance rivals,85,Hotpoint,
+Appliance rivals,85,Ariston,
+Appliance rivals,85,Technika,
+Appliance rivals,85,Rinnai,
+Appliance rivals,85,Kenwood,
+Appliance rivals,85,Magimix,
+Appliance rivals,85,Sanyo,
+Appliance rivals,85,Pioneer,
+Appliance rivals,85,Blaupunkt,
+Appliance rivals,85,Grundig,
+Appliance rivals,85,Vizio,
+Appliance rivals,85,Polaroid,
+Appliance rivals,85,Bauhn,aldi
+Appliance rivals,85,Teac,
+Appliance rivals,85,Palsonic,
+Appliance rivals,85,NEC,
+Appliance rivals,85,Baumatic,
+Appliance rivals,85,ILVE,ilve
+Appliance rivals,85,Belling,
+Appliance rivals,85,Emilia,
+Appliance rivals,85,Esatto,
+Appliance rivals,85,Inalto,
+Appliance rivals,85,Lemair,
+Appliance rivals,85,Heller,
+Appliance rivals,85,Skyworth,
+Appliance rivals,85,FFalcon,ffalcon
+Appliance rivals,85,Linsar,
+Appliance rivals,85,EKO,
+Appliance rivals,85,Ikea,
+Appliance rivals,85,Google,
+Appliance rivals,85,Viking,
+Appliance rivals,85,Sansui,
+Appliance rivals,85,Akai,
+Appliance rivals,85,RCA,
+Appliance rivals,85,Zenith,
+Appliance rivals,85,Hotpoint Ariston,
+Appliance rivals,100,Dyson,
+Operating systems,10,Android,
+Operating systems,10,iOS,"ios 26, iphone os, apple"
+Operating systems,10,Windows,"windows 11, windows 10, microsoft"
+Operating systems,10,macOS,"mac os, mac, os x, macos x"
+Operating systems,15,One UI,
+Operating systems,15,Linux,
+Operating systems,15,Tizen,
+Operating systems,15,ChromeOS,"chrome os, chromebook, chrome"
+Operating systems,30,Wear OS,"android wear, wearos"
+Operating systems,30,watchOS,"watch os, apple watch"
+Operating systems,30,iPadOS,"ipad os, ipad"
+Operating systems,30,Windows XP,xp
+Operating systems,30,Windows 7,
+Operating systems,30,Windows 95,
+Operating systems,30,Windows 98,
+Operating systems,30,Ubuntu,
+Operating systems,30,tvOS,"apple tv, tv os"
+Operating systems,30,Windows Phone,windows mobile
+Operating systems,30,BlackBerry,blackberry os
+Operating systems,30,Android TV,google tv
+Operating systems,60,MS-DOS,"dos, ms dos"
+Operating systems,60,Windows Vista,vista
+Operating systems,60,Windows 8,
+Operating systems,60,Bada,
+Operating systems,60,Symbian,
+Operating systems,60,webOS,web os
+Operating systems,60,HarmonyOS,"harmony, harmony os, huawei"
+Operating systems,60,Unix,
+Operating systems,60,Fire OS,fire tv
+Operating systems,60,Roku,roku os
+Operating systems,60,Steam OS,steamos
+Operating systems,60,Raspberry Pi OS,raspbian
+Operating systems,60,Debian,
+Operating systems,60,Fedora,
+Operating systems,60,Red Hat,redhat
+Operating systems,60,Mint,linux mint
+Operating systems,60,visionOS,vision os
+Operating systems,60,TouchWiz,touch wiz
+Operating systems,60,HyperOS,"hyper os, miui"
+Operating systems,60,Windows 2000,"windows me, windows nt, windows 3.1"
+Operating systems,85,BeOS,
+Operating systems,85,OS/2,os 2
+Operating systems,85,Solaris,
+Operating systems,85,FreeBSD,"bsd, openbsd"
+Operating systems,85,AmigaOS,amiga
+Operating systems,85,Arch,arch linux
+Operating systems,85,Kali,kali linux
+Operating systems,85,ColorOS,color os
+Operating systems,85,OxygenOS,oxygen os
+Operating systems,85,KaiOS,kai os
+Operating systems,85,Firefox OS,firefox
+Operating systems,85,MeeGo,mee go
+Operating systems,85,Fuchsia,
+Operating systems,85,GrapheneOS,graphene
+Operating systems,85,LineageOS,"lineage, cyanogenmod, cyanogen"
+Operating systems,85,Sailfish,
+Operating systems,85,Orbis,"playstation, playstation os"
+Operating systems,85,Xbox,xbox os
+Operating systems,85,CP/M,cpm
+Operating systems,85,TempleOS,temple
+Operating systems,85,Android XR,
+Operating systems,85,Garmin OS,garmin
+Operating systems,85,Pebble,pebble os
+Operating systems,85,Nintendo Switch,"horizon, horizon os"
+Operating systems,85,SUSE,opensuse
+Operating systems,85,Pop!_OS,popos
+Operating systems,85,Gentoo,
+Operating systems,85,Nothing OS,nothing
+Operating systems,85,Funtouch,origin os
+Operating systems,85,Magic OS,magicos
+Operating systems,85,FreeDOS,
+Operating systems,85,Ultrix,
+Operating systems,85,VMS,openvms
+Operating systems,85,Zorin,
+Operating systems,85,Tails,
+Operating systems,85,QNX,
+Operating systems,85,Flyme,
+Operating systems,85,LiMo,
+Operating systems,85,Vidaa,
+Operating systems,85,Maemo,
+Operating systems,85,ReactOS,
+Operating systems,85,Elementary,
+Operating systems,85,Manjaro,
+Operating systems,85,NeXTSTEP,nextstep
+Operating systems,85,RISC OS,
+Operating systems,85,Haiku,
+Operating systems,85,VxWorks,
+Operating systems,85,EMUI,
+Operating systems,85,Android Go,
+Operating systems,85,Ubuntu Touch,
+Operating systems,85,NonStop,
+Operating systems,100,Palm OS,"palm, palmos, palm pilot"
+Earbud tricks,10,Play music,"music, songs, listen to music, play songs, podcasts"
+Earbud tricks,10,Noise cancelling,"anc, noise cancellation, block noise, cancel noise, active noise cancelling"
+Earbud tricks,10,Take calls,"phone calls, answer calls, calls, make calls, hands free calls"
+Earbud tricks,15,Ambient sound,"transparency, transparency mode, let sound in, hear surroundings"
+Earbud tricks,15,Live translation,"translate, interpreter, translate languages, translation, live translate"
+Earbud tricks,30,Touch controls,"tap, pinch, tap controls, touch, pinch controls, swipe"
+Earbud tricks,30,Skip songs,"skip, next song, change song, skip track"
+Earbud tricks,30,Pause,"play and pause, pause music, play pause"
+Earbud tricks,30,Volume,"change volume, turn up volume, volume control"
+Earbud tricks,30,Wireless charging,"charge wirelessly, charge, charge in case"
+Earbud tricks,30,Bixby,"voice assistant, talk to bixby, gemini, voice commands"
+Earbud tricks,30,Find my buds,"find my earbuds, ring when lost, beep, locate, make a sound"
+Earbud tricks,60,360 audio,"spatial audio, surround sound, 3d audio, head tracking"
+Earbud tricks,60,Connect to a watch,"auto switch, switch devices, connect to phone, connect to tv, bluetooth, pair"
+Earbud tricks,60,Equaliser,"equalizer, bass boost, eq, bass"
+Earbud tricks,60,Water resistance,"sweat proof, survive sweat, waterproof, survive rain, water resistant"
+Earbud tricks,60,Fall out,"get lost, lost, fall out of ears"
+Earbud tricks,60,Watch videos,"netflix, watch movies, youtube"
+Earbud tricks,60,Block wind,"wind noise, wind reduction"
+Earbud tricks,60,Adaptive noise control,"adaptive eq, adaptive sound, adaptive"
+Earbud tricks,85,Fit test,"earbud fit test, ear tip test"
+Earbud tricks,85,Remind you about your neck,"neck stretch reminder, posture, neck stretch"
+Earbud tricks,85,Take a photo,"camera remote, take photos"
+Earbud tricks,85,Read notifications,"read messages, announce notifications, read texts"
+Earbud tricks,85,Siren detect,"siren detection, hear sirens"
+Earbud tricks,85,Light up,"blade lights, lights"
+Earbud tricks,85,Record sound,"record audio, record video sound, microphone, voice memo"
+Earbud tricks,85,Gaming mode,"low latency, gaming"
+Earbud tricks,85,Share music,"auracast, dual audio, share audio"
+Earbud tricks,85,One earbud,"use one, mono"
+Earbud tricks,85,Hearing help,"hearing aid, amplify, amplify ambient sound"
+Earbud tricks,85,Answer by nodding,"nod, head gestures, shake head"
+Earbud tricks,85,Pause when removed,"in ear detection, wear detection, stop when you take them out"
+Earbud tricks,85,Go through the wash,"survive the wash, survive the washing machine"
+Earbud tricks,85,Ignore people,"ignore customers, block people out"
+Earbud tricks,100,Voice detect,"conversation mode, detect your voice, detect voice, speech detection, conversation detection, lower music when you talk"
+Edge panels,10,Apps,"app, open apps, favourite apps, open an app"
+Edge panels,10,Calculator,
+Edge panels,10,Camera,
+Edge panels,10,Messages,"text, texts"
+Edge panels,15,Weather,forecast
+Edge panels,15,Contacts,"people, people edge, call someone"
+Edge panels,15,Smart Select,"screenshot, select, capture"
+Edge panels,30,Tools,tool
+Edge panels,30,Recent apps,recents
+Edge panels,30,Split screen,"app pair, app pairs, multi window, two apps"
+Edge panels,30,Settings,"edit, edit panel, settings cog"
+Edge panels,30,Phone,"call, calls"
+Edge panels,30,YouTube,video
+Edge panels,60,Tasks,"task, shortcuts, tasks edge"
+Edge panels,60,Reminders,"reminder, to do list"
+Edge panels,60,Ruler,
+Edge panels,60,Torch,flashlight
+Edge panels,60,Compass,
+Edge panels,60,GIF,"make a gif, gif maker, record gif"
+Edge panels,60,Spotify,music
+Edge panels,60,Calendar,
+Edge panels,60,Notes,"samsung notes, note"
+Edge panels,60,Internet,"chrome, browser, google"
+Edge panels,60,Pin to screen,"pin, pop up, pop-up view"
+Edge panels,60,Folder,folders
+Edge panels,85,Surface level,"level, spirit level"
+Edge panels,85,Stocks,"share market, finance"
+Edge panels,85,News,headlines
+Edge panels,85,Sports scores,"footy scores, scores, sports"
+Edge panels,85,Tally counter,"counter, tally"
+Edge panels,85,Handle,"edge handle, move the handle"
+Edge panels,85,Bixby,gemini
+Edge panels,85,Device care,"device maintenance, storage"
+Edge panels,85,Quick measure,measure
+Edge panels,85,Oval select,"circle select, rectangle"
+Edge panels,85,Extract text,copy text
+Edge panels,85,AI Select,"ai, translate"
+Edge panels,85,S Pen,air command
+Edge panels,85,My Files,files
+Edge panels,85,Themes,
+Edge panels,85,Galaxy Store,"store, more panels"
+Edge panels,85,Night clock,
+Edge panels,85,CPU monitor,"ram, cpu"
+Edge panels,85,Drop files,drag and drop
+Edge panels,85,Now Brief,brief
+Edge panels,100,Clipboard,"clip board, copied text, paste, copy and paste"
+Samsung inside,10,Apple,iphone
+Samsung inside,10,Google,pixel
+Samsung inside,10,Sony,playstation
+Samsung inside,10,Nvidia,
+Samsung inside,10,Microsoft,"surface, xbox"
+Samsung inside,15,Tesla,
+Samsung inside,15,Qualcomm,snapdragon
+Samsung inside,15,Nintendo,"switch, nintendo switch"
+Samsung inside,30,Dell,alienware
+Samsung inside,30,HP,hewlett packard
+Samsung inside,30,Lenovo,
+Samsung inside,30,AMD,radeon
+Samsung inside,30,Motorola,
+Samsung inside,30,Xiaomi,
+Samsung inside,30,Oppo,
+Samsung inside,30,Huawei,
+Samsung inside,30,Amazon,"kindle, aws"
+Samsung inside,30,BMW,
+Samsung inside,60,IBM,
+Samsung inside,60,Asus,
+Samsung inside,60,Vivo,
+Samsung inside,60,OnePlus,one plus
+Samsung inside,60,Audi,
+Samsung inside,60,Acer,
+Samsung inside,60,Volkswagen,vw
+Samsung inside,60,Intel,
+Samsung inside,60,Honor,
+Samsung inside,60,Realme,
+Samsung inside,60,Nothing,
+Samsung inside,60,Facebook,"meta, instagram"
+Samsung inside,60,MSI,
+Samsung inside,60,Hyundai,genesis
+Samsung inside,60,HTC,
+Samsung inside,85,Rivian,
+Samsung inside,85,Baidu,
+Samsung inside,85,Jeep,"stellantis, chrysler, fiat, ram"
+Samsung inside,85,Fairphone,fair phone
+Samsung inside,85,Volvo,
+Samsung inside,85,Ambarella,
+Samsung inside,85,Nokia,
+Samsung inside,85,BlackBerry,
+Samsung inside,85,Meizu,
+Samsung inside,85,Gigabyte,
+Samsung inside,85,Lucid,
+Samsung inside,85,Valve,"steam deck, steam"
+Samsung inside,85,Razer,
+Samsung inside,85,DeWalt,"stanley black and decker, bosch, makita, power tools"
+Samsung inside,85,General Motors,"gm, chevrolet"
+Samsung inside,85,Porsche,
+Samsung inside,85,Mercedes,mercedes benz
+Samsung inside,85,ZTE,
+Samsung inside,85,Ford,
+Samsung inside,85,Land Rover,"jaguar, jaguar land rover"
+Samsung inside,85,HPE,
+Samsung inside,100,Ferrari,
+Routine triggers,10,Time,"time of day, clock, 9pm, 7am, a time"
+Routine triggers,10,Location,"place, getting home, home, arriving home, arrive home, leaving home, work, arriving at work, gps"
+Routine triggers,10,Wi-Fi,"wifi, connect to wifi, wifi network"
+Routine triggers,10,Battery level,"low battery, battery, battery percentage"
+Routine triggers,15,Bluetooth,"bluetooth device, headphones, earbuds, connect to car, connect headphones, buds"
+Routine triggers,15,Charging,"plug in, plugged in, charger, start charging, charging status, unplug"
+Routine triggers,15,Open an app,"opening app, app, open app, app opened"
+Routine triggers,30,Alarm,"alarm goes off, dismiss alarm, alarm stops"
+Routine triggers,30,Day of the week,"day, weekend, weekday, monday, date"
+Routine triggers,30,Sleep,"going to bed, bedtime, asleep, fall asleep, bed time"
+Routine triggers,30,Driving,"car, in the car, android auto"
+Routine triggers,30,Calendar event,"calendar, meeting, event"
+Routine triggers,30,Tap a button,"manual, manually, button, start manually, widget"
+Routine triggers,30,Sunset,"sunrise, dark, sundown"
+Routine triggers,60,Phone call,"call, incoming call, calls, during call"
+Routine triggers,60,Message,"text, text message, message received, whatsapp"
+Routine triggers,60,Notification,notification received
+Routine triggers,60,Power saving,"battery saver, power saving mode"
+Routine triggers,60,Exercise,"workout, running, start workout, gym"
+Routine triggers,60,Airplane mode,"aeroplane mode, flight mode"
+Routine triggers,60,Do not disturb,"dnd, silent mode, sound mode"
+Routine triggers,60,Mobile data,"roaming, hotspot, mobile hotspot, mobile network"
+Routine triggers,60,Weather,"rain, temperature, raining"
+Routine triggers,60,Another mode,"mode, sleep mode, driving mode, modes"
+Routine triggers,60,Playing music,"music, media playing, spotify"
+Routine triggers,60,Wake up,waking up
+Routine triggers,60,Fold the phone,"folding, unfold, open the fold, fold"
+Routine triggers,60,S Pen,"remove s pen, s pen out, s pen removed"
+Routine triggers,60,Headphone jack,"wired headphones, earphones"
+Routine triggers,85,Timer,timer ends
+Routine triggers,85,Screen rotates,"rotate, landscape, portrait, screen orientation"
+Routine triggers,85,Voice,"ask bixby, say something, voice command, bixby"
+Routine triggers,85,Side button,"double press, side key, power button"
+Routine triggers,85,Camera,camera app
+Routine triggers,85,SIM card,"sim, change sim"
+Routine triggers,85,Dark mode,eye comfort
+Routine triggers,85,Wallet,"samsung wallet, paying"
+Routine triggers,85,Lock screen,"lock phone, unlock, unlock phone, screen on"
+Routine triggers,85,Watch,"watch on, galaxy watch, putting on watch"
+Routine triggers,85,DeX,"dex mode, smart view, screen mirroring"
+Routine triggers,85,Always On Display,
+Routine triggers,85,Flip to face down,"face down, turn over"
+Routine triggers,85,Location off,location on
+Routine triggers,85,Secure Folder,
+Routine triggers,85,Ring pinch,galaxy ring
+Routine triggers,85,SmartThings,"smart things, sensor, doorbell"
+Routine triggers,85,Holiday,"public holiday, country, travel"
+Routine triggers,85,Boredom,"bored, hungry"
+Routine triggers,100,NFC tag,"nfc, nfc sticker, tag, tap a tag, tap nfc tag, tap tag"
+Sensors,10,Fingerprint,"finger print, ultrasonic fingerprint, touch id"
+Sensors,10,Heart rate,"heart, pulse, hrm, optical heart rate"
+Sensors,10,Camera,"image, image sensor"
+Sensors,10,Light,"ambient light, brightness"
+Sensors,15,GPS,"location, gnss"
+Sensors,15,Accelerometer,"motion, movement, step, acceleration"
+Sensors,30,Gyroscope,"gyro, rotation, tilt"
+Sensors,30,Proximity,"distance, near"
+Sensors,30,Temperature,"skin temperature, infrared temperature, thermometer, heat"
+Sensors,30,Compass,"magnetometer, geomagnetic, magnetic"
+Sensors,30,Touch,"touchscreen, digitiser, digitizer, pressure touch"
+Sensors,30,Microphone,"mic, sound, noise"
+Sensors,60,Barometer,"air pressure, pressure, altitude, altimeter"
+Sensors,60,Blood oxygen,"oxygen, spo2, o2"
+Sensors,60,ECG,"ekg, electrical, electrical heart"
+Sensors,60,Body composition,"bioelectrical impedance, bia, body fat, bioactive, bioactive sensor"
+Sensors,60,Iris,"eye, iris scan, retina"
+Sensors,60,Laser autofocus,"laser, laser af"
+Sensors,60,Depth,"time of flight, tof, 3d depth, depthvision"
+Sensors,60,NFC,near field
+Sensors,60,Blood pressure,
+Sensors,60,Fall,fall detection
+Sensors,60,Flicker,
+Sensors,60,Face,"facial recognition, face recognition"
+Sensors,60,Sleep,
+Sensors,85,UV,ultraviolet
+Sensors,85,Colour,"color, rgb, spectrum"
+Sensors,85,Moisture,"water, liquid, usb moisture"
+Sensors,85,Fold angle,"hinge, hinge angle, angle, hinge sensor"
+Sensors,85,Humidity,
+Sensors,85,Stress,eda
+Sensors,85,Antioxidant,carotenoid
+Sensors,85,Vascular load,vascular
+Sensors,85,AGEs,"ages index, ages"
+Sensors,85,Grip,sar
+Sensors,85,Wi-Fi,"wifi, bluetooth, uwb"
+Sensors,85,Gesture,"ir gesture, air gesture"
+Sensors,85,Battery temperature,battery
+Sensors,85,S Pen,pen
+Sensors,85,Infrared,"ir, ir blaster"
+Sensors,100,Hall,"hall effect, magnetic field, magnet, cover sensor"
+Safety features,10,Fingerprint,"fingerprint lock, finger print, biometrics"
+Safety features,10,Find my phone,"smartthings find, find my mobile, find my device, find hub, samsung find, find my"
+Safety features,10,SOS,"emergency sos, sos message, emergency call, emergency calls, 000"
+Safety features,10,Face recognition,"face unlock, face id, facial recognition"
+Safety features,15,Secure Folder,private folder
+Safety features,15,Fall detection,"hard fall detection, fall alert, falling"
+Safety features,30,PIN,"passcode, password, lock screen, pattern, screen lock"
+Safety features,30,Knox,"samsung knox, knox vault"
+Safety features,30,Emergency contacts,"emergency contact, ice contact"
+Safety features,30,Location sharing,"share location, location, gps, emergency location sharing"
+Safety features,30,Two-factor authentication,"2fa, two factor, two step verification, authenticator"
+Safety features,30,Remote lock,"remote wipe, erase data, lock it remotely, lost mode"
+Safety features,30,Theft protection,"theft detection, identity check, theft lock, theft"
+Safety features,60,Auto Blocker,autoblocker
+Safety features,60,Maintenance mode,repair mode
+Safety features,60,App permissions,"permissions, privacy dashboard, privacy"
+Safety features,60,Spam blocking,"block numbers, spam filter, scam detection, smart call, block spam, scam alert, block"
+Safety features,60,Emergency alerts,"weather warnings, warnings, earthquake alert, government alerts, emergency warning"
+Safety features,60,Private DNS,"vpn, secure wifi, secure wi-fi"
+Safety features,60,Parental controls,"kids mode, samsung kids, family link, digital wellbeing"
+Safety features,60,Software updates,"security updates, updates, security patch, security update"
+Safety features,60,Heart rate alert,"irregular heart rhythm, high heart rate alert, heart alert, ecg"
+Safety features,60,Privacy display,privacy screen
+Safety features,60,Torch,flashlight
+Safety features,85,Siren,"emergency siren, alarm"
+Safety features,85,Low heart rate alert,
+Safety features,85,Emergency mode,"power saving, low battery, battery saver"
+Safety features,85,Encryption,"encrypted, encrypted backup"
+Safety features,85,Car crash detection,crash detection
+Safety features,85,Lockdown,"lockdown mode, lock down"
+Safety features,85,Passkeys,"passkey, samsung pass, password manager"
+Safety features,85,Antivirus,"virus scan, app protection, mcafee, device protection"
+Safety features,85,Safety check,"check in, personal safety, safety app"
+Safety features,85,Block USB,"usb block, usb restricted"
+Safety features,85,SIM lock,sim pin
+Safety features,85,Overheating warning,"temperature warning, heat warning, cooling"
+Safety features,85,Moisture warning,"water warning, moisture detection"
+Safety features,85,Volume limit,"media volume limit, hearing protection"
+Safety features,85,Unknown tag alert,"tracker alert, tag alert"
+Safety features,85,Hide sensitive notifications,"hide notifications, lock screen notifications"
+Safety features,85,Satellite SOS,satellite
+Safety features,85,Driving mode,driving
+Safety features,100,Medical info,"medical information, medical id, health info, blood type, allergies, emergency medical info"
+Unpacked cities,10,New York,"nyc, brooklyn, manhattan, new york city, barclays center"
+Unpacked cities,10,San Francisco,san fran
+Unpacked cities,10,Seoul,"korea, south korea, coex"
+Unpacked cities,15,London,"england, uk"
+Unpacked cities,15,Paris,france
+Unpacked cities,30,Barcelona,"spain, mwc, mobile world congress"
+Unpacked cities,60,Berlin,"germany, ifa"
+Unpacked cities,60,San Jose,"california, silicon valley"
+Unpacked cities,85,Las Vegas,"vegas, ctia, ces"
+Unpacked cities,85,Online,"virtual, internet, youtube, livestream, at home"
+Unpacked cities,85,Metaverse,decentraland
+Unpacked cities,100,Rio de Janeiro,"rio, brazil"
+TV sizes,10,65,
+TV sizes,10,75,
+TV sizes,10,55,
+TV sizes,10,50,
+TV sizes,15,85,
+TV sizes,15,43,
+TV sizes,30,32,
+TV sizes,30,77,
+TV sizes,30,83,
+TV sizes,30,98,
+TV sizes,30,100,
+TV sizes,60,40,
+TV sizes,60,48,
+TV sizes,60,42,
+TV sizes,60,60,
+TV sizes,60,70,
+TV sizes,60,82,
+TV sizes,60,115,
+TV sizes,85,24,
+TV sizes,85,28,
+TV sizes,85,49,
+TV sizes,85,58,
+TV sizes,85,78,
+TV sizes,85,88,
+TV sizes,85,22,
+TV sizes,85,19,
+TV sizes,85,26,
+TV sizes,85,37,
+TV sizes,85,46,
+TV sizes,85,27,
+TV sizes,85,51,
+TV sizes,85,63,
+TV sizes,85,89,
+TV sizes,85,99,
+TV sizes,85,76,
+TV sizes,85,114,
+TV sizes,85,101,
+TV sizes,85,140,
+TV sizes,85,146,
+TV sizes,85,292,
+TV sizes,85,130,
+TV sizes,85,21,
+TV sizes,85,20,
+TV sizes,85,14,
+TV sizes,85,105,
+TV sizes,100,110,
+Connections,10,Bluetooth,blue tooth
+Connections,10,Wi-Fi,"wifi, internet, wireless"
+Connections,10,USB-C,"usb, usb cable, cable, usb c cable, cord, charging cable"
+Connections,15,NFC,"tap, contactless, tap to pay"
+Connections,15,Hotspot,"mobile hotspot, tethering, personal hotspot"
+Connections,30,Quick Share,"nearby share, share, airdrop"
+Connections,30,Smart View,"screen mirroring, casting, cast, screen share, mirror"
+Connections,30,HDMI,"hdmi cable, hdmi adapter, usb-c to hdmi"
+Connections,30,Mobile data,"5g, 4g, lte, 3g, sim, data"
+Connections,30,Android Auto,"car, carplay"
+Connections,30,SmartThings,smart things
+Connections,30,Headphone jack,"aux, aux cable, 3.5mm, audio jack"
+Connections,60,DeX,"samsung dex, dex mode, wireless dex"
+Connections,60,Smart Switch,"samsung smart switch, data transfer"
+Connections,60,Link to Windows,"phone link, windows link"
+Connections,60,UWB,"ultra wideband, ultra wide band"
+Connections,60,Wi-Fi Direct,wifi direct
+Connections,60,QR code,"qr, scan a code, barcode"
+Connections,60,SD card,"micro sd, memory card, microsd"
+Connections,60,USB stick,"otg, usb adapter, otg adapter, flash drive, usb hub, dongle, adapter"
+Connections,85,eSIM,e sim
+Connections,85,Email,"gmail, message, text, text message"
+Connections,85,Cloud,"google drive, onedrive, samsung cloud"
+Connections,85,Multi control,multicontrol
+Connections,85,Chromecast,google cast
+Connections,85,Auracast,"dual audio, music share"
+Connections,85,Satellite,"satellite texting, starlink"
+Connections,85,Micro USB,"micro-usb, microusb"
+Connections,85,Matter,"zigbee, thread"
+Connections,85,Ethernet,"lan, ethernet cable, network cable"
+Connections,85,VPN,
+Connections,85,Pogo pins,"pogo, keyboard pins, smart connector"
+Connections,85,MST,"magnetic stripe, magnetic secure transmission"
+Connections,85,GPS,
+Connections,85,Wi-Fi calling,"wifi calling, phone call, call"
+Connections,85,Qi,"wireless charging, magnets, qi2"
+Connections,85,ANT+,ant plus
+Connections,85,MHL,
+Connections,100,Infrared,"ir, ir blaster, infra red"
+Gestures,10,Swipe up,"go home, home, swipe up to go home"
+Gestures,10,Swipe down,"pull down, notification panel, notifications"
+Gestures,10,Double tap,"double tap to wake, tap twice, tap to wake"
+Gestures,10,Pinch,"pinch to zoom, zoom, pinch zoom"
+Gestures,15,Palm swipe,"palm swipe to capture, swipe palm, screenshot, karate chop, screenshot swipe"
+Gestures,15,Double press,"double press power, double click side button, open camera, double press side key"
+Gestures,30,Swipe back,"back, back gesture, swipe from the side"
+Gestures,30,Long press,"hold, press and hold, hold down, tap and hold"
+Gestures,30,Lift to wake,"raise to wake, pick up phone, lift"
+Gestures,30,Hold power button,"hold side key, long press power, bixby, gemini, hold side button"
+Gestures,30,Tap,"touch, press, single tap"
+Gestures,30,Power and volume down,"volume down and power, power and volume, screenshot buttons"
+Gestures,30,Swipe left,"swipe right, swipe, scroll"
+Gestures,60,Shake,"shake phone, shake it"
+Gestures,60,Drag,"drag and drop, move"
+Gestures,60,Three finger swipe,"three fingers, three finger tap"
+Gestures,60,Show your palm,"palm selfie, show palm, raise hand, hand up, palm gesture"
+Gestures,60,Turn it over,"flip over, flip to mute, face down, turn over to mute"
+Gestures,60,Smart Select,"edge swipe, edge panel, swipe edge"
+Gestures,60,Rotate,"turn sideways, tilt, rotate phone"
+Gestures,60,Volume button,"volume up, volume down, press volume"
+Gestures,60,Squeeze,grip
+Gestures,60,Circle,"circle to search, draw a circle, hold home button, hold home"
+Gestures,60,Double pinch,"double pinch watch, pinch fingers, universal gestures"
+Gestures,60,Swipe up and hold,"recent apps, multitasking, recents"
+Gestures,85,Triple press,"press power 5 times, five presses, sos, press power five times"
+Gestures,85,Air command,"air actions, wave the s pen, s pen gesture, s pen"
+Gestures,85,Fold it,"close the phone, close it, flip it shut, half fold"
+Gestures,85,One handed mode,"swipe down in the middle, one handed"
+Gestures,85,Knock knock,"knock, double knock, wrist flick"
+Gestures,85,Air view,"hover, hovering"
+Gestures,85,Two finger swipe,"two fingers, two finger pull down, quick settings"
+Gestures,85,Direct call,"lift to ear, raise to ear"
+Gestures,85,Make a fist,"fist, clench fist"
+Gestures,85,Nod,"shake head, nod head"
+Gestures,85,Pop-up view,"pop up, corner drag, drag from corner"
+Gestures,85,Smile,"blink, wink"
+Gestures,85,Split screen,"split, app pair"
+Gestures,85,Turn the bezel,"rotate bezel, bezel, twist bezel"
+Gestures,85,Look at it,"smart stay, look at screen"
+Gestures,85,Swipe the keyboard,"swipe typing, swipe to type, glide typing"
+Gestures,85,Hold spacebar,"space bar, spacebar"
+Gestures,100,Cover to mute,"palm mute, cover the screen, hand over the screen, hand on screen, put hand on screen, cover screen, mute with palm, palm to mute"
+Samsung slogans,10,Galaxy AI is here,"ai is here, galaxy ai, hello galaxy ai, ai"
+Samsung slogans,10,Do what you can't,"do what you cant, do what you can"
+Samsung slogans,10,Join the flip side,"flip side, join the flipside"
+Samsung slogans,15,Do bigger things,"bigger things, do big things"
+Samsung slogans,15,Inspire the world,"create the future, inspire the world, create the future, inspire the world create the future"
+Samsung slogans,30,Unfold your world,"unfold, unfold your galaxy, unfold the world"
+Samsung slogans,30,Epic,"epic in every way, the epic standard, made for the epic"
+Samsung slogans,30,Imagine,
+Samsung slogans,30,withGalaxy,"with galaxy, team galaxy, withgalaxy"
+Samsung slogans,60,Turn on tomorrow,
+Samsung slogans,60,Awesome is for everyone,"awesome, awesome for everyone, awesome screen"
+Samsung slogans,60,Designed for humans,"design for humans, inspired by nature, designed for humans inspired by nature"
+Samsung slogans,60,Life companion,
+Samsung slogans,60,Playtime is never over,"play time is never over, playtime is over"
+Samsung slogans,85,Share the epic,
+Samsung slogans,85,Everyday epic,
+Samsung slogans,85,Life opens up with Galaxy,life opens up
+Samsung slogans,85,Voices of Galaxy,voices
+Samsung slogans,85,A companion to AI living,"ai for all, ai living, your companion to ai living"
+Samsung slogans,85,Together for tomorrow,together for tomorrow enabling people
+Samsung slogans,85,Digitall,"digitall everyone's invited, everyones invited"
+Samsung slogans,100,The next big thing,"next big thing, the next big thing is already here, next big thing is already here, the next big thing is here"
+Warranty gaps,10,Cracked screen,"smashed screen, broken screen, broken glass, cracks, crack, screen, smashed"
+Warranty gaps,10,Water damage,"liquid damage, water, wet, pool, dropped in water, toilet, liquid"
+Warranty gaps,10,Lost phone,"lost, losing it, lost it, loss"
+Warranty gaps,10,Stolen phone,"stolen, theft"
+Warranty gaps,15,Dropping it,"drop, dropped, drop damage, accidental damage, accident, accidents, dropped it"
+Warranty gaps,15,Scratches,"scratched, scratch, scuffs, cosmetic damage"
+Warranty gaps,30,Cracked back,"back glass, broken back, cracked back glass, back"
+Warranty gaps,30,Old battery,"battery wear, battery, worn out battery, bad battery health"
+Warranty gaps,30,Run over,"car, run over by car, driven over"
+Warranty gaps,30,Dents,"bent, bent frame, dent, bent phone"
+Warranty gaps,30,Out of warranty,"too old, expired, expired warranty, old age"
+Warranty gaps,30,Lost data,"lost photos, photos, data, data loss, data recovery"
+Warranty gaps,30,Dog chewed it,"dog, pet damage, chewed, bitten, teeth marks"
+Warranty gaps,30,Wear and tear,"wear, normal wear"
+Warranty gaps,60,Screen protector,screen protector peeling
+Warranty gaps,60,Lost charger,"charger, broken charger, cable"
+Warranty gaps,60,Forgotten PIN,"forgot password, forgot pin, password, locked out, locked"
+Warranty gaps,60,Misuse,"abuse, user error, customer fault, damage"
+Warranty gaps,60,Washing machine,"went through the wash, laundry, washed"
+Warranty gaps,60,Anger,"thrown, threw it, threw it at wall, thrown at a wall"
+Warranty gaps,60,Lost S Pen,"s pen, lost pen, stylus"
+Warranty gaps,60,Fire,"burnt, burned, burn, fire damage"
+Warranty gaps,60,Change of mind,"wrong colour, dont like it, dont like the colour"
+Warranty gaps,60,Phone case,"case, broken case, yellow case"
+Warranty gaps,60,Virus,"malware, hacked, scam, scammed"
+Warranty gaps,60,Rooting,"rooted, jailbreak, custom software, custom rom, knox tripped"
+Warranty gaps,60,Dirty port,"lint in charging port, blocked port, lint, dirt, dust, sand"
+Warranty gaps,60,Snapped hinge,"broken hinge, hinge, snapped flip, snapped in half"
+Warranty gaps,60,Lost earbud,"lost bud, earbud"
+Warranty gaps,85,Fake phone,"counterfeit, not genuine"
+Warranty gaps,85,Overseas model,"bought overseas, grey import, imported"
+Warranty gaps,85,Power surge,"lightning, lightning strike, electrical surge"
+Warranty gaps,85,Natural disaster,"flood, earthquake, bushfire, act of god"
+Warranty gaps,85,Bad reception,"no signal, no reception, carrier problem, network"
+Warranty gaps,85,Moisture sticker,"red sticker, tripped moisture sticker, corrosion, rust"
+Warranty gaps,85,Salt water,"beach, ocean, salt"
+Warranty gaps,85,Full storage,storage
+Warranty gaps,85,Commercial use,"business use, demo phone, display phone"
+Warranty gaps,85,Hammer,"hit with a hammer, drill, drilled hole"
+Warranty gaps,85,Kids,"toddler, child, kids broke it"
+Warranty gaps,85,Slow phone,slow
+Warranty gaps,85,Broken heart,"hurt feelings, ex"
+Warranty gaps,85,Shark,"shark attack, eaten"
+Warranty gaps,85,Loose tooth,injury
+Warranty gaps,85,Third-party app,"whatsapp, app"
+Warranty gaps,85,Damage in the post,postage damage
+Warranty gaps,85,Swallowed SIM tool,"lost sim tray, sim tray, sim tool"
+Warranty gaps,85,Peeling paint,"paint, faded colour, stickers"
+Warranty gaps,85,No receipt,"no proof of purchase, lost receipt"
+Warranty gaps,85,Dropped by a drone,"thrown off a building, fell off roof, fell off a cliff"
+Warranty gaps,100,Third-party repair,"unauthorised repair, someone else repaired it, opened it yourself, diy repair, repair shop, opened, tried to fix it, fixed it yourself, non genuine parts, unauthorised parts"
+Unlock it,10,Fingerprint,"finger, thumbprint, thumb, finger print, touch id"
+Unlock it,10,Face,"face recognition, facial recognition, face id, face unlock"
+Unlock it,10,PIN,"pin code, code, passcode, pin number, numbers, 4 digits"
+Unlock it,10,Password,pass word
+Unlock it,15,Pattern,"draw a pattern, dots, pattern lock, swipe pattern"
+Unlock it,15,Swipe,"slide, swipe up, slide to unlock"
+Unlock it,30,Watch,"smartwatch, galaxy watch, wearing your watch"
+Unlock it,30,Smart Lock,"extend unlock, trusted device, trusted place, bluetooth device, trusted location"
+Unlock it,30,Voice,"voice password, voice unlock, bixby, bixby voice, ok google"
+Unlock it,30,Power button,"side button, press the button, side key, wake it"
+Unlock it,60,Remote unlock,"smartthings find, find my mobile, find my phone"
+Unlock it,60,Double tap,"tap the screen, tap, knock"
+Unlock it,60,Factory reset,"reset, reset it, wipe it, erase"
+Unlock it,60,At home,"trusted places, being at home, home"
+Unlock it,60,Open it,"open the fold, flip it open, open flip, unfold"
+Unlock it,60,Google account,"samsung account, email"
+Unlock it,85,Guess,"guess the pin, guess it, guessing"
+Unlock it,85,Birthday,"date of birth, 1234, 0000"
+Unlock it,85,Ask the owner,"ask, ask them, ask customer"
+Unlock it,85,Use their finger while asleep,"sleeping finger, someone elses finger, partners finger"
+Unlock it,85,NFC tag,"nfc, nfc ring"
+Unlock it,85,S Pen,"pen, pen button, take out the pen"
+Unlock it,85,Computer,"pc, adb, laptop, dex"
+Unlock it,85,Bring it to us,"repair shop, repair centre, phone shop, the store"
+Unlock it,85,PUK code,"puk, sim pin"
+Unlock it,85,Hacker,"hack, hacking, hack it, police"
+Unlock it,85,Kid does it,"my kid, kids, child"
+Unlock it,85,Photo of your face,"photo, picture"
+Unlock it,85,Extra dose of luck,"luck, pray, hope"
+Unlock it,85,Home button,home key
+Unlock it,85,Two fingerprints,"two fingers, multi factor, two step"
+Unlock it,100,Iris scan,"eyes, eye scan, iris, eye, iris scanner, retina, intelligent scan"
+Home screen widgets,10,Weather,"forecast, temperature"
+Home screen widgets,10,Clock,"time, digital clock"
+Home screen widgets,10,Calendar,"month, events, schedule"
+Home screen widgets,10,Google,"google search, search bar, search"
+Home screen widgets,15,Music,"spotify, music player, now playing"
+Home screen widgets,15,Photos,"gallery, photo, picture, family photo"
+Home screen widgets,30,Battery,"battery level, device battery"
+Home screen widgets,30,Alarm,alarms
+Home screen widgets,30,Notes,"samsung notes, google keep, sticky note, sticky notes"
+Home screen widgets,30,Steps,"samsung health, health, step counter, activity"
+Home screen widgets,30,Reminders,"reminder, to do list, tasks, todo list"
+Home screen widgets,30,YouTube,
+Home screen widgets,60,Contacts,"favourite contacts, direct dial, speed dial"
+Home screen widgets,60,World clock,"dual clock, time zones"
+Home screen widgets,60,Maps,"google maps, traffic, directions"
+Home screen widgets,60,Email,"gmail, outlook, inbox"
+Home screen widgets,60,Device care,"storage, optimise, clean up, optimise now"
+Home screen widgets,60,SmartThings,"smart things, lights, scenes"
+Home screen widgets,60,News,"headlines, google news, samsung news"
+Home screen widgets,60,Stocks,"share market, shares, share price"
+Home screen widgets,60,Timer,stopwatch
+Home screen widgets,60,Calculator,
+Home screen widgets,60,Smart suggestions,"app suggestions, suggested apps"
+Home screen widgets,60,Voice recorder,"voice memo, record"
+Home screen widgets,60,Drive,"google drive, onedrive"
+Home screen widgets,85,Heart rate,"energy score, sleep"
+Home screen widgets,85,Digital wellbeing,screen time
+Home screen widgets,85,Torch,"flashlight, quick settings"
+Home screen widgets,85,Water,"water tracker, drink water"
+Home screen widgets,85,Quotes,"quote, daily quote, bible verse, verse of the day"
+Home screen widgets,85,Moon,"moon phase, sunrise"
+Home screen widgets,85,Finance app,"bank, bank balance, bank account, banking"
+Home screen widgets,85,Fitness,"strava, fitbit"
+Home screen widgets,85,Game,"games, duolingo, streak"
+Home screen widgets,85,Sports scores,"afl, afl scores, footy scores, cricket score"
+Home screen widgets,85,Messages,"whatsapp, texts, messenger"
+Home screen widgets,85,Compass,
+Home screen widgets,85,Translate,google translate
+Home screen widgets,85,Radio,"podcast, podcasts, audible"
+Home screen widgets,85,Bluetooth devices,"buds, earbuds, galaxy wearable, watch"
+Home screen widgets,85,Data usage,data
+Home screen widgets,85,Wallet,"samsung wallet, barcode, flybuys"
+Home screen widgets,85,Themes,"wallpaper, kwgt"
+Home screen widgets,85,Gemini,"chatgpt, bixby, now brief"
+Home screen widgets,85,Period tracker,cycle tracking
+Home screen widgets,85,Smart stack,"widget stack, stack"
+Home screen widgets,85,TikTok,"instagram, facebook"
+Home screen widgets,85,Bus times,"transport, train times"
+Home screen widgets,85,Audio eraser,
+Home screen widgets,85,Cameras,"security camera, camera, ring"
+Home screen widgets,100,Countdown,"d day, day counter, days until, holiday countdown, count down"
+Android desserts,10,KitKat,kit kat
+Android desserts,10,Oreo,
+Android desserts,10,Lollipop,
+Android desserts,10,Pie,
+Android desserts,10,Marshmallow,
+Android desserts,15,Jelly Bean,"jellybean, jelly beans"
+Android desserts,15,Nougat,
+Android desserts,30,Gingerbread,ginger bread
+Android desserts,30,Ice Cream Sandwich,"icecream sandwich, ice cream"
+Android desserts,30,Honeycomb,honey comb
+Android desserts,60,Cupcake,cup cake
+Android desserts,60,Donut,doughnut
+Android desserts,60,Eclair,
+Android desserts,60,Froyo,"frozen yoghurt, frozen yogurt"
+Android desserts,85,Tiramisu,
+Android desserts,85,Red Velvet Cake,red velvet
+Android desserts,85,Snow Cone,snowcone
+Android desserts,85,Upside Down Cake,upside-down cake
+Android desserts,85,Vanilla Ice Cream,vanilla
+Android desserts,85,Baklava,
+Android desserts,85,Cinnamon Bun,cinnamon roll
+Android desserts,100,Quince Tart,"queen cake, quince"
+Before phones,10,TV,"tvs, television, black and white tv, televisions"
+Before phones,10,Noodles,"noodle, ramen, instant noodles"
+Before phones,10,Fish,"dried fish, seafood"
+Before phones,10,Fridge,"fridges, refrigerator, refrigerators"
+Before phones,10,Food,"groceries, grocery"
+Before phones,15,Washing machine,"washing machines, washer"
+Before phones,15,Insurance,life insurance
+Before phones,15,Ships,"ship, boats, shipbuilding, tankers"
+Before phones,30,Vegetables,"vegetable, veggies, veg"
+Before phones,30,Fruit,apples
+Before phones,30,Clothes,"clothing, suits, fashion"
+Before phones,30,Microwave,microwaves
+Before phones,30,Rice,grain
+Before phones,30,Radio,radios
+Before phones,30,Chips,"semiconductors, memory chips, ram, computer chips, memory, dram"
+Before phones,30,Computer,"computers, pc"
+Before phones,60,Wool,"wool fabric, woollen fabric, textiles, fabric, textile, cloth"
+Before phones,60,Flour,
+Before phones,60,Air conditioner,"air conditioners, aircon"
+Before phones,60,VCR,"vcrs, video recorder, vhs player"
+Before phones,60,Buildings,"construction, building"
+Before phones,60,Fan,"fans, electric fan"
+Before phones,60,Telephone,"home phone, landline, landlines, phones, telephones"
+Before phones,60,Paper,
+Before phones,60,Newspapers,newspaper
+Before phones,60,Trucks,"trucking, transport, delivery"
+Before phones,85,Hotel,"hotels, hotel rooms"
+Before phones,85,Fertiliser,fertilizer
+Before phones,85,Department store,"retail, shops"
+Before phones,85,Cassette player,"tape player, walkman, stereo, tape recorder, audio"
+Before phones,85,Calculator,calculators
+Before phones,85,Watch,"watches, clock"
+Before phones,85,Chemicals,"petrochemicals, plastic, oil"
+Before phones,85,Jet engines,"aircraft engines, planes, aerospace, plane engines, helicopters"
+Before phones,85,Fax machine,"fax, telephone switches"
+Before phones,85,Camera,cameras
+Before phones,85,Medicine,"hospital, hospital care, medical care"
+Before phones,85,Car phone,car phones
+Before phones,85,Beer,"alcohol, liquor, sake, brewery, wine"
+Before phones,85,Theme park,"theme park tickets, everland, farmland"
+Before phones,85,Monitor,"monitors, computer monitor"
+Before phones,85,CCTV,security cameras
+Before phones,85,Weapons,"tanks, howitzers"
+Before phones,85,Machinery,"heavy machinery, machines, sewing machines"
+Before phones,85,Copper wire,"steel, cables"
+Before phones,85,Heater,heaters
+Before phones,85,University,education
+Before phones,85,Printers,"printer, typewriter"
+Before phones,100,Sugar,"sugar refinery, sweets, sugar refining"
+Camera pro mode,10,ISO,"iso speed, sensitivity"
+Camera pro mode,10,Shutter speed,"shutter, speed, exposure time"
+Camera pro mode,10,Focus,"manual focus, autofocus, auto focus, mf, af"
+Camera pro mode,10,White balance,"wb, balance"
+Camera pro mode,15,Exposure,"ev, exposure value, exposure compensation, brightness"
+Camera pro mode,15,Aperture,"f stop, f number, fstop"
+Camera pro mode,30,RAW,"raw file, raw photo, dng, expert raw"
+Camera pro mode,30,Zoom,"lens, telephoto, ultra wide, wide"
+Camera pro mode,30,Contrast,
+Camera pro mode,30,Colour temperature,"color temperature, kelvin, temperature, warmth"
+Camera pro mode,30,Resolution,"megapixels, 50mp, 200mp, 12mp"
+Camera pro mode,30,Flash,
+Camera pro mode,60,Saturation,vibrance
+Camera pro mode,60,Tint,
+Camera pro mode,60,Highlights,
+Camera pro mode,60,Shadows,shadow
+Camera pro mode,60,Histogram,
+Camera pro mode,60,Grid lines,"grid, gridlines"
+Camera pro mode,60,Timer,self timer
+Camera pro mode,60,HDR,
+Camera pro mode,60,Noise,"grain, noise reduction"
+Camera pro mode,60,Depth of field,"bokeh, blur, background blur"
+Camera pro mode,60,Reset,"auto, reset settings"
+Camera pro mode,85,Focus peaking,peaking
+Camera pro mode,85,Long exposure,"light trails, bulb"
+Camera pro mode,85,Multiple exposures,"multi exposure, double exposure"
+Camera pro mode,85,Astrophoto,"astro, astrophotography, stars"
+Camera pro mode,85,ND filter,"nd, neutral density"
+Camera pro mode,85,Zebra,"zebra pattern, zebra stripes, zebras"
+Camera pro mode,85,LUT,"log, log video, luts"
+Camera pro mode,85,Frame rate,"fps, frames per second"
+Camera pro mode,85,Bitrate,bit rate
+Camera pro mode,85,Microphone direction,"mic direction, audio level, mic"
+Camera pro mode,85,Level,"horizon level, spirit level"
+Camera pro mode,85,Tone curve,"curve, tone"
+Camera pro mode,85,Sharpness,sharpen
+Camera pro mode,85,Virtual aperture,
+Camera pro mode,85,Focal length,"mm, millimetres"
+Camera pro mode,85,Bracketing,exposure bracketing
+Camera pro mode,85,Macro,close up
+Camera pro mode,85,Tracking,focus tracking
+Camera pro mode,100,Metering,"spot metering, centre weighted, matrix metering, meter, multi metering, centre weighted metering"
+Lock screen,10,Time,clock
+Lock screen,10,Date,day
+Lock screen,10,Notifications,"messages, texts, missed calls, message, missed call, text"
+Lock screen,10,Wallpaper,"photo, picture, background, family photo, photo of the kids"
+Lock screen,15,Battery,"battery percentage, battery level, charging, charge level"
+Lock screen,15,Camera,"camera shortcut, camera button"
+Lock screen,30,Weather,"temperature, forecast"
+Lock screen,30,Music,"music player, song, now playing, spotify, media controls"
+Lock screen,30,Fingerprint,"fingerprint icon, finger print, fingerprint reader"
+Lock screen,30,Emergency call,"emergency, emergency button"
+Lock screen,30,Signal,"signal bars, reception, bars, wifi, wi-fi"
+Lock screen,30,Padlock,"lock, lock icon"
+Lock screen,30,Keypad,"pin pad, pin, passcode, numbers, pattern, password"
+Lock screen,30,Phone shortcut,"phone app, call button, phone button, call"
+Lock screen,60,Now Bar,"now brief, live notifications"
+Lock screen,60,Widgets,widget
+Lock screen,60,Alarm,"next alarm, alarm icon"
+Lock screen,60,Torch,"flashlight, torch shortcut"
+Lock screen,60,Calendar,"events, next event, schedule"
+Lock screen,60,Carrier name,"telstra, optus, vodafone, network, network name, telco"
+Lock screen,60,Do not disturb,"dnd, silent, moon icon, sleep mode"
+Lock screen,60,Swipe to unlock,"swipe to open, unlock message, slide to unlock"
+Lock screen,60,Timer,stopwatch
+Lock screen,85,Steps,step count
+Lock screen,85,Sports score,"footy score, live score, scores, score"
+Lock screen,85,World clock,"dual clock, roaming clock"
+Lock screen,85,Aeroplane mode,"airplane mode, plane icon"
+Lock screen,85,Crack,"cracks, cracked glass, smudges, fingerprints"
+Lock screen,85,Bubbles,"animation, live wallpaper, video wallpaper"
+Lock screen,85,Medical info,medical information
+Lock screen,85,Charging time,"time until full, minutes to full, fast charging"
+Lock screen,85,Ads,"ad, advertising"
+Lock screen,85,Your face,"reflection, my reflection"
+Lock screen,85,SIM error,"no sim, no sim card, no service"
+Lock screen,85,Glance,dynamic lock screen
+Lock screen,85,Partner,"wife, husband, girlfriend, boyfriend, partner photo"
+Lock screen,85,Pet,"dog, cat, dog photo"
+Lock screen,85,Baby,"kids, child"
+Lock screen,85,Secure lock message,"locked by owner, lost phone message"
+Lock screen,85,Modes,"mode, routine"
+Lock screen,85,Stickers,"ai art, clock style"
+Lock screen,85,Update,"update reminder, software update"
+Lock screen,85,Boarding pass,"ticket, wallet"
+Lock screen,85,Google Maps,"directions, maps, uber"
+Lock screen,100,Contact information,"owner info, owner information, contact info, phone number, owners name, name, owner name, if found call"
+Google apps,10,Maps,
+Google apps,10,YouTube,you tube
+Google apps,10,Gmail,"email, mail"
+Google apps,10,Search,google search
+Google apps,10,Chrome,
+Google apps,10,Photos,
+Google apps,15,Drive,
+Google apps,15,Play Store,"play, google play store, app store"
+Google apps,15,Gemini,"bard, ai"
+Google apps,30,Translate,
+Google apps,30,Calendar,
+Google apps,30,Docs,doc
+Google apps,30,Wallet,pay
+Google apps,30,Meet,"duo, hangouts"
+Google apps,30,Earth,
+Google apps,30,Classroom,
+Google apps,30,Sheets,sheet
+Google apps,30,Home,
+Google apps,30,Lens,
+Google apps,30,YouTube Music,"yt music, music"
+Google apps,30,Keep,"keep notes, notes"
+Google apps,30,Messages,rcs
+Google apps,60,Slides,
+Google apps,60,News,
+Google apps,60,Assistant,"ok google, hey google"
+Google apps,60,Authenticator,
+Google apps,60,Forms,
+Google apps,60,Waze,
+Google apps,60,Files,
+Google apps,60,Fit,
+Google apps,60,Find Hub,find my device
+Google apps,60,Family Link,
+Google apps,60,YouTube Kids,
+Google apps,60,Street View,
+Google apps,60,Flights,travel
+Google apps,60,Chat,
+Google apps,60,Contacts,
+Google apps,60,Android Auto,
+Google apps,60,Play Games,"stadia, games"
+Google apps,60,Chromecast,"google tv, tv"
+Google apps,60,Calculator,
+Google apps,60,Clock,
+Google apps,60,Play Books,books
+Google apps,60,Phone,
+Google apps,60,Shopping,
+Google apps,60,Weather,
+Google apps,60,Gboard,keyboard
+Google apps,60,Finance,
+Google apps,85,Arts & Culture,arts and culture
+Google apps,85,Trends,
+Google apps,85,Fitbit,
+Google apps,85,Nest,
+Google apps,85,Podcasts,play music
+Google apps,85,NotebookLM,notebook lm
+Google apps,85,Voice,
+Google apps,85,Translate camera,interpreter
+Google apps,85,Blogger,blogspot
+Google apps,85,Analytics,
+Google apps,85,Ads,"adsense, adwords"
+Google apps,85,Google+,"plus, google plus"
+Google apps,85,Recorder,
+Google apps,85,Snapseed,
+Google apps,85,Workspace,
+Google apps,85,Opinion Rewards,rewards
+Google apps,85,Read Along,
+Google apps,85,Sites,
+Google apps,85,Jamboard,
+Google apps,85,Alerts,
+Google apps,85,Patents,
+Google apps,85,YouTube TV,
+Google apps,85,Cloud,
+Google apps,85,Pixel,pixel camera
+Google apps,85,Play Movies,movies
+Google apps,85,Sky Map,sky
+Google apps,85,Tasks,
+Google apps,85,Timer,
+Google apps,85,Android,
+Google apps,85,Hire,
+Google apps,85,Kaggle,
+Google apps,85,Colab,
+Google apps,85,Looker,
+Google apps,85,Inbox,
+Google apps,85,Allo,
+Google apps,85,Reader,
+Google apps,85,Wave,
+Google apps,85,Orkut,
+Google apps,85,Flights tracker,
+Google apps,85,Veo,flow
+Google apps,85,Lookout,
+Google apps,85,Santa Tracker,santa
+Google apps,85,Doodle,doodles
+Google apps,85,Wear OS,
+Google apps,85,Quick Share,nearby share
+Google apps,85,Socratic,
+Google apps,100,Scholar,
+TV box words,10,4K,"uhd, ultra hd, 4k uhd"
+TV box words,10,OLED,
+TV box words,10,QLED,
+TV box words,10,HDR,
+TV box words,10,Smart,smart tv
+TV box words,10,HD,high definition
+TV box words,15,8K,
+TV box words,15,Neo QLED,neo
+TV box words,15,120Hz,"100hz, 144hz, 60hz, 165hz, 50hz, 240hz, refresh rate"
+TV box words,30,LED,
+TV box words,30,Full HD,"1080p, fhd"
+TV box words,30,HDMI,
+TV box words,30,Dolby Atmos,"atmos, dolby"
+TV box words,30,HDR10+,hdr10 plus
+TV box words,30,Wi-Fi,"wifi, bluetooth"
+TV box words,30,Crystal UHD,crystal
+TV box words,30,Quantum dot,"quantum, quantum dots"
+TV box words,30,Mini LED,"mini-led, miniled"
+TV box words,30,AI,"vision ai, ai upscaling, ai tv"
+TV box words,30,Inches,"inch, 65, 55, 75, 65 inch, 75 inch, 55 inch"
+TV box words,60,Micro RGB,
+TV box words,60,The Frame,frame
+TV box words,60,MicroLED,micro led
+TV box words,60,LCD,
+TV box words,60,Ultra slim,"slim, thin, infinity, infinity screen"
+TV box words,60,USB,
+TV box words,60,Tizen,
+TV box words,60,Netflix,
+TV box words,60,Gaming,"gaming hub, game mode"
+TV box words,60,Energy stars,"energy rating, star rating, stars"
+TV box words,60,Glare free,"anti glare, anti reflection, glare-free, matte"
+TV box words,60,Dolby Vision,
+TV box words,60,eARC,arc
+TV box words,60,Dynamic,
+TV box words,60,Filmmaker Mode,film maker mode
+TV box words,60,Curved,
+TV box words,60,3D,
+TV box words,60,Pantone,"pantone validated, colour, a billion colours"
+TV box words,60,Q-Symphony,q symphony
+TV box words,85,VRR,variable refresh rate
+TV box words,85,ALLM,auto low latency mode
+TV box words,85,HDMI 2.1,
+TV box words,85,HLG,
+TV box words,85,Nits,"brightness, 4000 nits"
+TV box words,85,Dual LED,
+TV box words,85,Ethernet,lan
+TV box words,85,HGiG,
+TV box words,85,AirPlay,airplay 2
+TV box words,85,Object Tracking Sound,ots
+TV box words,85,G-Sync,"gsync, g sync, nvidia"
+TV box words,85,HbbTV,
+TV box words,85,Plasma,
+TV box words,85,Motion Xcelerator,"motion, motion rate"
+TV box words,85,Contrast,"mega contrast, infinite contrast"
+TV box words,85,Local dimming,"full array, direct full array"
+TV box words,85,Knox,
+TV box words,85,Fragile,"this way up, handle with care, two people, two person lift, heavy"
+TV box words,85,SmartThings,
+TV box words,85,Matter,
+TV box words,85,VESA,
+TV box words,85,Alexa,"bixby, google assistant"
+TV box words,85,720p,hd ready
+TV box words,85,DVB-T2,"digital tuner, freeview, dvb"
+TV box words,85,QD-OLED,qd oled
+TV box words,85,Upscaling,
+TV box words,85,Samsung,
+TV box words,85,Processor,"nq4, nq8, quantum processor"
+TV box words,85,Art Store,
+TV box words,85,Serial number,"barcode, model number"
+TV box words,100,FreeSync,"free sync, freesync premium, amd freesync, freesync premium pro"
+Galaxy materials,10,Glass,"gorilla glass, corning, gorilla armor, victus"
+Galaxy materials,10,Aluminium,"aluminum, armour aluminium, armor aluminum"
+Galaxy materials,10,Plastic,"polycarbonate, plastics"
+Galaxy materials,10,Metal,metals
+Galaxy materials,15,Titanium,
+Galaxy materials,15,Leather,"vegan leather, faux leather, eco leather, fake leather"
+Galaxy materials,30,Stainless steel,"steel, stainless"
+Galaxy materials,30,Lithium,"lithium ion, battery"
+Galaxy materials,30,Silicone,"rubber, silicon rubber"
+Galaxy materials,30,Gold,"gold plated, gold plating"
+Galaxy materials,60,Copper,"wire, wiring, copper wire"
+Galaxy materials,60,Silicon,"computer chips, chips"
+Galaxy materials,60,Glue,"adhesive, tape, sticky tape"
+Galaxy materials,60,Cobalt,
+Galaxy materials,60,Glasstic,
+Galaxy materials,60,Sapphire,"sapphire crystal, sapphire glass"
+Galaxy materials,60,Magnets,magnet
+Galaxy materials,60,Recycled plastic,"fishing nets, recycled fishing nets, recycled materials, ocean plastic"
+Galaxy materials,85,Carbon fibre,"carbon fiber, cfrp, carbon"
+Galaxy materials,85,Ultra thin glass,utg
+Galaxy materials,85,Silver,
+Galaxy materials,85,Tin,solder
+Galaxy materials,85,Nickel,
+Galaxy materials,85,Graphite,graphene
+Galaxy materials,85,Magnesium,
+Galaxy materials,85,Zinc,zinc alloy
+Galaxy materials,85,Tungsten,
+Galaxy materials,85,Rare earth metals,"rare earths, neodymium, rare earth"
+Galaxy materials,85,Fibreglass,"fiberglass, glass fibre"
+Galaxy materials,85,Foam,
+Galaxy materials,85,OLED,"organic material, amoled"
+Galaxy materials,85,Paint,"ink, coating, dye"
+Galaxy materials,85,Tantalum,
+Galaxy materials,85,Iron,
+Galaxy materials,85,Indium,indium tin oxide
+Galaxy materials,85,Fabric,"nylon, cloth"
+Galaxy materials,85,Sand,
+Galaxy materials,85,Diamond,"diamonds, crystals, swarovski"
+Galaxy materials,85,Paper,cardboard
+Galaxy materials,85,Wood,
+Galaxy materials,100,Ceramic,"ceramics, ceramic back"
+Photo edits,10,Crop,"trim, cut"
+Photo edits,10,Filter,"filters, effects"
+Photo edits,10,Brightness,"brighten, lighten, light"
+Photo edits,10,Rotate,"turn, turn it"
+Photo edits,15,Remove people,"object eraser, erase, remove object, eraser, remove someone, remove background people, object removal"
+Photo edits,15,Black and white,"grayscale, greyscale, b and w, mono"
+Photo edits,30,Contrast,
+Photo edits,30,Draw,"drawing, pen, doodle, write on it, scribble"
+Photo edits,30,Text,"words, add text, caption"
+Photo edits,30,Saturation,"vibrance, colour, color, colours"
+Photo edits,30,Blur,"background blur, blur background, portrait effect"
+Photo edits,30,Stickers,"sticker, emoji, emojis"
+Photo edits,30,Generative edit,"ai edit, ai, galaxy ai, photo assist, generative fill"
+Photo edits,60,Flip,"mirror, reverse"
+Photo edits,60,Remaster,"enhance, auto enhance, fix, auto, improve"
+Photo edits,60,Sharpen,"sharpness, clarity, definition"
+Photo edits,60,Exposure,ev
+Photo edits,60,Shadows,"shadow, highlights"
+Photo edits,60,Resize,"change size, make it smaller, compress"
+Photo edits,60,Smooth skin,"face effects, smooth, skin tone, skin smoothing, beauty"
+Photo edits,60,Red eye,"red eye fix, red eye removal"
+Photo edits,60,Frame,"border, frames"
+Photo edits,60,Temperature,"warmth, warm, tint, cool"
+Photo edits,60,Remove background,"cut out, clip, background, change background"
+Photo edits,60,Remove shadow,shadow eraser
+Photo edits,60,Remove reflection,reflection eraser
+Photo edits,85,Collage,"combine, merge photos"
+Photo edits,85,Spot fix,"remove pimple, pimple, blemish remover, blemish"
+Photo edits,85,Whiten teeth,"teeth, white teeth"
+Photo edits,85,Slim face,"jaw, face shape, make me thinner, bigger eyes, eye size"
+Photo edits,85,Colour mix,"colour balance, spot colour, colour pop"
+Photo edits,85,Mosaic,"blur face, pixelate, pixelate face, hide face"
+Photo edits,85,Vignette,
+Photo edits,85,Film grain,"grain, noise"
+Photo edits,85,Move object,"move, move someone"
+Photo edits,85,Lasso,"shape crop, circle crop"
+Photo edits,85,Animate,"make it move, photo to video, gif"
+Photo edits,85,Revert,"undo, go back"
+Photo edits,85,Add someone,"add a person, add a hat"
+Photo edits,85,Sketch,"turn into cartoon, cartoon, portrait studio, watercolour, painting"
+Photo edits,85,Aspect ratio,"ratio, square"
+Photo edits,85,Signature,"watermark, date stamp"
+Photo edits,85,Upscale,upscale image
+Photo edits,85,Copy text,extract text
+Photo edits,85,Lighting,"relight, portrait lighting"
+Photo edits,85,Metadata,"date, change date, location"
+Photo edits,85,Paint bucket,highlighter
+Photo edits,85,Fill the sky,"change the sky, sky"
+Photo edits,100,Straighten,"straighten horizon, level, tilt, perspective, skew, angle, horizontal perspective"
+Microsoft things,10,Word,
+Microsoft things,10,Excel,
+Microsoft things,10,Windows,"windows 11, windows 10"
+Microsoft things,10,Xbox,
+Microsoft things,10,Outlook,"hotmail, email"
+Microsoft things,10,PowerPoint,power point
+Microsoft things,10,Teams,
+Microsoft things,15,OneDrive,one drive
+Microsoft things,15,Office,"microsoft 365, office 365, 365"
+Microsoft things,15,Copilot,"co pilot, ai"
+Microsoft things,30,Edge,
+Microsoft things,30,OneNote,one note
+Microsoft things,30,Minecraft,
+Microsoft things,30,LinkedIn,linked in
+Microsoft things,30,Skype,
+Microsoft things,30,Bing,
+Microsoft things,30,Surface,"surface pro, surface laptop"
+Microsoft things,30,Internet Explorer,"explorer, ie"
+Microsoft things,30,Paint,ms paint
+Microsoft things,30,Solitaire,spider solitaire
+Microsoft things,60,Access,
+Microsoft things,60,Publisher,
+Microsoft things,60,SharePoint,share point
+Microsoft things,60,Phone Link,"link to windows, your phone"
+Microsoft things,60,Game Pass,"xbox game pass, gamepass"
+Microsoft things,60,Notepad,note pad
+Microsoft things,60,Azure,
+Microsoft things,60,Authenticator,
+Microsoft things,60,Halo,
+Microsoft things,60,Windows Phone,lumia
+Microsoft things,60,MSN,"msn messenger, messenger"
+Microsoft things,60,Minesweeper,mine sweeper
+Microsoft things,60,Defender,windows defender
+Microsoft things,60,Flight Simulator,flight sim
+Microsoft things,60,Calculator,
+Microsoft things,60,Loop,whiteboard
+Microsoft things,60,To Do,"todo, to do list"
+Microsoft things,60,Forms,
+Microsoft things,60,Swiftkey,swift key
+Microsoft things,60,GitHub,git hub
+Microsoft things,60,Encarta,
+Microsoft things,60,Zune,
+Microsoft things,60,Windows XP,"xp, windows 95, windows 7, windows 98, windows vista, vista"
+Microsoft things,60,Kinect,"xbox 360, xbox one"
+Microsoft things,85,Visio,
+Microsoft things,85,Project,
+Microsoft things,85,Movie Maker,windows movie maker
+Microsoft things,85,Media Player,windows media player
+Microsoft things,85,Cortana,
+Microsoft things,85,Hololens,holo lens
+Microsoft things,85,Power BI,"powerbi, power automate"
+Microsoft things,85,Planner,
+Microsoft things,85,WordPad,word pad
+Microsoft things,85,Visual Studio,"vs code, visual studio code"
+Microsoft things,85,MS-DOS,"dos, ms dos"
+Microsoft things,85,Age of Empires,
+Microsoft things,85,Call of Duty,"activision, candy crush"
+Microsoft things,85,Forza,"forza horizon, gears of war"
+Microsoft things,85,Bob,microsoft bob
+Microsoft things,85,Works,
+Microsoft things,85,FrontPage,front page
+Microsoft things,85,Clipchamp,
+Microsoft things,85,Sway,
+Microsoft things,85,Snipping Tool,snip
+Microsoft things,85,Lens,
+Microsoft things,85,Band,
+Microsoft things,85,Kin,
+Microsoft things,85,Pinball,"space cadet, 3d pinball"
+Microsoft things,85,Start,"news, weather"
+Microsoft things,85,Store,microsoft store
+Microsoft things,85,Hyper-V,
+Microsoft things,85,Exchange,
+Microsoft things,85,Dynamics,
+Microsoft things,85,SQL Server,sql
+Microsoft things,85,Intellimouse,"mouse, keyboard"
+Microsoft things,85,Photos,
+Microsoft things,85,Groove,groove music
+Microsoft things,85,Yammer,viva
+Microsoft things,85,Bookings,
+Microsoft things,85,Designer,
+Microsoft things,85,Family Safety,
+Microsoft things,85,Rewards,
+Microsoft things,85,Courier,
+Microsoft things,85,Tay,
+Microsoft things,100,Clippy,"clippit, paperclip, paper clip, the paperclip"
+Home theatre,10,Popcorn,
+Home theatre,10,TV,"big tv, big screen, television, screen"
+Home theatre,10,Couch,"sofa, lounge, recliner"
+Home theatre,10,Remote,remote control
+Home theatre,10,Netflix,"streaming, movie, a movie, streaming service, stan, disney plus"
+Home theatre,10,Soundbar,"sound bar, speakers, speaker, surround sound"
+Home theatre,15,Drinks,"drink, soft drink, coke, wine, beer"
+Home theatre,15,Blanket,"blankets, throw, doona"
+Home theatre,15,Lollies,"candy, chocolate, snacks, maltesers, choc tops, m and ms, sweets"
+Home theatre,30,Projector,freestyle
+Home theatre,30,Pillows,"cushions, cushion, pillow"
+Home theatre,30,Pizza,"takeaway, food, dinner"
+Home theatre,30,Wi-Fi,"internet, wifi"
+Home theatre,30,Dark room,"lights off, darkness, dim lights, dark"
+Home theatre,30,Chips,"doritos, nachos"
+Home theatre,30,Curtains,"blinds, blackout curtains"
+Home theatre,30,Friends,"family, company, date, partner, kids"
+Home theatre,60,Ice cream,"icecream, choc top"
+Home theatre,60,Rear speakers,"satellite speakers, wireless speakers"
+Home theatre,60,HDMI cable,"hdmi, cables"
+Home theatre,60,Blu-ray player,"dvd player, dvd, blu ray, dvds"
+Home theatre,60,Lamp,"mood lighting, led lights, lights, fairy lights"
+Home theatre,60,Phone on silent,"silent phone, phones off, phone off, no phones"
+Home theatre,60,Subtitles,
+Home theatre,60,Pyjamas,"pajamas, trackies, onesie"
+Home theatre,60,Wall mount,"bracket, tv stand, tv unit"
+Home theatre,60,Projector screen,"white wall, wall"
+Home theatre,60,Quiet,"silence, no kids, babysitter"
+Home theatre,60,Popcorn machine,popcorn maker
+Home theatre,60,Foot rest,"footrest, ottoman"
+Home theatre,60,Bean bag,beanbag
+Home theatre,60,Coffee table,"table, side table"
+Home theatre,60,Pet,"dog, cat"
+Home theatre,60,Batteries,remote batteries
+Home theatre,60,Rug,carpet
+Home theatre,85,Amplifier,"receiver, av receiver, amp"
+Home theatre,85,Centre speaker,center speaker
+Home theatre,85,3D glasses,
+Home theatre,85,Tissues,
+Home theatre,85,Headphones,"buds, earbuds"
+Home theatre,85,Cup holder,
+Home theatre,85,Sound panels,"soundproofing, acoustic panels"
+Home theatre,85,Toilet break,"pause button, bathroom break"
+Home theatre,85,Slippers,"ugg boots, socks"
+Home theatre,85,Napkins,wet wipes
+Home theatre,85,Heater,"air con, air conditioner"
+Home theatre,85,Extension cord,"power board, powerboard"
+Home theatre,85,Agreement on a movie,"agreement, someone who can choose, decision"
+Home theatre,85,Tickets,fake tickets
+Home theatre,85,Bowl,popcorn bowl
+Home theatre,85,Glasses,
+Home theatre,85,Salt,"butter, popcorn salt"
+Home theatre,85,Star ceiling,starry ceiling
+Home theatre,85,Straw,"cup, cups"
+Home theatre,85,VCR,vhs
+Home theatre,85,Power,electricity
+Home theatre,85,Chromecast,"apple tv, fire stick"
+Home theatre,85,Choc milk,"milkshake, tea, coffee, hot chocolate"
+Home theatre,85,Fire,fireplace
+Home theatre,85,Subscription,"password, someone elses netflix password"
+Home theatre,100,Subwoofer,"sub, sub woofer, woofer, bass"
+Flip cover screen,10,Check the time,"time, clock"
+Flip cover screen,10,Read messages,"messages, texts, notifications, read texts, reply to messages, reply"
+Flip cover screen,10,Take a selfie,"selfie, selfies, take a photo, camera, take photos, photo"
+Flip cover screen,10,Answer calls,"calls, phone calls, answer a call, make a call, answer phone"
+Flip cover screen,15,Play music,"music, spotify, change song, music controls, pause music"
+Flip cover screen,15,Pay,"samsung wallet, tap to pay, wallet, google pay, samsung pay"
+Flip cover screen,30,Weather,"check weather, forecast"
+Flip cover screen,30,Set a timer,"timer, stopwatch"
+Flip cover screen,30,Alarm,"set an alarm, alarms, turn off alarm"
+Flip cover screen,30,Calendar,"schedule, events"
+Flip cover screen,30,Battery,"battery level, battery percentage"
+Flip cover screen,30,Date,
+Flip cover screen,60,Charge it,"charge, wireless charging"
+Flip cover screen,60,Watch videos,"youtube, netflix, tiktok, watch youtube, watch a video"
+Flip cover screen,60,Maps,"google maps, directions, navigation"
+Flip cover screen,60,Quick settings,"wifi, bluetooth, torch, flashlight, brightness, turn on torch"
+Flip cover screen,60,Record a video,"video, film, filming, vlog, camcorder"
+Flip cover screen,60,Steps,"samsung health, check steps, health"
+Flip cover screen,60,Contacts,"favourite contacts, speed dial"
+Flip cover screen,60,Type,"type a message, keyboard, quick reply"
+Flip cover screen,60,Voice recorder,"record voice, voice memo, voice recording"
+Flip cover screen,60,Gemini,"bixby, google assistant, ask gemini, talk to gemini"
+Flip cover screen,85,Change the wallpaper,"wallpaper, look at wallpaper, show a photo"
+Flip cover screen,85,Play games,"games, game"
+Flip cover screen,85,SmartThings,"smart things, turn on lights"
+Flip cover screen,85,Unlock it,"unlock, fingerprint"
+Flip cover screen,85,Now Brief,"now bar, brief"
+Flip cover screen,85,Stocks,"stock market, share market"
+Flip cover screen,85,Boarding pass,"ticket, qr code, show a ticket"
+Flip cover screen,85,Translate,"interpreter, live translate"
+Flip cover screen,85,Good Lock,"multistar, open any app, run apps, apps"
+Flip cover screen,85,Scan QR,scan a qr code
+Flip cover screen,85,Find it,"ring, find my phone"
+Flip cover screen,85,Admire it,"look cool, show off, look at it"
+Flip cover screen,85,Drop it,"scratch it, crack it"
+Flip cover screen,85,Calculator,
+Flip cover screen,85,Email,"gmail, emails"
+Flip cover screen,85,Reminders,"notes, to do list"
+Flip cover screen,85,Mirror,"check your hair, check makeup, fix your hair"
+Flip cover screen,85,Volume,"change volume, turn it off, power off"
+Flip cover screen,85,Put it in a tiny pocket,"pocket, put it in your pocket"
+Flip cover screen,100,Hands-free photo,"flexcam, flex mode, stand it up, use it as a tripod, tripod, group photo, palm gesture"
+Not waterproof,10,Beach,"sea, ocean, salt, saltwater, sea water"
+Not waterproof,10,Pool,"swimming, chlorine, swimming pool"
+Not waterproof,10,Bath,"bathtub, bubble bath, shower, hot shower"
+Not waterproof,10,Coffee,"hot coffee, latte, cappuccino"
+Not waterproof,15,Beer,"alcohol, wine, vodka"
+Not waterproof,15,Soft drink,"coke, cola, lemonade, fizzy drink, pepsi, soda"
+Not waterproof,30,Soap,"soapy, dish soap, detergent, dishwashing liquid"
+Not waterproof,30,Tea,"cup of tea, hot chocolate"
+Not waterproof,30,Juice,"orange juice, apple juice"
+Not waterproof,30,Toilet,"loo, dunny"
+Not waterproof,30,Milk,milkshake
+Not waterproof,30,Hot tub,"spa, jacuzzi, hot spring"
+Not waterproof,30,Sauna,"steam, steam room"
+Not waterproof,60,Soup,"noodles, ramen, pho"
+Not waterproof,60,Boiling water,"hot, boiling, kettle"
+Not waterproof,60,Bleach,"cleaning products, chemicals, cleaner, cleaning spray"
+Not waterproof,60,Sunscreen,"lotion, moisturiser, sun cream"
+Not waterproof,60,Mud,"dirt, puddle, dirty"
+Not waterproof,60,Sauce,"tomato sauce, gravy, soy sauce"
+Not waterproof,60,Sink,"dishes, dishwater"
+Not waterproof,60,Hand sanitiser,"hand sanitizer, sanitiser, rubbing alcohol, isopropyl"
+Not waterproof,60,Dishwasher,
+Not waterproof,60,Petrol,"fuel, oil, diesel"
+Not waterproof,60,Sand,
+Not waterproof,60,Perfume,"aftershave, deodorant, hairspray, hair spray"
+Not waterproof,85,Shampoo,"conditioner, body wash"
+Not waterproof,85,Paint,
+Not waterproof,85,Acid,"vinegar, lemon juice"
+Not waterproof,85,Vomit,"sick, spew"
+Not waterproof,85,Urine,"wee, pee"
+Not waterproof,85,Sweat,sweaty
+Not waterproof,85,Curry,"butter chicken, dal"
+Not waterproof,85,Cooking oil,"deep fryer, fryer"
+Not waterproof,85,Honey,"syrup, jam, maple syrup"
+Not waterproof,85,Fish tank,aquarium
+Not waterproof,85,Ice cream,"icecream, yoghurt, yogurt"
+Not waterproof,85,Blood,
+Not waterproof,85,Glue,super glue
+Not waterproof,85,Cement,concrete
+Not waterproof,85,Nail polish remover,"acetone, nail polish"
+Not waterproof,85,Energy drink,"red bull, monster, v"
+Not waterproof,85,River,"lake, dam, creek"
+Not waterproof,85,Deep water,"deep, diving"
+Not waterproof,85,Pressure washer,"high pressure, hose"
+Not waterproof,85,Baby food,"porridge, cereal"
+Not waterproof,85,Eggs,"raw egg, cake mix"
+Not waterproof,85,Rice,bag of rice
+Not waterproof,85,Lava,"volcano, fire"
+Not waterproof,85,Snow,"ice, freezer"
+Not waterproof,85,Slime,
+Not waterproof,85,Drool,"saliva, spit, dog slobber"
+Not waterproof,85,Window cleaner,windex
+Not waterproof,85,Fondue,chocolate
+Not waterproof,100,Washing machine,"laundry, the wash, washer, laundry powder, washing"
+Samsung Keyboard,10,Letters,"letter, a, qwerty, abc, alphabet"
+Samsung Keyboard,10,Emoji,"emojis, smiley, smiley face"
+Samsung Keyboard,10,Numbers,"number, number row"
+Samsung Keyboard,10,Backspace,delete
+Samsung Keyboard,10,Enter,return
+Samsung Keyboard,10,Caps lock,"shift, caps, capitals, capital letters"
+Samsung Keyboard,15,Predictive text,"suggestions, word suggestions, autocomplete, prediction"
+Samsung Keyboard,15,Autocorrect,"auto correct, spell check, corrections"
+Samsung Keyboard,15,Microphone,"voice typing, mic, voice, voice to text, dictation, voice input"
+Samsung Keyboard,30,GIFs,gif
+Samsung Keyboard,30,Full stop,"period, dot"
+Samsung Keyboard,30,Stickers,sticker
+Samsung Keyboard,30,Symbols,"symbol, !#1, special characters, punctuation, question mark, comma, exclamation mark"
+Samsung Keyboard,30,Settings,"cog, gear, settings cog"
+Samsung Keyboard,30,Swipe typing,"swipe to type, swipe, glide typing, gestures"
+Samsung Keyboard,30,Languages,"language, change language"
+Samsung Keyboard,30,Clipboard,"paste, copy, copy and paste"
+Samsung Keyboard,30,Translate,"translation, samsung translate"
+Samsung Keyboard,60,Writing assist,"ai, galaxy ai, writing style, composer, spelling and grammar, grammar, grammarly"
+Samsung Keyboard,60,One handed,"one handed keyboard, one hand"
+Samsung Keyboard,60,Themes,"theme, colour, colours, dark mode, high contrast, background"
+Samsung Keyboard,60,Bitmoji,"ar emoji, avatar"
+Samsung Keyboard,60,Floating keyboard,"floating, float"
+Samsung Keyboard,60,Split keyboard,split
+Samsung Keyboard,60,Keyboard size,"size, resize, size and transparency, transparency"
+Samsung Keyboard,60,Text shortcuts,"shortcuts, shortcut"
+Samsung Keyboard,60,Search,find
+Samsung Keyboard,60,Handwriting,"s pen, write"
+Samsung Keyboard,60,Vibration,"haptics, vibrate, haptic feedback"
+Samsung Keyboard,60,Sound,"clicks, click, key sound, typing sound"
+Samsung Keyboard,60,Emoji pairs,"emoji combo, combined emoji, emoji kitchen"
+Samsung Keyboard,85,Text editing,"edit text, arrows, cursor, arrow keys, cursor control"
+Samsung Keyboard,85,Expand arrow,"three dots, more, toolbar, expand"
+Samsung Keyboard,85,Keys-Cafe,keys cafe
+Samsung Keyboard,85,Spotify,
+Samsung Keyboard,85,Extract text,scan text
+Samsung Keyboard,85,Accents,"accent, long press, accented letters, dollar sign"
+Samsung Keyboard,85,Undo,redo
+Samsung Keyboard,85,Samsung Pass,"passwords, autofill"
+Samsung Keyboard,85,Kaomoji,"emoticons, text faces"
+Samsung Keyboard,85,Hide,"down arrow, close, hide keyboard"
+Samsung Keyboard,85,Numpad,"3x4 keyboard, 3x4, t9"
+Samsung Keyboard,85,Tenor,giphy
+Samsung Keyboard,85,Swear words,"swearing, swears, typos, typo"
+Samsung Keyboard,85,Crumbs,"dirt, fingerprints"
+Samsung Keyboard,85,Calculator,
+Samsung Keyboard,85,Incognito,"reset, reset predictions"
+Samsung Keyboard,85,URL key,".com, .com key"
+Samsung Keyboard,85,Sketch to image,"drawing assist, sketch"
+Samsung Keyboard,100,Space bar,"spacebar, space"
+Vacuum bits,10,Brush,"floor brush, roller, brush head, roller brush, floor"
+Vacuum bits,10,Battery,batteries
+Vacuum bits,10,Handle,grip
+Vacuum bits,10,Filter,"hepa filter, filters, hepa"
+Vacuum bits,10,Trigger,"power button, button, on button, switch"
+Vacuum bits,15,Crevice tool,"crevice, crevice nozzle, corner, skinny"
+Vacuum bits,15,Charger,"charging dock, dock, charging stand, stand, charging cable, clean station"
+Vacuum bits,15,Mop,"mop head, wet mop, wet brush, spray spinning sweeper, spinning sweeper"
+Vacuum bits,30,Pipe,"stick, tube, wand, pole, telescopic pipe"
+Vacuum bits,30,Motor,engine
+Vacuum bits,30,Pet hair,"pet tool, pet brush, pet"
+Vacuum bits,30,Extension,"extension tool, flexible tool, flex tool, hose, flexible"
+Vacuum bits,30,Upholstery,"couch, sofa, furniture"
+Vacuum bits,30,Mattress,"bed, mattress brush"
+Vacuum bits,30,Wheels,wheel
+Vacuum bits,30,Light,"led light, laser, headlight, lights"
+Vacuum bits,60,Dusting brush,"soft brush, dust brush, combination tool, combi tool, combination"
+Vacuum bits,60,Screen,"display, lcd, led display"
+Vacuum bits,60,Wall mount,"wall bracket, bracket"
+Vacuum bits,60,Nozzle,mouth
+Vacuum bits,60,Hard floor,"fluffy, slim ledvac, soft action, soft roller, slim soft"
+Vacuum bits,60,Carpet,"turbo brush, turbo action, turbo action brush, carpet brush"
+Vacuum bits,60,Mode buttons,"max, boost, speed, power level, max button"
+Vacuum bits,60,Mop pads,"pads, cleaning pads, microfibre pads"
+Vacuum bits,60,Stairs,"mini brush, mini motorised"
+Vacuum bits,60,Bag,dust bag
+Vacuum bits,60,Cyclone,"jet cyclone, cyclones"
+Vacuum bits,60,Bristles,
+Vacuum bits,85,Spare battery,second battery
+Vacuum bits,85,Cord,"power cord, plug"
+Vacuum bits,85,Release button,"latch, release"
+Vacuum bits,85,Hinge,"joint, swivel"
+Vacuum bits,85,Water tank,tank
+Vacuum bits,85,Belt,drive belt
+Vacuum bits,85,Seal,"gasket, rubber seal"
+Vacuum bits,85,Hair tangle,"hair, tangled hair"
+Vacuum bits,85,Accessory holder,"tool holder, cradle"
+Vacuum bits,85,Speaker,beep
+Vacuum bits,85,Logo,samsung logo
+Vacuum bits,85,Dust sensor,"sensor, pressure sensor"
+Vacuum bits,85,Screws,screw
+Vacuum bits,85,Serial number,"label, sticker"
+Vacuum bits,85,Manual,instructions
+Vacuum bits,85,Car,car kit
+Vacuum bits,85,Curtain,blind
+Vacuum bits,85,Ceiling,"high reach, cobweb"
+Vacuum bits,85,Blower,
+Vacuum bits,85,Fan,impeller
+Vacuum bits,85,Circuit board,chip
+Vacuum bits,85,Lost sock,"lego, coin, sock"
+Vacuum bits,85,Air vent,"exhaust, vent"
+Vacuum bits,100,Dustbin,"bin, dust bin, dust container, dust canister, canister, dirt cup, container, dust cup"
+File types,10,Photo,"jpg, jpeg, picture, image"
+File types,10,Video,"mp4, movie"
+File types,10,PDF,pdfs
+File types,10,Music,"mp3, song, audio, sound"
+File types,15,Word document,"doc, docx, word, document, word doc"
+File types,15,Spreadsheet,"excel, xls, xlsx, sheet"
+File types,30,PNG,screenshot
+File types,30,PowerPoint,"ppt, pptx, slideshow, presentation, slides"
+File types,30,ZIP,"zipped, zip folder, compressed"
+File types,30,APK,"app, installer, app installer"
+File types,30,Text,"txt, plain text"
+File types,30,Ebook,"epub, book, e book, kindle"
+File types,60,HEIC,heif
+File types,60,RAW,dng
+File types,60,WAV,
+File types,60,HTML,"web page, webpage, website"
+File types,60,Contact,"vcf, contact card"
+File types,60,Email,eml
+File types,60,Voice recording,"m4a, voice memo, voice note"
+File types,60,CSV,
+File types,60,SVG,vector
+File types,60,Ringtone,ogg
+File types,60,Samsung Note,"sdocx, samsung notes, note, notes"
+File types,60,FLAC,
+File types,60,WebP,
+File types,60,MOV,quicktime
+File types,85,Calendar,"ics, calendar invite, event"
+File types,85,Subtitles,"srt, subtitle"
+File types,85,MKV,
+File types,85,AVI,
+File types,85,RAR,"7z, tar"
+File types,85,RTF,
+File types,85,JSON,"xml, code, javascript"
+File types,85,Font,"ttf, fonts"
+File types,85,BMP,"bitmap, tiff, tif"
+File types,85,GPX,"map, kml"
+File types,85,Theme,
+File types,85,AAC,
+File types,85,WMA,wmv
+File types,85,MIDI,
+File types,85,Memory card,sd card
+File types,85,STL,"3d model, 3d"
+File types,85,Hancom,"hwp, hangul"
+File types,85,Torrent,
+File types,85,Backup,whatsapp backup
+File types,85,Photoshop,"psd, illustrator"
+File types,85,CAD,dwg
+File types,85,AVIF,
+File types,85,3GP,
+File types,100,GIF,"gifs, animated gif, animation, sticker"
+Accessory brands,10,Samsung,galaxy
+Accessory brands,10,Spigen,
+Accessory brands,10,OtterBox,"otter box, otter"
+Accessory brands,10,Belkin,
+Accessory brands,10,Apple,
+Accessory brands,15,Anker,
+Accessory brands,15,UAG,"urban armor gear, urban armour gear"
+Accessory brands,30,Casetify,case tify
+Accessory brands,30,Cygnett,cygnet
+Accessory brands,30,3SIXT,"3 sixt, three sixty"
+Accessory brands,30,EFM,efm
+Accessory brands,30,ESR,
+Accessory brands,30,Ugreen,"u green, ugreen"
+Accessory brands,30,JBL,
+Accessory brands,30,Mophie,
+Accessory brands,60,Mous,mouse
+Accessory brands,60,Quad Lock,quadlock
+Accessory brands,60,Tech21,tech 21
+Accessory brands,60,Zagg,"invisibleshield, invisible shield"
+Accessory brands,60,LifeProof,life proof
+Accessory brands,60,Ringke,
+Accessory brands,60,Baseus,
+Accessory brands,60,PanzerGlass,"panzer glass, panzer"
+Accessory brands,60,Peak Design,
+Accessory brands,60,Kmart,"anko, target, big w"
+Accessory brands,60,Nomad,
+Accessory brands,60,dbrand,"d brand, skins"
+Accessory brands,60,Logitech,
+Accessory brands,60,Sony,
+Accessory brands,60,SanDisk,san disk
+Accessory brands,60,Whitefox,white fox
+Accessory brands,60,Case-Mate,"case mate, casemate"
+Accessory brands,60,Burga,
+Accessory brands,60,Pelican,
+Accessory brands,85,Comsol,
+Accessory brands,85,Incipio,
+Accessory brands,85,Caudabe,
+Accessory brands,85,Torras,
+Accessory brands,85,Bellroy,
+Accessory brands,85,Kate Spade,
+Accessory brands,85,Griffin,
+Accessory brands,85,Nillkin,
+Accessory brands,85,Supcase,"i blason, iblason"
+Accessory brands,85,Moment,
+Accessory brands,85,Pitaka,
+Accessory brands,85,Moshi,
+Accessory brands,85,Journey,
+Accessory brands,85,Lexar,
+Accessory brands,85,Kingston,
+Accessory brands,85,Scosche,
+Accessory brands,85,iOttie,"iottie, i ottie"
+Accessory brands,85,Laut,
+Accessory brands,85,Raptic,
+Accessory brands,85,Rode,rode mics
+Accessory brands,85,DJI,
+Accessory brands,85,Satechi,
+Accessory brands,85,Twelve South,12 south
+Accessory brands,85,Skinny Dip,skinnydip
+Accessory brands,85,Speck,
+Accessory brands,85,Verbatim,
+Accessory brands,85,Wave,wave case
+Accessory brands,85,Xiaomi,mi
+Accessory brands,85,Temu,"shein, aliexpress, ebay, amazon basics, amazon"
+Accessory brands,85,Louis Vuitton,"gucci, coach"
+Accessory brands,85,Harman Kardon,"harman, akg"
+Accessory brands,85,Beats,
+Accessory brands,85,Bose,
+Accessory brands,85,Soundcore,
+Accessory brands,85,Targus,
+Accessory brands,85,Philips,
+Accessory brands,85,Energizer,duracell
+Accessory brands,85,Romoss,
+Accessory brands,85,Joby,gorillapod
+Accessory brands,85,Gear4,gear 4
+Accessory brands,85,Element Case,element
+Accessory brands,85,Ghostek,
+Accessory brands,85,Araree,"slbs, designed for samsung"
+Accessory brands,100,PopSockets,"popsocket, pop sockets, pop socket, popgrip"
