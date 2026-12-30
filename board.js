@@ -7,7 +7,8 @@ const BOARD = (() => {
   const pts = e => e.t.reduce((n, t) => n + (t < 0 ? 0 : TIERS[t].pts), 0);
   const tidy = s => s.replace(/[^\p{L}\p{N} .'’-]/gu, '').replace(/\s+/g, ' ').replace(/^[^\p{L}\p{N}]+/u, '').slice(0, 16).trim();
   const call = (path, o = {}) => fetch(API + path, { ...o, headers: { apikey: KEY, 'Content-Type': 'application/json', ...o.headers }, signal: AbortSignal.timeout(9000) });
-  const rank = out => { out.forEach(e => e.pts = pts(e)); out.sort((a, b) => b.pts - a.pts || (a.at || 0) - (b.at || 0)); out.forEach((e, i) => e.rank = i && out[i - 1].pts === e.pts ? out[i - 1].rank : i + 1); return out; };
+  const dummy = name => /^test[-\d]*$/.test(key(name)); // "Test" and "Test 2" are us trying the game out, so they never show on a board
+  const rank = list => { const out = list.filter(e => !dummy(e.name)); out.forEach(e => e.pts = pts(e)); out.sort((a, b) => b.pts - a.pts || (a.at || 0) - (b.at || 0)); out.forEach((e, i) => e.rank = i && out[i - 1].pts === e.pts ? out[i - 1].rank : i + 1); return out; };
   function rows(n) {
     const own = mem.board[n] || {}, out = (shared[n] || old[n] || []).filter(good).map(e => ({ ...e, k: key(e.name), mine: !!own[key(e.name)] })), seen = new Set(out.map(e => e.k));
     for (const [k, e] of Object.entries(own)) if (!seen.has(k) && good(e)) out.push({ ...e, k, mine: true });
@@ -50,7 +51,7 @@ const BOARD = (() => {
   async function retry() {
     if (busy) return; busy = true;
     for (const [n, l] of Object.entries(mem.board)) for (const [k, e] of Object.entries(l)) if (!e.sent) {
-      const r = await send(n, e); if (r === 'later') continue;
+      const r = dummy(e.name) ? 'no' : await send(n, e); if (r === 'later') continue;
       if (r === 'taken') { delete l[k]; if (mem.me[n] === e.name) delete mem.me[n]; } else e.sent = r; save();
     }
     busy = false;
@@ -64,7 +65,7 @@ const BOARD = (() => {
     loaded: x => x === 'all' ? !!top : !!(shared[x] || old[x]),
     taken: (n, name) => rows(n).some(e => e.k === key(name)), ok: name => !!key(name),
     async add(n, name, log) {
-      const e = { name, t: log.map(x => x.t), at: Date.now() }, r = await send(n, e); if (r === 'taken') return r;
+      const e = { name, t: log.map(x => x.t), at: Date.now() }, r = dummy(name) ? 'no' : await send(n, e); if (r === 'taken') return r;
       if (r !== 'later') e.sent = r; (mem.board[n] ??= {})[key(name)] = e; save(); if (r === 'ok') read();
     },
     note: () => state === 'slow' ? 'Can’t reach the shared board right now. Your score is safe here and will be sent when it answers.' : '',
