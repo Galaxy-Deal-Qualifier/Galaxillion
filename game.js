@@ -62,11 +62,11 @@ function answer(text) {
   if (pend && pend.text === text) return settle(pend.a);
   const r = find(P(S.ids[S.log.length]), text), box = $('msg'); pend = null;
   if (!r) { box.className = 'no'; box.textContent = `“${text.slice(0, 32)}”: no signal. Try again`; $('say').select(); const f = $('dock'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); scene.no(); return tone('square', [150, 0, .14]); }
-  if (r.sure) return settle(r.a);
+  if (r.sure) return settle(r.a, r.fixed ? text : '');
   pend = { text, a: r.a }; box.className = ''; box.innerHTML = `<span>“${esc(text.slice(0, 32))}” → “${esc(r.a.name)}”</span><small>Submit again to confirm, or edit it</small>`; tone('square', [520, 0, .08]);
 }
-function settle(a) {
-  const id = S.ids[S.log.length], t = a ? a.tier : -1; pend = null;
+function settle(a, typo = '') {
+  const id = S.ids[S.log.length], t = a ? a.tier : -1; pend = null; S.typo = typo; // what was typed, when a typo was fixed
   S.log.push({ id, a: a ? a.name : null, t }); if (S.mode === 'daily') mem.live = { n: S.n, ids: S.ids, log: S.log }; save();
   S.phase = 'sink'; draw(); const to = score(S.log) * 10;
   const land = () => { if (S.phase !== 'sink') return; S.phase = 'show'; settled = performance.now(); draw(); if (t >= 0) { count(app.querySelector('.gauge:last-child b'), score(S.log) - TIERS[t].pts, score(S.log)); count($('won'), 0, TIERS[t].pts); }
@@ -116,7 +116,7 @@ ${all.length ? `<ul id="past">${all.map(k => { const d = mem.days[k], b = mem.pa
   sink: () => { const x = S.log.at(-1); return `<div id="dive">${hud()}<div id="mid" class="ask">${x.a ? ask1(S.log.length, P(x.id), ' id="left"') : ''}</div>${x.a ? `<div class="chip" id="chip" style="color:${TIERS[x.t].col}">“${esc(x.a)}” ▼</div>` : ''}</div>`; },
   show() {
     const x = S.log.at(-1), T = TIERS[x.t], a = T && build(P(x.id)).list.find(z => z.name === x.a);
-    return `<div id="dive">${hud()}<div id="mid" class="show t${x.t}">${T ? `${spr(x.t)}<p class="tier" style="color:${T.col}" aria-label="${T.name}">${pop(T.name.toUpperCase())}</p><p class="ans">“${esc(x.a)}”</p><p class="pts"><span style="color:${T.col}">+<span id="won">${T.pts}</span> PTS</span> · sink ${m(T.pts * 10)}</p><p class="say">${esc(a?.fact || T.says)}</p>` : `<p class="tier" style="color:#b8cbed">NOTHING LANDED</p><p class="pts">+0 PTS</p><p class="say">The clock beat you to it.</p>`}</div><div id="dock" class="next"><button class="big" id="next">${S.log.length < LEN ? 'DESCEND ▼' : 'BACK TO BASE ▲'}</button></div></div>`;
+    return `<div id="dive">${hud()}<div id="mid" class="show t${x.t}">${T ? `${spr(x.t)}<p class="tier" style="color:${T.col}" aria-label="${T.name}">${pop(T.name.toUpperCase())}</p><p class="ans">“${esc(x.a)}”</p>${S.typo ? `<p class="fine">fixed from “${esc(S.typo.slice(0, 32))}”</p>` : ''}<p class="pts"><span style="color:${T.col}">+<span id="won">${T.pts}</span> PTS</span> · sink ${m(T.pts * 10)}</p><p class="say">${esc(a?.fact || T.says)}</p>` : `<p class="tier" style="color:#b8cbed">NOTHING LANDED</p><p class="pts">+0 PTS</p><p class="say">The clock beat you to it.</p>`}</div><div id="dock" class="next"><button class="big" id="next">${S.log.length < LEN ? 'DESCEND ▼' : 'BACK TO BASE ▲'}</button></div></div>`;
   },
   end() {
     const s = score(S.log), B = [[150, 0, 'Plankton. Plenty of space left out there.'], [250, 2, 'Schooler. Flying with the fleet.'], [350, 3, 'Rare. The shop is a dot from here.'], [449, 4, 'Deep cut. Give this person a raise.'], [700, 5, `One in a ${NAME}. Past the event horizon.`]], me = B.findIndex(b => s <= b[0]), lo = ['0–150', '151–250', '251–350', '351–449', '450+'];
