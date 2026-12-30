@@ -6,6 +6,8 @@ let mem = { days: {}, live: null, dives: 0, total: 0, best: 0, queue: {}, mute: 
 try { mem = { ...mem, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch {}
 if (mem.me[1] === 'Test' && mem.days[1]?.[0]?.a === 'a') { delete mem.me[1]; delete mem.days[1]; } // a setup check left this behind, it was never a real dive
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch {} };
+// day 1 was reset the morning it opened: everyone gets another go at it, once
+if (mem.reset !== 1) { for (const k of ['days', 'me', 'board']) delete mem[k][1]; if (mem.live?.n === 1) mem.live = null; mem.reset = 1; save(); }
 
 // ---- days: number 1 is 30 December 2026, and everyone gets the same seven
 const midnight = (o = 0) => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + o); };
@@ -15,7 +17,8 @@ function shuffle(a, r = Math.random) { a = [...a]; for (let i = a.length - 1; i 
 // one long shuffled run of every question, seven a day, so a question only comes back after six days
 const LIVE = typeof SHEET === 'undefined' ? null : SHEET; // the public copy reads its questions from a sheet
 function daily(n) {
-  const all = LIVE ? LIVE.pool(n) : PROMPTS.map(p => p.id).sort(), per = Math.floor(all.length / LEN), k = n - 1 + 7000 * per, round = Math.floor(k / per), mix = shuffle(all, seeded(round * 7919 + 13)), out = mix.slice((k % per) * LEN, (k % per) * LEN + LEN);
+  const slot = n === 1 || n === 7 ? 8 - n : n; // the reset swapped the first and seventh days, so day 1 got new questions
+  const all = LIVE ? LIVE.pool(n) : PROMPTS.map(p => p.id).sort(), per = Math.floor(all.length / LEN), k = slot - 1 + 7000 * per, round = Math.floor(k / per), mix = shuffle(all, seeded(round * 7919 + 13)), out = mix.slice((k % per) * LEN, (k % per) * LEN + LEN);
   return LIVE ? LIVE.fit(out, mix, n) : out;
 }
 function endless(pack) { const pool = PROMPTS.filter(p => !pack || p.pack === pack).map(p => p.id), k = pack || 'all'; let q = (mem.queue[k] || []).filter(id => pool.includes(id)); const out = q.splice(0, LEN); if (out.length < LEN) { q = shuffle(pool.filter(id => !out.includes(id))); out.push(...q.splice(0, LEN - out.length)); } mem.queue[k] = q; return out; }
